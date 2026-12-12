@@ -70,5 +70,12 @@ def apply(problems: list, fixes_dir: Path, notes: list) -> list:
                                 f.read_text(encoding='utf-8'), '', str(f.relative_to(fixes_dir.parent)), [f.parent],
                                 collection='ZAO', label=label))
 
+    for e in data.get('replace') or []:      # text in the statements / solutions (dead links…)
+        hit = [p for p in problems if e['old'] in p.statement or e['old'] in p.solution]
+        for p in hit:
+            p.statement, p.solution = (t.replace(e['old'], e['new']) for t in (p.statement, p.solution))
+        if not hit:
+            notes.append('fixes: replace „%s“ – text not found (fixed in Overleaf?)' % e['old'])
+
     problems.sort(key=lambda p: (p.year, p.round, p.category, _number(p.label)))
     return problems

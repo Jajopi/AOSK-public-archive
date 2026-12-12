@@ -49,6 +49,8 @@ also listed live in the last column of the [overview on the home page](https://j
   The import moves it there (hotfix in `fixes/zao.yaml`).
 - 19 solutions are only the placeholder „Bude doplnené čoskoro.“ (mostly practical problems); the site shows
   „Riešenie chýba.“ (or the solution of the same problem used in another year).
+- 2012 and 2013 DK SŠ Ú7: dead link `globeatnight.svetelneznecistenie.sk/category/aktuality/` (the hotfix points it to
+  `https://globeatnight.svetelneznecistenie.sk/#observation`).
 - 2011 CK SŠ Ú4: `$` inside a formula.
 - 15 unresolved references in the compiled PDF (probably statement↔solution links broken by the title mismatches).
 

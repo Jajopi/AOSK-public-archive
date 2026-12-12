@@ -31,3 +31,8 @@ new:
   - {problem: 2011 DK SŠ Ú1, title: Meteoroid, file: 2011-dk-ss-u1-meteoroid.tex, pdf: AO2011-2kat.pdf}
   - {problem: 2012 DK SŠ Ú5, title: Biely trpaslík, file: 2012-dk-ss-u5-biely-trpaslik.tex, pdf: AO2012-2kat.pdf}
   - {problem: 2012 DK SŠ Ú6, title: Oortov oblak, file: 2012-dk-ss-u6-oortov-oblak.tex, pdf: AO2012-2kat.pdf}
+
+# text replaced in all statements and solutions
+replace:
+  # dead link (2012 and 2013 DK SŠ Ú7, GLOBE at Night)
+  - {old: 'http://globeatnight.svetelneznecistenie.sk/category/aktuality/', new: 'https://globeatnight.svetelneznecistenie.sk/#observation'}
