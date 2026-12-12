@@ -163,6 +163,9 @@ FIGREF = re.compile(r'(?<!uvidíme )\bna obrázku\b(?! v predchádzaj)|znázorne
                     r'|na (priloženom|pripojenom|nasledujúcom|tomto|hornom|dolnom) obr|\bobr(\.|ázok|ázku)\s*\d', re.I)
 
 
+PLACEHOLDER = re.compile(r'\s*(Bude doplnené čoskoro|Riešenie bude doplnené)\.?\s*', re.I)
+
+
 def share_solutions(problems):
     """The same problem used several times (another year or category): a copy without a solution gets the
     solution of a copy that has one (images are looked up in that copy's directories too)."""
@@ -224,6 +227,10 @@ def main():
         if type(L).__name__ == 'LayoutZAO':
             src.problems = fixes.apply(src.problems, FIXES, src.notes)
         loaded.append((name, L, src))
+    for _, _, src in loaded:
+        for p in src.problems:
+            if PLACEHOLDER.fullmatch(p.solution):     # „Bude doplnené čoskoro.“ = no solution
+                p.solution = ''
     share_solutions([p for _, _, src in loaded for p in src.problems])
     for name, L, src in loaded:
         units = siunitx.UnitTable(siunitx.parse_si_units(src.units_text))
