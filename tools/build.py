@@ -94,6 +94,12 @@ def mark_inverted(md: str, names) -> str:
     return md
 
 
+def zao_rank(label):
+    """ZAO labels (Ú1, Ú3.1, Ú4b, Ú90) number all problem types together: order by number only."""
+    m = re.match(r'Ú(\d+(?:\.\d)?)([b-z]?)$', label)
+    return round(float(m[1]) * 10) + (ord(m[2]) - 96 if m[2] else 0) if m else 999
+
+
 def process_problem(p, src, units, tags, report):
     pid = '%d/%s' % (p.year, p.slug)
     bundle = CONTENT / str(p.year) / p.slug
@@ -118,7 +124,8 @@ def process_problem(p, src, units, tags, report):
         'type': p.type,
         'typeName': TYPE_NAMES[p.type],
         'label': p.label,
-        'weight': (CAT_ORDER[p.category] * 3000 + ROUND_ORDER[p.round] * 1000 + TYPE_ORDER[p.type] * 100 + p.order),
+        'weight': (CAT_ORDER[p.category] * 3000 + ROUND_ORDER[p.round] * 1000
+                   + (zao_rank(p.label) if p.label.startswith('Ú') else TYPE_ORDER[p.type] * 100 + p.order)),
         'points': p.points or None,
         'authors': p.authors,
         'hasSolution': bool(sol.strip()),

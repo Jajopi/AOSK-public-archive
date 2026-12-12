@@ -18,8 +18,9 @@
   {{ .Content }}
 </article>
 <nav class="prevnext">
-  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Params.label }} {{ .Title }}</a>{{ end }}
-  {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Params.label }} {{ .Title }} →</a>{{ end }}
+  {{- /* Hugo's NextInSection is the page before this one in weight order, PrevInSection the one after */}}
+  {{ with .NextInSection }}<a href="{{ .RelPermalink }}">← {{ .Params.label }} {{ .Title }}</a>{{ end }}
+  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Params.label }} {{ .Title }} →</a>{{ end }}
 </nav>
 {{ else }}
 <article class="text"><h1>{{ .Title }}</h1>{{ .Content }}</article>
