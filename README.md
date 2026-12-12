@@ -56,7 +56,6 @@ If a new year uses a **new Overleaf layout**, add an adapter class to `tools/aos
 
 Problems from 2007–2023 get their topic from the chapter of the ZAO collection. Other topics are set in
 `tools/tags.yaml` (key = `"<year> <round> <category> <label>"`, e.g. `"2026 CK SŠ D1"`), then `make content`.
-`tools/tags-todo.yaml` holds problems whose topics are still to be decided (same format, read the same way).
 Practical problems get „Praktické úlohy“ (home-round ones „Domáce pozorovanie“ instead) and data-analysis problems
 „Dátová analýza“ automatically.
 
@@ -118,7 +117,7 @@ For the site: [Hugo](https://gohugo.io/) ≥ 0.141 (standard edition) and Pagefi
 | `tools/build_pdfs.py` | compiles the yearbooks / ZAO collection into `site/static/pdf/` |
 | `tools/hugo_log.py` | condenses KaTeX's per-symbol warnings in the Hugo output into one summary line |
 | `tools/aosk/fixes.py` | applies the hotfixes from `fixes/` to the ZAO collection |
-| `tools/tags.yaml`, `tools/tags-todo.yaml` | topics of problems outside the ZAO chapters |
+| `tools/tags.yaml` | topics of problems outside the ZAO chapters |
 | `fixes/` | hotfixes not yet applied in Overleaf (see `fixes/README.md`; delete an entry once fixed there) |
 | `docs/overleaf-issues.md` | issues found in the Overleaf sources |
 | `site/` | Hugo site (`content/` generated, `pages/` hand-written, `layouts/`, `data/katex.yaml`) |

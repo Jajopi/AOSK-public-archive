@@ -28,7 +28,6 @@ CACHE = REPO / '.cache'
 CONTENT = REPO / 'site' / 'content'
 DATA = REPO / 'site' / 'data'
 TAGS_FILE = REPO / 'tools' / 'tags.yaml'
-TAGS_TODO_FILE = REPO / 'tools' / 'tags-todo.yaml'
 FIXES = REPO / 'fixes'
 ROUND_ORDER = {'DK': 0, 'RK': 1, 'CK': 2}
 CAT_ORDER = {'ZŠ': 0, 'SŠ': 1}
@@ -211,9 +210,8 @@ def main():
     args = ap.parse_args()
 
     tags = {}
-    for f in (TAGS_FILE, TAGS_TODO_FILE):    # tags-todo.yaml: problems whose topics are still to be decided
-        if f.exists():
-            tags.update({str(k): v or [] for k, v in ((yaml.safe_load(f.read_text()) or {}).get('problems') or {}).items()})
+    if TAGS_FILE.exists():
+        tags = {str(k): v or [] for k, v in ((yaml.safe_load(TAGS_FILE.read_text()) or {}).get('problems') or {}).items()}
     years, report, summary = {}, [], {}
     loaded = []
     for name, root, year in find_sources():

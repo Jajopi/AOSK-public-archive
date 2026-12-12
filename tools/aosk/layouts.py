@@ -267,7 +267,7 @@ class Layout2026:
 
 ZAO_TOPICS = {'NebMech': 'Nebeská mechanika', 'GmtrCas': 'Geometria a čas', 'Sferika': 'Sférická astronómia',
               'FotoSpek': 'Fotometria a spektroskopia', 'OptikDek': 'Optika a detektory',
-              'FyzHaP': 'Fyzika hviezd a planét', 'Kozmo': 'Kozmológia', 'Rozsiahle': 'Rozsiahle príklady',
+              'FyzHaP': 'Fyzika hviezd a planét', 'Kozmo': 'Kozmológia a relativita', 'Rozsiahle': 'Rozsiahle príklady',
               'Dodovky': None, 'Prakticke': None}
 
 
