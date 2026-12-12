@@ -33,10 +33,26 @@ local function walk_list(el)
   return out, false
 end
 
+-- Widths become absolute: a fraction of the LaTeX text width (16 cm) maps to the same fraction of the
+-- page's text column (49rem), so a small picture stays small and a full-width map gets the whole column
+-- (CSS max-width:100% shrinks both on narrow screens). Percentages would be relative to a table cell.
+local TEXT_REM, TEXT_CM = 49, 16
+local CM = { cm = 1, mm = 0.1, ['in'] = 2.54, pt = 0.0351 }
+local function rem(len)
+  local n, unit = tostring(len):match('^([%d.]+)%s*(%%?%a*)$')
+  n = tonumber(n)
+  if not n then return nil end
+  if unit == '%' then return n / 100 * TEXT_REM end
+  if CM[unit] then return n * CM[unit] / TEXT_CM * TEXT_REM end
+  return nil
+end
+
 local function img_html(img)
   local style = ''
   local w, h = img.attributes['width'], img.attributes['height']
-  if w then style = string.format(' style="width:%s"', w)
+  if w and rem(w) then style = string.format(' style="width:%.1frem"', rem(w))
+  elseif w then style = string.format(' style="width:%s"', w)
+  elseif h and rem(h) then style = string.format(' style="height:%.1frem;width:auto"', rem(h))
   elseif h then style = string.format(' style="height:%s;width:auto"', h) end
   return string.format('<img src="%s" alt="obrázok" loading="lazy"%s>', img.src, style)
 end
@@ -83,7 +99,11 @@ function Div(el)
   return el.content
 end
 
+-- images outside figure environments (in tables, inline): same sizing as in figures
+local function Image(img) return pandoc.RawInline('html', img_html(img)) end
+
 return {
   { Figure = Figure, Table = Table, Header = Header, Div = Div },
   { traverse = 'topdown', OrderedList = walk_list },
+  { Image = Image },
 }

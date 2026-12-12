@@ -76,9 +76,87 @@ def drop_definitions(s: str) -> str:
     return ''.join(out)
 
 
+LEN_RE = r'([\d.]+)\s*(cm|mm|pt|in)'
+REL_RE = r'([\d.]*)\s*\\(linewidth|textwidth|columnwidth|hsize)(?![A-Za-z])'
+
+
+def length_fraction(x: str):
+    """A LaTeX width as a fraction of the text width (16 cm ≈ A4 text width), or None."""
+    m = re.fullmatch(r'\s*' + REL_RE + r'\s*', x)
+    if m:
+        return float(m.group(1) or 1)
+    m = re.fullmatch(r'\s*' + LEN_RE + r'\s*', x)
+    if m:
+        return float(m.group(1)) * {'cm': 1, 'mm': .1, 'pt': .0351, 'in': 2.54}[m.group(2)] / 16
+    return None
+
+
+def resolve_widths(s: str) -> str:
+    r"""Make image widths absolute (fractions of the text width) before the wrappers are dropped:
+    widths given by length macros (\def\sirka{4cm}) are substituted, and \linewidth inside a
+    wrapfigure/minipage/subfigure is relative to that box, not to the page."""
+    lens = {}
+    for m in re.finditer(r'\\def\\([A-Za-z]+)\{([^{}]*)\}|\\(?:re)?newcommand\*?\{?\\([A-Za-z]+)\}?\{([^{}]*)\}'
+                         r'|\\setlength\{?\\([A-Za-z]+)\}?\{([^{}]*)\}', s):
+        name, val = next((m.group(i), m.group(i + 1)) for i in (1, 3, 5) if m.group(i))
+        if length_fraction(val) is not None:
+            lens[name] = val.strip()
+    for name, val in lens.items():
+        s = re.sub(r'(width\s*=\s*|\{)\\' + name + r'(?![A-Za-z])', lambda m: m.group(1) + val, s)
+
+    def scale(body, f):
+        body = resolve_boxes(body)
+        return re.sub(r'(\bwidth\s*=\s*)' + REL_RE,
+                      lambda m: '%s%.3f\\linewidth' % (m.group(1), float(m.group(2) or 1) * f), body)
+
+    def resolve_boxes(t):
+        out, pos = [], 0
+        for b0, b1, e0, e1, name in find_envs(t, ('wrapfigure', 'minipage', 'subfigure')):
+            head = t[b0:b1]
+            # the width is the last mandatory argument right after \begin{…}
+            rest = t[b1:e0]
+            args = re.match(r'((?:\s*\[[^\]]*\]|\s*\{[^{}]*\})*)', rest).group(1)
+            widths = re.findall(r'\{([^{}]*)\}', args)
+            f = length_fraction(widths[-1]) if widths else None
+            body = rest[len(args):]
+            out.append(t[pos:b1] + args + (scale(body, f) if f else resolve_boxes(body)) + t[e0:e1])
+            pos = e1
+        out.append(t[pos:])
+        return ''.join(out)
+    return resolve_boxes(s)
+
+
+def longtable_to_table(s: str) -> str:
+    """longtable carries its own \\caption and \\label (ended by \\\\): make it a captioned table float
+    with a tabular, so it is numbered and \\ref finds it."""
+    out, pos = [], 0
+    for b0, b1, e0, e1, name in find_envs(s, ('longtable',)):
+        spec, j = read_group(s, b1)
+        if spec is None:
+            continue
+        body = s[j:e0]
+        cap = re.search(r'\\caption(?:\[[^\]]*\])?\{', body)
+        caption = ''
+        if cap:
+            c, k = read_group(body, cap.end() - 1)
+            if c is not None:
+                caption = '\\caption{%s}' % c
+                body = body[:cap.start()] + re.sub(r'^\s*\\\\', '', body[k:], count=1)
+        labels = ''.join('\\label{%s}' % l for l in re.findall(r'\\label\{([^}]*)\}', body))
+        body = re.sub(r'\\label\{[^}]*\}', '', body)
+        body = re.sub(r'\\end(firsthead|head|foot|lastfoot)\b', '', body)
+        out.append(s[pos:b0])
+        out.append('\\begin{table}%s%s\\begin{tabular}{%s}%s\\end{tabular}\\end{table}' % (caption, labels, spec, body)
+                   if caption else '\\begin{tabular}{%s}%s\\end{tabular}%s' % (spec, body, labels))
+        pos = e1
+    out.append(s[pos:])
+    return ''.join(out)
+
+
 def normalise_envs(s: str) -> str:
     s = re.sub(r'\\begin\{comment\}.*?\\end\{comment\}', '', s, flags=re.S)
     s = re.sub(r'\\iffalse\b.*?\\fi\b', '', s, flags=re.S)
+    s = longtable_to_table(s)
     for a, b in (('enumerateShort', 'enumerate'), ('enumerateSemiShort', 'enumerate'), ('itemizeShort', 'itemize'),
                  ('itemizeSemiShort', 'itemize'), ('longtag', None), ('longtable', 'tabular')):
         if b is None:
@@ -287,6 +365,7 @@ def text_macros(s: str) -> str:
         s = map_math(s, lambda m, c=c: replace_cmd(m, c, 1, lambda o, n: '\\qquad\\textit{[%s\\,b]}' % n.strip(), opt=True))
         s = replace_cmd(s, c, 1, lambda o, n: '⟦b:%s⟧' % n.strip(), opt=True)
     s = map_text(s, lambda t: replace_cmd(t, 'fbox', 1, lambda o, a: fbox(a)))
+    s = map_text(s, lambda t: replace_cmd(t, 'frame', 1, lambda o, a: a))   # \frame{\includegraphics…}: pandoc drops it
     s = replace_cmd(s, 'uv', 1, lambda o, a: '„' + a + '“')
     s = re.sub(r"''(.+?)''", '„\\1“', s, flags=re.S) if False else s
     s = replace_cmd(s, 'paragraphAO', 1, lambda o, a: '\n\n\\textbf{' + a + '}\n\n')
@@ -410,6 +489,7 @@ def convert_block(tex: str, ctx: Ctx, already_stripped=False) -> str:
     if not tex or not tex.strip():
         return ''
     s = tex if already_stripped else strip_comments(tex)
+    s = resolve_widths(s)
     s = normalise_envs(s)
     s = siunitx.expand(s, ctx.units)
     s = replace_cmd(s, 'widefrac', 2, lambda o, a, b: '\\frac{%s}{%s}' % (a, b), opt=True)

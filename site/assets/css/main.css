@@ -87,7 +87,7 @@ span.body, span.subbody { font-size: .8em; color: var(--pink); white-space: nowr
 .prevnext { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
 
 /* figures, tables, math */
-figure { margin: 1.2rem 0; text-align: center; }
+figure { margin: 1.6rem 0; text-align: center; }
 figure img, article img { max-width: 100%; height: auto; background: #fff; border-radius: 3px; padding: .35rem; }
 .fig-images { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; align-items: center; }
 figcaption, .table-caption { font-size: .9rem; color: var(--muted); text-align: left; }
