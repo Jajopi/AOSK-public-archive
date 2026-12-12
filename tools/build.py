@@ -131,17 +131,23 @@ def process_problem(p, src, units, tags, report):
     if sol.strip():
         body += ['<details class="solution">\n<summary>Riešenie</summary>\n', sol, '</details>\n']
     else:
-        body += ['<p class="missing">Riešenie tejto úlohy sa nezachovalo.</p>\n']
+        body += ['<p class="missing">Riešenie chýba.</p>\n']
     if comment.strip():
-        body += ['## Komentár autora\n', comment]
+        body += ['<details class="solution comment">\n<summary>Komentár autora</summary>\n', comment, '</details>\n']
     write_page(bundle / 'index.md', {k: v for k, v in front.items() if v not in (None, [], '')}, '\n'.join(body))
     report.extend('%s: %s' % (pid, w) for w in warnings)
     # private fields for the overview page (not written into the page)
     front['_slug'] = p.slug
     front['_sig'] = signature(p.statement)
     text = stmt + sol
-    front['_figref'] = bool(re.search(r'\bobr(\.|ázk|ázok)', text, re.I)) and '<img' not in text and '![' not in text
+    front['_figref'] = bool(FIGREF.search(text)) and '<img' not in text and '![' not in text
     return front
+
+
+# text pointing at a figure of this problem („ako vidno na obrázku“, „na priloženom obrázku“, „obr. 2“), but not
+# „nakreslite obrázok“, „na obrázku v predchádzajúcom príklade“ or a camera image („uvidíme na obrázku“)
+FIGREF = re.compile(r'(?<!uvidíme )\bna obrázku\b(?! v predchádzaj)|znázornen\w* na obr|vidno na obr|(viď|pozri) obr'
+                    r'|na (priloženom|pripojenom|nasledujúcom|tomto|hornom|dolnom) obr|\bobr(\.|ázok|ázku)\s*\d', re.I)
 
 
 def signature(tex: str) -> str:
