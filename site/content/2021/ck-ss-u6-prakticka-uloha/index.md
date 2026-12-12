@@ -6,8 +6,8 @@ roundName: Celoštátne kolo
 category: SŠ
 type: prakticka
 typeName: Praktická úloha
-label: Ú7
-weight: 5070
+label: Ú6
+weight: 5060
 hasSolution: true
 source: ZAO:I_Zadania/10_Prakticke/10_SS_FI.tex
 years:
