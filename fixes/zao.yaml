@@ -16,10 +16,13 @@ reused:
   - {problem: 2022 DK SŠ Ú4, same_as: 2014 DK SŠ Ú3, pdf: AO2022.pdf}               # Navigácia lietadla I.
   - {problem: 2023 DK SŠ Ú1, same_as: 2009 CK SŠ Ú1, pdf: AO_SS_1K_2023.pdf}        # Umelá družica Zeme
 
-# wrong problem number in the ZAO title
+# wrong problem number (or round) in the ZAO title; source: part of the file path, if the key is ambiguous
 relabel:
   - {problem: 2008 CK ZŠ Ú4, title: Zákrytová dvojhviezda, label: Ú1, pdf: AO_ZS_FI_2008_word.pdf}
   - {problem: 2014 CK ZŠ Ú4, title: Veľkonočná nedeľa, label: Ú2, pdf: AO_ZS_FI_2014_word.pdf}
+  # Mars resolution (60 cm objective): in no PDF; ZAO files it as a second 2007 DK ZŠ Ú4, but 2007 CK ZŠ lacks Ú4
+  # and has no PDF on the website – most likely that one (assumption)
+  - {problem: 2007 DK ZŠ Ú4, title: Úloha 4, source: 05_OptikDek, round: CK, label: Ú4}
 
 # not in ZAO at all: statement transcribed from the PDF into fixes/problems/ (no solution available)
 new:

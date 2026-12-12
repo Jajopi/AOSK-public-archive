@@ -37,11 +37,13 @@ def apply(problems: list, fixes_dir: Path, notes: list) -> list:
     by_key = lambda: {key(p): p for p in problems}
 
     for e in data.get('relabel') or []:
-        p = next((q for q in problems if key(q) == e['problem'] and q.title == e['title']), None)
+        p = next((q for q in problems if key(q) == e['problem'] and q.title == e['title']
+                  and e.get('source', '') in q.src), None)
         if not p:
             notes.append('fixes: relabel %s „%s“ – problem not found (fixed in Overleaf?)' % (e['problem'], e['title']))
             continue
         p.label = e['label']
+        p.round = e.get('round', p.round)
         p.order = int(_number(p.label))
         p.title = _retitle(p.title, p.label)
 
