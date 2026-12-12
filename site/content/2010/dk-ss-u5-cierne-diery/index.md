@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú5
-weight: 3005
+weight: 3050
 hasSolution: true
 source: ZAO:I_Zadania/07_Kozmo/07_SS_DK.tex
 years:
@@ -19,7 +19,7 @@ categories:
 types:
 - Teória
 topics:
-- Kozmológia
+- Kozmológia a relativita
 collection: ZAO
 ---
 

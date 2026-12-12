@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú3
-weight: 3003
+weight: 3030
 hasSolution: true
 source: ZAO:I_Zadania/03_Sferika/03_SS_DK.tex
 years:

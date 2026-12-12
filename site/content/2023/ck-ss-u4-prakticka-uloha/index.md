@@ -7,7 +7,7 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú4
-weight: 5204
+weight: 5040
 hasSolution: true
 source: ZAO:I_Zadania/10_Prakticke/10_SS_FI.tex
 years:

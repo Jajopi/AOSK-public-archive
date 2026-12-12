@@ -24,7 +24,7 @@ types:
 - Teória
 topics:
 - Fotometria a spektroskopia
-- Kozmológia
+- Kozmológia a relativita
 ---
 
 ## Zadanie

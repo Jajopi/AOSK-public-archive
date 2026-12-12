@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú6
-weight: 3006
+weight: 3060
 hasSolution: true
 source: ZAO:I_Zadania/04_FotoSpek/04_SS_DK.tex
 years:

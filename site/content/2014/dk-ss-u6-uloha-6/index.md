@@ -7,8 +7,8 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú6
-weight: 3206
-hasSolution: true
+weight: 3060
+hasSolution: false
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2014'
@@ -28,9 +28,4 @@ collection: ZAO
 
 Z pozorovaní, alebo z iných dát, určite periódy obehu Jupiterových mesiacov Io, Europa a Ganymedes. Popíšte zdroje dát (vlastné pozorovania úkazov mesiacov, predpovede podľa rôznych aplikácii, predpovede polôh mesiacov podľa kalkulátorov a pod.) a spôsob výpočtu.
 
-<details class="solution">
-<summary>Riešenie</summary>
-
-Bude doplnené čoskoro.
-
-</details>
+<p class="missing">Riešenie chýba.</p>

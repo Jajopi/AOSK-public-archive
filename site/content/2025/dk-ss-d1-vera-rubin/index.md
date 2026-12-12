@@ -24,7 +24,7 @@ types:
 topics:
 - Dátová analýza
 - Fotometria a spektroskopia
-- Kozmológia
+- Kozmológia a relativita
 ---
 
 ## Zadanie

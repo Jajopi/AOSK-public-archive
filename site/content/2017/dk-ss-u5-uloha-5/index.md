@@ -7,8 +7,8 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú5
-weight: 3205
-hasSolution: true
+weight: 3050
+hasSolution: false
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2017'
@@ -28,9 +28,4 @@ collection: ZAO
 
 Polotieňové zatmenie Mesiaca nastane 10. – 11. februára 2017. Vykonajte pozorovanie tohto javu podľa vašich prístrojových možností a získané dáta priložte ako riešenie úlohy. V prípade nepriaznivého počasia predložte váš návrh na pozorovanie (prístrojové vybavenie, postup, spôsob pozorovania, očakávaný výsledok, fotografiu a pod.)
 
-<details class="solution">
-<summary>Riešenie</summary>
-
-Bude doplnené čoskoro.
-
-</details>
+<p class="missing">Riešenie chýba.</p>

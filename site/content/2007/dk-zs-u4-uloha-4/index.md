@@ -4,12 +4,12 @@ year: 2007
 round: DK
 roundName: Domáce kolo
 category: ZŠ
-type: teoria
-typeName: Teória
+type: prakticka
+typeName: Praktická úloha
 label: Ú4
-weight: 4
-hasSolution: true
-source: ZAO:I_Zadania/05_OptikDek/05_ZS_DK.tex
+weight: 40
+hasSolution: false
+source: ZAO:I_Zadania/10_Prakticke/10_ZS_DK.tex
 years:
 - '2007'
 rounds:
@@ -17,35 +17,43 @@ rounds:
 categories:
 - ZŠ
 types:
-- Teória
+- Praktická úloha
 topics:
-- Optika a detektory
+- Domáce pozorovanie
+- Sférická astronómia
 collection: ZAO
 ---
 
 ## Zadanie
 
-Aká môže byť najmenšia vzdialenosť dvoch bodov na Marse v kvadratúre, aby sme ich rozlíšili v ďalekohľade s priemerom objektívu $60\,\mathrm{cm}$?
+Obloha je rozdelená konvenciou na 88 súhvezdí. Sú rôzne rozsiahle a plne pokrývajú celú nebeskú klenbu. Predstavujeme si ich obvykle vo forme viac – menej výrazných obrazcov, ktoré pomenovala kultúrna história ľudstva. Praktickou pomôckou pre zobrazenie zmien vzhľadu oblohy s časom je otáčavá mapa oblohy. Jej pomocou môžeme pre ľubovoľný deň v roku a zvolený miestny čas zviditeľniť tú časť z oblohy, ktorá je práve nad horizontom. Obyčajne je v našich podmienkach skonštruovaná pre $50^{\circ}$ severnej zemepisnej šírky.
 
-<details class="solution">
-<summary>Riešenie</summary>
+<ol type="a">
 
-Vzdialenosť Marsu v kvadratúre vypočítame z Pytagorovej vety 
+<li>
 
-$$
-d=\sqrt{a_{\Ma}^2-a_{\Ea}^2}=\sqrt{1,524^2-1^2}=1{,}15\,\mathrm{au} \, . \tag{1}
-$$
+Ktoré súhvezdia sú na oblohe najväčšie a ktoré najmenšie ? Napíšte, ktoré sú prvé tri najväčšie a posledné tri najmenšie súhvezdia v poradí podľa rozlohy na oblohe.
 
- Dva body musia mať uhlovú vzdialenosť rovnú minimálne rozlišovacej schopnosti ďalekohľadu. 
+</li>
 
-$$
-\theta=\frac{x}{d}=1,22\frac{\lambda}{D} \, . \tag{2}
-$$
+<li>
 
- Ak pozorujeme na vlnovej dĺžke $\lambda=550\,\mathrm{nm}$, tak vzdialenosť bodov musí byť 
+Vypíšte všetky, i z časti viditeľné súhvezdia nad obzorom 25. 8. 2007 o 21:30 hod. miestneho pásmového času.
 
-$$
-x=1,22\frac{\lambda d}{D}=1,22\cdot \frac{550 \cdot 10^{-9}\cdot1,15\cdot1{,}496 \cdot 10^{11}}{0,6}=1{,}92 \cdot 10^{5}\,\mathrm{m}=192\,\mathrm{km} \, . \tag{3}
-$$
+</li>
 
-</details>
+<li>
+
+Kedy kulminuje v najvyššej výške nad južným obzorom v Krakowe ($50^{\circ}$ sev. zem. širky, $20^{\circ}$ vých. zem. dĺžky) hviezda Capella?
+
+</li>
+
+<li>
+
+Ktorá hviezda prechádza veľmi blízko zenitu 25. 4. 2007 o 6 h 40 min UT (svetového času) blízko Mexico-city ($20^{\circ}$ N, $99^{\circ}$ W)?
+
+</li>
+
+</ol>
+
+<p class="missing">Riešenie chýba.</p>

@@ -23,7 +23,7 @@ types:
 - Dátová analýza
 topics:
 - Dátová analýza
-- Kozmológia
+- Kozmológia a relativita
 ---
 
 ## Zadanie

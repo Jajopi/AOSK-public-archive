@@ -7,8 +7,8 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú5
-weight: 3205
-hasSolution: true
+weight: 3050
+hasSolution: false
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2020'
@@ -30,9 +30,4 @@ V tejto úlohe budete určovať limitnú magnitúdu na vašom pozorovacom mieste
 https://nineplanets.org/estimating-limiting-magnitude/\
 Môžete použiť aj nejaké iné podľa vášho výberu. V tom prípade ale k riešeniu úlohy nezabudnite priložiť aj zdroj odkiaľ ich máte. Limitnú magnitúdu určite počas 3 nocí. K výsledkom nezabudnite napísať miesto, dátumy a časy pozorovaní a pozorovacie podmienky. Porovnajte použité metódy na určenie medznej hviezdnej veľkosti. Dávajú približne rovnaký výsledok alebo sa líšia?
 
-<details class="solution">
-<summary>Riešenie</summary>
-
-Bude doplnené čoskoro.
-
-</details>
+<p class="missing">Riešenie chýba.</p>

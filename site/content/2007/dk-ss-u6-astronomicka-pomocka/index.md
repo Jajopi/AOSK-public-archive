@@ -7,7 +7,7 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú6
-weight: 3206
+weight: 3060
 hasSolution: false
 source: ZAO:fixes/problems/2007-dk-u6-pomocka.tex
 years:

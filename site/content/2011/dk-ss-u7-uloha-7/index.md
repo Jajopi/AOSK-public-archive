@@ -7,8 +7,8 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú7
-weight: 3207
-hasSolution: true
+weight: 3070
+hasSolution: false
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2011'
@@ -27,9 +27,4 @@ collection: ZAO
 
 Vykonajte začiatkom roka (január - marec 2011) ľubovoľné astronomické pozorovanie a nejakým spôsobom ho popíšte, zdokumentujte alebo uveďte získaný výsledok.
 
-<details class="solution">
-<summary>Riešenie</summary>
-
-Bude doplnené čoskoro.
-
-</details>
+<p class="missing">Riešenie chýba.</p>

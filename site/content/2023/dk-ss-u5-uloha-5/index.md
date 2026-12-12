@@ -7,8 +7,8 @@ category: SŠ
 type: prakticka
 typeName: Praktická úloha
 label: Ú5
-weight: 3205
-hasSolution: true
+weight: 3050
+hasSolution: false
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2023'
@@ -27,9 +27,4 @@ collection: ZAO
 
 Od začiatku roka 2023 do leta sú vhodné podmienky na pozorovanie niekoľkých komét ako aj asteroidov Ceres a Pallas malými ďalekohľadmi. Skúste odpozorovať niektorý astronomický úkaz, ako vám to počasie dovolí. Postup, technické vybavenie, presun na miesto, pozorovacie miesto a získané výsledky diskutujte v krátkom zdokumentovaní/pojednaní. Popíšte aj vhodnosť a dôvod vášho výberu danej noci.
 
-<details class="solution">
-<summary>Riešenie</summary>
-
-Bude doplnené čoskoro.
-
-</details>
+<p class="missing">Riešenie chýba.</p>

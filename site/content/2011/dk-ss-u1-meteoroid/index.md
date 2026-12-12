@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú1
-weight: 3001
+weight: 3010
 hasSolution: false
 source: ZAO:fixes/problems/2011-dk-ss-u1-meteoroid.tex
 years:

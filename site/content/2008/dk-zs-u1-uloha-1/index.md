@@ -7,7 +7,7 @@ category: ZŠ
 type: teoria
 typeName: Teória
 label: Ú1
-weight: 1
+weight: 10
 hasSolution: true
 source: ZAO:I_Zadania/05_OptikDek/05_ZS_DK.tex
 years:

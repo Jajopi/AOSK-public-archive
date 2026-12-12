@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú3
-weight: 5003
+weight: 5030
 hasSolution: true
 source: ZAO:I_Zadania/02_GmtrCas/02_SS_FI.tex
 years:

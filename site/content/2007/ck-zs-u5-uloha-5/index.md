@@ -7,7 +7,7 @@ category: ZŠ
 type: teoria
 typeName: Teória
 label: Ú5
-weight: 2005
+weight: 2050
 hasSolution: true
 source: ZAO:I_Zadania/08_Rozsiahle/08_ZS_FI.tex
 years:

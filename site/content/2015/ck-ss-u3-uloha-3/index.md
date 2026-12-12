@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú3
-weight: 5003
+weight: 5030
 hasSolution: true
 source: ZAO:I_Zadania/05_OptikDek/05_SS_FI.tex
 years:

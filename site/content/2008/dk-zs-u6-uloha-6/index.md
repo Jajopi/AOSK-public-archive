@@ -7,7 +7,7 @@ category: ZŠ
 type: teoria
 typeName: Teória
 label: Ú6
-weight: 6
+weight: 60
 hasSolution: true
 source: ZAO:I_Zadania/02_GmtrCas/02_ZS_DK.tex
 years:

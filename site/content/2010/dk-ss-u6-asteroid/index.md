@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú6
-weight: 3006
+weight: 3060
 hasSolution: true
 source: ZAO:I_Zadania/01_NebMech/01_SS_DK.tex
 years:

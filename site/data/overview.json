@@ -6,12 +6,12 @@
   ],
   "cells": {
    "DK ZŠ": [
-    7,
-    1,
+    6,
+    2,
     0
    ],
    "CK ZŠ": [
-    7,
+    8,
     0,
     0
    ],
@@ -27,6 +27,14 @@
    ]
   },
   "issues": [
+   {
+    "title": "Úloha 4",
+    "where": "DK ZŠ Ú4",
+    "url": "2007/dk-zs-u4-uloha-4/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
    {
     "title": "Astronomická pomôcka",
     "where": "DK ZŠ Ú6",
@@ -103,7 +111,7 @@
    ],
    "DK SŠ": [
     7,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -112,34 +120,19 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Galileiho dedičstvo",
+    "where": "DK SŠ Ú7",
+    "url": "2009/dk-ss-u7-galileiho-dedicstvo/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2010,
-  "sources": [
-   "ZAO"
-  ],
-  "cells": {
-   "CK ZŠ": [
-    4,
-    0,
-    0
-   ],
-   "DK SŠ": [
-    7,
-    0,
-    0
-   ],
-   "CK SŠ": [
-    5,
-    0,
-    0
-   ]
-  },
-  "issues": []
- },
- {
-  "year": 2011,
   "sources": [
    "ZAO"
   ],
@@ -155,6 +148,39 @@
     0
    ],
    "CK SŠ": [
+    5,
+    0,
+    0
+   ]
+  },
+  "issues": [
+   {
+    "title": "Úloha 7",
+    "where": "DK SŠ Ú7",
+    "url": "2010/dk-ss-u7-uloha-7/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2011,
+  "sources": [
+   "ZAO"
+  ],
+  "cells": {
+   "CK ZŠ": [
+    4,
+    0,
+    0
+   ],
+   "DK SŠ": [
+    7,
+    2,
+    0
+   ],
+   "CK SŠ": [
     4,
     0,
     0
@@ -165,6 +191,14 @@
     "title": "Meteoroid",
     "where": "DK SŠ Ú1",
     "url": "2011/dk-ss-u1-meteoroid/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Úloha 7",
+    "where": "DK SŠ Ú7",
+    "url": "2011/dk-ss-u7-uloha-7/",
     "issues": [
      "bez riešenia"
     ]
@@ -184,7 +218,7 @@
    ],
    "DK SŠ": [
     7,
-    2,
+    3,
     0
    ],
    "CK SŠ": [
@@ -209,6 +243,14 @@
     "issues": [
      "bez riešenia"
     ]
+   },
+   {
+    "title": "Úloha 7",
+    "where": "DK SŠ Ú7",
+    "url": "2012/dk-ss-u7-uloha-7/",
+    "issues": [
+     "bez riešenia"
+    ]
    }
   ]
  },
@@ -225,7 +267,7 @@
    ],
    "DK SŠ": [
     7,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -234,7 +276,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 7",
+    "where": "DK SŠ Ú7",
+    "url": "2013/dk-ss-u7-uloha-7/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2014,
@@ -244,7 +295,7 @@
   "cells": {
    "DK ZŠ": [
     6,
-    0,
+    1,
     0
    ],
    "CK ZŠ": [
@@ -254,7 +305,7 @@
    ],
    "DK SŠ": [
     6,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -263,7 +314,24 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 6",
+    "where": "DK ZŠ Ú6",
+    "url": "2014/dk-zs-u6-uloha-6/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Úloha 6",
+    "where": "DK SŠ Ú6",
+    "url": "2014/dk-ss-u6-uloha-6/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2015,
@@ -273,12 +341,12 @@
   "cells": {
    "DK ZŠ": [
     6,
-    0,
+    1,
     0
    ],
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -287,7 +355,24 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 6",
+    "where": "DK ZŠ Ú6",
+    "url": "2015/dk-zs-u6-uloha-6/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2015/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2016,
@@ -297,12 +382,12 @@
   "cells": {
    "DK ZŠ": [
     5,
-    0,
+    1,
     0
    ],
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -311,7 +396,24 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK ZŠ Ú5",
+    "url": "2016/dk-zs-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2016/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2017,
@@ -321,7 +423,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -330,7 +432,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2017/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2018,
@@ -340,7 +451,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -349,7 +460,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2018/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2019,
@@ -359,7 +479,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -368,7 +488,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2019/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2020,
@@ -378,7 +507,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -387,7 +516,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2020/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2021,
@@ -397,7 +535,7 @@
   "cells": {
    "DK SŠ": [
     7,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -407,6 +545,14 @@
    ]
   },
   "issues": [
+   {
+    "title": "Úloha 7",
+    "where": "DK SŠ Ú7",
+    "url": "2021/dk-ss-u7-uloha-7/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
    {
     "title": "Rádioteleskop Arecibo",
     "where": "CK SŠ Ú2",
@@ -425,7 +571,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -434,7 +580,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2022/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2023,
@@ -444,7 +599,7 @@
   "cells": {
    "DK SŠ": [
     5,
-    0,
+    1,
     0
    ],
    "CK SŠ": [
@@ -453,7 +608,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Úloha 5",
+    "where": "DK SŠ Ú5",
+    "url": "2023/dk-ss-u5-uloha-5/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2024,

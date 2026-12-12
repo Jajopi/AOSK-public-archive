@@ -7,7 +7,7 @@ category: ZŠ
 type: teoria
 typeName: Teória
 label: Ú8
-weight: 2008
+weight: 2080
 hasSolution: true
 source: ZAO:I_Zadania/01_NebMech/01_ZS_FI.tex
 years:

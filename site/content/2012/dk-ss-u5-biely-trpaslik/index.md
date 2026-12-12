@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú5
-weight: 3005
+weight: 3050
 hasSolution: false
 source: ZAO:fixes/problems/2012-dk-ss-u5-biely-trpaslik.tex
 years:

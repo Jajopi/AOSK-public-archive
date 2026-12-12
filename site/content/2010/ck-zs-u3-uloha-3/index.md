@@ -7,7 +7,7 @@ category: ZŠ
 type: teoria
 typeName: Teória
 label: Ú3
-weight: 2003
+weight: 2030
 hasSolution: true
 source: ZAO:I_Zadania/06_FyzHaP/06_ZS_FI.tex
 years:

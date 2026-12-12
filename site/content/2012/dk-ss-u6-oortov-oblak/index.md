@@ -7,7 +7,7 @@ category: SŠ
 type: teoria
 typeName: Teória
 label: Ú6
-weight: 3006
+weight: 3060
 hasSolution: false
 source: ZAO:fixes/problems/2012-dk-ss-u6-oortov-oblak.tex
 years:
@@ -19,7 +19,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 collection: ZAO
 ---
 

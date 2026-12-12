@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Kozmológia
+- Kozmológia a relativita
 ---
 
 ## Zadanie
