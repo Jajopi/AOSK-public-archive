@@ -13,6 +13,8 @@
     <span data-pagefind-meta="title">{{ .Params.year }} {{ .Params.round }} {{ .Params.category }} {{ .Params.label }} – {{ .Title }}</span>
   </div>
   <div data-pagefind-ignore>{{ partial "problem-meta.html" . }}</div>
+  {{- /* indexed (not shown) so that search also matches authors */}}
+  {{ with .Params.authors }}<p hidden data-pagefind-weight="5">Autor: {{ delimit . ", " }}</p>{{ end }}
   {{ .Content }}
 </article>
 <nav class="prevnext">
