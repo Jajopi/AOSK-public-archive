@@ -28,11 +28,15 @@ CACHE = REPO / '.cache'
 CONTENT = REPO / 'site' / 'content'
 DATA = REPO / 'site' / 'data'
 TAGS_FILE = REPO / 'tools' / 'tags.yaml'
+TAGS_TODO_FILE = REPO / 'tools' / 'tags-todo.yaml'
 FIXES = REPO / 'fixes'
 ROUND_ORDER = {'DK': 0, 'RK': 1, 'CK': 2}
 CAT_ORDER = {'ZŠ': 0, 'SŠ': 1}
 TYPE_ORDER = {'teoria': 0, 'datovka': 1, 'prakticka': 2}
 UNCATEGORIZED = 'Nezaradené'   # tag of problems without any topic (see tools/tags.yaml)
+# topics given by the problem type (shown with the other topics, searchable)
+TYPE_TAGS = {('prakticka', True): ['Domáce pozorovanie'], ('prakticka', False): ['Praktické úlohy'],
+             ('datovka', True): ['Dátová analýza'], ('datovka', False): ['Dátová analýza']}
 
 
 def find_sources():
@@ -103,7 +107,8 @@ def process_problem(p, src, units, tags, report):
     stmt, sol = mark_inverted(stmt, figs.invert), mark_inverted(sol, figs.invert)
     comment = convert_text(p.comment, units, pid, warnings) if p.comment else ''
     warnings += ctx.warnings
-    extra = tags.get(pid, [])
+    extra = list(tags.get(fixes.key(p)) or tags.get(pid) or [])
+    extra += TYPE_TAGS.get((p.type, p.round == 'DK'), [])
     front = {
         'title': p.title,
         'year': p.year,
@@ -195,8 +200,10 @@ def main():
     ap.add_argument('--jobs', type=int, default=4)
     args = ap.parse_args()
 
-    tags = {k: v for k, v in (yaml.safe_load(TAGS_FILE.read_text()) or {}).items()} if TAGS_FILE.exists() else {}
-    tags = tags.get('problems', {}) or {}
+    tags = {}
+    for f in (TAGS_FILE, TAGS_TODO_FILE):    # tags-todo.yaml: problems whose topics are still to be decided
+        if f.exists():
+            tags.update({str(k): v or [] for k, v in ((yaml.safe_load(f.read_text()) or {}).get('problems') or {}).items()})
     years, report, summary = {}, [], {}
     loaded = []
     for name, root, year in find_sources():

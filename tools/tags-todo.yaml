@@ -1,0 +1,15 @@
+# Problems whose topics could not be decided reliably – fill in the list (vocabulary: see tools/tags.yaml),
+# then move the line to tools/tags.yaml. Empty lists add no topic; the comment holds a guess.
+problems:
+  "2007 DK ZŠ Ú6": [Domáce pozorovanie]   # guess: Optika a detektory – only 'design an astronomical aid', no content, no solution
+  "2007 DK SŠ Ú6": [Domáce pozorovanie]   # guess: Optika a detektory – only 'design an astronomical aid', no content, no solution
+  "2011 DK SŠ Ú7": [Domáce pozorovanie]   # guess: Sférická astronómia – any observation of choice, open-ended
+  "2012 DK SŠ Ú6": []   # guess: Nebeská mechanika – Oort cloud comet count/mass estimate; statistical, fits no chapter cleanly
+  "2018 DK SŠ Ú5": []   # guess: Optika a detektory – design any practical task with instruments, open-ended
+  "2021 DK SŠ Ú7": []   # guess: Sférická astronómia – any night observation near equinox, open-ended
+  "2023 DK SŠ Ú5": []   # guess: Sférická astronómia – observe comets/asteroids or any event, open-ended
+  "2024 CK SŠ T3": []   # guess: Fyzika hviezd a planét – radioactive decay dating of Voyager's RTG; nuclear physics, fits no chapter
+  "2025 DK ZŠ T2": []   # guess: Sférická astronómia – meteor shower rates, magnitude cut and radiant in zenith; mixes statistics, brightness and sky position
+  "2025 RK ZŠ T1": []   # guess: Optika a detektory – angular precision of Tycho's quadrant; instrument accuracy, could also be Geometria a čas
+  "2026 RK ZŠ T3": []   # guess: Fyzika hviezd a planét – scale-model volume of Earth's oceans; plain geometry, only loosely planetary physics
+  "2026 CK SŠ T2": []   # guess: Fyzika hviezd a planét – special relativity (muon time dilation, cosmic rays); fits no chapter well
