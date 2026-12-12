@@ -43,8 +43,12 @@ also listed live in the last column of the [overview on the home page](https://j
   - missing problems (statements transcribed from the PDFs, no solutions): 2007 DK ZŠ/SŠ Ú6 „Astronomická pomôcka“,
     2011 DK SŠ Ú1 „Meteoroid“, 2012 DK SŠ Ú5 „Biely trpaslík“, 2012 DK SŠ Ú6 „Oortov oblak“.
 - 2007 DK ZŠ has two problems titled „úloha 4“: the practical „Obloha je rozdelená … na 88 súhvezdí“ (in the PDF) and
-  the resolution problem about two points on Mars (`05_OptikDek/05_ZS_DK.tex`, not in the 2007 PDF – probably a
-  wrong year). The site shows them as Ú4 and Ú4b.
+  the resolution problem about two points on Mars with a 60 cm objective (`05_OptikDek/05_ZS_DK.tex`). The Mars
+  problem is in none of the PDFs on the AO website (2014 DK ZŠ Ú4 is a variant with a 10 m objective). It is most
+  likely 2007 CK ZŠ Ú4: that number is missing in the collection (Ú1–3, 5–8) and the website has no 2007 CK ZŠ PDF.
+  The import moves it there (hotfix in `fixes/zao.yaml`).
+- 19 solutions are only the placeholder „Bude doplnené čoskoro.“ (mostly practical problems); the site shows
+  „Riešenie chýba.“ (or the solution of the same problem used in another year).
 - 2011 CK SŠ Ú4: `$` inside a formula.
 - 15 unresolved references in the compiled PDF (probably statement↔solution links broken by the title mismatches).
 
