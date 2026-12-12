@@ -351,8 +351,8 @@ class LayoutZAO:
                     continue
                 y, n, name = int(tm.group(1)), tm.group(2) or '', (tm.group(3) or '').strip()
                 name = re.sub(r'^(A[O0]\s*\d{4}\s*(,\s*úl(oha|\.)\s*\d+)?\s*[-–,]?\s*)+', '', name).strip()
-                if not n:
-                    n = str(90 + sum(1 for q in probs if q.year == y and q.round == rnd and q.category == cat and q.label.startswith('Ú9')))
+                if not n:       # no number in the title: numbered after all problems are read (below)
+                    n = '0'
                 typ = 'prakticka' if topic_key == 'Prakticke' else 'teoria'
                 p = Problem(y, rnd, cat, typ, 0, name or 'Úloha %s' % n, body, sols.get(k, ''),
                             str(zf.relative_to(root)), [root, root / 'images'], authors=names(author),
@@ -367,6 +367,18 @@ class LayoutZAO:
                     probs.append(replace(p, year=y2, label='Ú' + n2, title=name or 'Úloha %s' % n2))
         # same problem used in several categories is listed once per category; order by original number
         num = lambda p: float(re.search(r'\d+(\.\d+)?', p.label).group(0)) if re.search(r'\d', p.label) else 0
+        # unnumbered problems get the first unused number of their round; each data-analysis problem (D1…)
+        # takes up one number too (they are numbered with the others in the PDFs)
+        for p in [p for p in probs if p.label == 'Ú0']:
+            group = [q for q in probs if (q.year, q.round, q.category) == (p.year, p.round, p.category)]
+            used = {int(num(q)) for q in group if q.label.startswith('Ú')}
+            skip, k = sum(1 for q in group if not q.label.startswith('Ú')), 1
+            while k in used or skip:
+                skip -= k not in used
+                k += 1
+            p.label = 'Ú%d' % k
+            if p.title == 'Úloha 0':
+                p.title = 'Úloha %d' % k
         probs.sort(key=lambda p: (p.year, p.round, p.category, num(p)))
         for p in probs:
             p.order = int(num(p))
