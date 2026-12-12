@@ -26,7 +26,8 @@ also listed live in the last column of the [overview on the home page](https://j
 
 ## ZAO (collection 2007–2023)
 - Statement and solution titles differ in 7 files (they are paired by title); one title has `A0` instead of `AO`.
-- Two problems have no „úloha N“ in the title; 114 problems have no name at all (shown as „Úloha N“ – the
+- Two problems have no „úloha N“ in the title (2015 CK SŠ „Identifikácia telies na oblohe“, 2021 CK SŠ „Praktická
+  úloha“; the hotfix numbers both Ú7); 114 problems have no name at all (shown as „Úloha N“ – the
   sources contain no names for them, not even in the solution titles).
 - 2016 DK SŠ Ú2 „Tepelné rozšírenie spektrálnej čiary“: the statement is titled „AO 2016, úloha 2, AO 2022“,
   the solution „AO 2016, úl. 2“ with an abbreviated name.

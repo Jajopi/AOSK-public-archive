@@ -23,6 +23,9 @@ relabel:
   # Mars resolution (60 cm objective): in no PDF; ZAO files it as a second 2007 DK ZŠ Ú4, but 2007 CK ZŠ lacks Ú4
   # and has no PDF on the website – most likely that one (assumption)
   - {problem: 2007 DK ZŠ Ú4, title: Úloha 4, source: 05_OptikDek, round: CK, label: Ú4}
+  # no number in the ZAO title (the import numbers such problems from 90)
+  - {problem: 2015 CK SŠ Ú90, title: Identifikácia telies na oblohe, label: Ú7}
+  - {problem: 2021 CK SŠ Ú90, title: Praktická úloha, label: Ú7}
 
 # not in ZAO at all: statement transcribed from the PDF into fixes/problems/ (no solution available)
 new:

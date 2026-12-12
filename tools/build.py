@@ -94,7 +94,7 @@ def mark_inverted(md: str, names) -> str:
 
 
 def zao_rank(label):
-    """ZAO labels (Ú1, Ú3.1, Ú4b, Ú90) number all problem types together: order by number only."""
+    """ZAO labels (Ú1, Ú3.1, Ú4b) number all problem types together: order by number only."""
     m = re.match(r'Ú(\d+(?:\.\d)?)([b-z]?)$', label)
     return round(float(m[1]) * 10) + (ord(m[2]) - 96 if m[2] else 0) if m else 999
 
