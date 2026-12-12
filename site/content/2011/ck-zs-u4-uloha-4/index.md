@@ -19,6 +19,8 @@ categories:
 types:
 - Teória
 topics:
+- Fotometria a spektroskopia
+- Nebeská mechanika
 - Rozsiahle príklady
 collection: ZAO
 ---

@@ -19,7 +19,10 @@ categories:
 types:
 - Teória
 topics:
+- Fotometria a spektroskopia
+- Optika a detektory
 - Rozsiahle príklady
+- Sférická astronómia
 collection: ZAO
 ---
 

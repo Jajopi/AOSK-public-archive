@@ -19,6 +19,8 @@ categories:
 types:
 - Teória
 topics:
+- Geometria a čas
+- Optika a detektory
 - Rozsiahle príklady
 collection: ZAO
 ---

@@ -19,7 +19,10 @@ categories:
 types:
 - Teória
 topics:
+- Geometria a čas
+- Nebeská mechanika
 - Rozsiahle príklady
+- Sférická astronómia
 collection: ZAO
 ---
 
