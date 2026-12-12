@@ -18,7 +18,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aosk import layouts, siunitx, transform  # noqa: E402
+from aosk import fixes, layouts, siunitx, transform  # noqa: E402
 from aosk.figures import FigureHandler  # noqa: E402
 from aosk.layouts import ROUND_NAMES, TYPE_NAMES  # noqa: E402
 
@@ -28,6 +28,7 @@ CACHE = REPO / '.cache'
 CONTENT = REPO / 'site' / 'content'
 DATA = REPO / 'site' / 'data'
 TAGS_FILE = REPO / 'tools' / 'tags.yaml'
+FIXES = REPO / 'fixes'
 ROUND_ORDER = {'DK': 0, 'RK': 1, 'CK': 2}
 CAT_ORDER = {'ZŠ': 0, 'SŠ': 1}
 TYPE_ORDER = {'teoria': 0, 'datovka': 1, 'prakticka': 2}
@@ -150,6 +151,22 @@ FIGREF = re.compile(r'(?<!uvidíme )\bna obrázku\b(?! v predchádzaj)|znázorne
                     r'|na (priloženom|pripojenom|nasledujúcom|tomto|hornom|dolnom) obr|\bobr(\.|ázok|ázku)\s*\d', re.I)
 
 
+def share_solutions(problems):
+    """The same problem used several times (another year or category): a copy without a solution gets the
+    solution of a copy that has one (images are looked up in that copy's directories too)."""
+    groups = {}
+    for p in problems:
+        sig = signature(p.statement)
+        if sig:
+            groups.setdefault(sig, []).append(p)
+    for group in groups.values():
+        donor = next((p for p in group if p.solution.strip()), None)
+        for p in group:
+            if donor and not p.solution.strip():
+                p.solution = donor.solution
+                p.base_dirs = list(p.base_dirs) + [d for d in donor.base_dirs if d not in p.base_dirs]
+
+
 def signature(tex: str) -> str:
     """Normalised start of a statement – equal signatures = the same problem used twice."""
     t = re.sub(r'\\[A-Za-z]+|[^\w]|\d', '', tex.lower())
@@ -181,6 +198,7 @@ def main():
     tags = {k: v for k, v in (yaml.safe_load(TAGS_FILE.read_text()) or {}).items()} if TAGS_FILE.exists() else {}
     tags = tags.get('problems', {}) or {}
     years, report, summary = {}, [], {}
+    loaded = []
     for name, root, year in find_sources():
         if args.only and args.only not in name:
             continue
@@ -189,6 +207,11 @@ def main():
             print('! %s: unknown project layout, skipping' % name)
             continue
         src = L.load(root, year)
+        if type(L).__name__ == 'LayoutZAO':
+            src.problems = fixes.apply(src.problems, FIXES, src.notes)
+        loaded.append((name, L, src))
+    share_solutions([p for _, _, src in loaded for p in src.problems])
+    for name, L, src in loaded:
         units = siunitx.UnitTable(siunitx.parse_si_units(src.units_text))
         report.extend('%s: %s' % (name, n) for n in src.notes)
         # unique slugs inside a year

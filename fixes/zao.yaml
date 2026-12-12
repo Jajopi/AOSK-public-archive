@@ -1,0 +1,30 @@
+# HOTFIXES – not yet applied in Overleaf (ZAO collection, sources/ZAO).
+# Problems that the problem PDFs on https://www.astronomickaolympiada.sk/ulohy/archiv-uloh/ list, but the
+# collection lacks or numbers differently. Applied by the import (tools/aosk/fixes.py); remove an entry once
+# the Overleaf sources are fixed (the import reports entries that are no longer needed).
+# Problem names: "<year> <round> <category> <label>" (DK = domáce kolo, CK = finále).
+
+# used again in another year, but ZAO lists it only under the first year → a copy (statement and solution)
+reused:
+  - {problem: 2014 CK ZŠ Ú3, same_as: 2009 CK ZŠ Ú4, pdf: AO_ZS_FI_2014_word.pdf}   # Energia asteroidu
+  - {problem: 2015 DK ZŠ Ú3, same_as: 2008 DK ZŠ Ú7, pdf: AO2015-1kat-2.pdf}        # Ničivý impakt
+  - {problem: 2018 DK SŠ Ú4, same_as: 2008 DK SŠ Ú2, pdf: AO2018.pdf}               # Vzdialenosť galaxie (PDF: H0 = 50)
+  - {problem: 2018 CK SŠ Ú2, same_as: 2014 CK SŠ Ú5, pdf: AO_SS_FI_2018.pdf}        # Dvojhviezda
+  - {problem: 2021 DK SŠ Ú3, same_as: 2008 DK SŠ Ú2, pdf: AO2021.pdf}               # Galaxia (PDF: H0 = 70)
+  - {problem: 2022 DK SŠ Ú2, same_as: 2016 CK SŠ Ú1, pdf: AO2022.pdf}               # Zákrytová dvojhviezda
+  - {problem: 2022 DK SŠ Ú3, same_as: 2016 DK SŠ Ú2, pdf: AO2022.pdf}               # Tepelné rozšírenie (ZAO title: "AO 2022" without number)
+  - {problem: 2022 DK SŠ Ú4, same_as: 2014 DK SŠ Ú3, pdf: AO2022.pdf}               # Navigácia lietadla I.
+  - {problem: 2023 DK SŠ Ú1, same_as: 2009 CK SŠ Ú1, pdf: AO_SS_1K_2023.pdf}        # Umelá družica Zeme
+
+# wrong problem number in the ZAO title
+relabel:
+  - {problem: 2008 CK ZŠ Ú4, title: Zákrytová dvojhviezda, label: Ú1, pdf: AO_ZS_FI_2008_word.pdf}
+  - {problem: 2014 CK ZŠ Ú4, title: Veľkonočná nedeľa, label: Ú2, pdf: AO_ZS_FI_2014_word.pdf}
+
+# not in ZAO at all: statement transcribed from the PDF into fixes/problems/ (no solution available)
+new:
+  - {problem: 2007 DK ZŠ Ú6, title: Astronomická pomôcka, type: prakticka, file: 2007-dk-u6-pomocka.tex, pdf: AO2007-1kat.pdf}
+  - {problem: 2007 DK SŠ Ú6, title: Astronomická pomôcka, type: prakticka, file: 2007-dk-u6-pomocka.tex, pdf: AO2007-2kat.pdf}
+  - {problem: 2011 DK SŠ Ú1, title: Meteoroid, file: 2011-dk-ss-u1-meteoroid.tex, pdf: AO2011-2kat.pdf}
+  - {problem: 2012 DK SŠ Ú5, title: Biely trpaslík, file: 2012-dk-ss-u5-biely-trpaslik.tex, pdf: AO2012-2kat.pdf}
+  - {problem: 2012 DK SŠ Ú6, title: Oortov oblak, file: 2012-dk-ss-u6-oortov-oblak.tex, pdf: AO2012-2kat.pdf}

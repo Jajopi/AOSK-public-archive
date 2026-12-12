@@ -6,7 +6,8 @@ To support a new Overleaf layout, add an adapter class and register it in `detec
 """
 import re
 import unicodedata
-from dataclasses import dataclass, field
+from difflib import SequenceMatcher
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from .latex import strip_comments, read_group, replace_cmd
 
@@ -277,10 +278,11 @@ class LayoutZAO:
     def match(root: Path):
         return (root / 'I_Zadania').is_dir() and (root / 'II_Riesenia').is_dir()
 
-    TITLE = re.compile(r'A[O0]\s*(\d{4}),?\s*(?:úloha\s*(\d+)\s*)?(?:[-–,]\s*)?(.*)', re.S)
+    TITLE = re.compile(r'A[O0]\s*(\d{4}),?\s*(?:úl(?:oha|\.)\s*(\d+(?:\.\d+)?)\s*)?(?:[-–,]\s*)?(.*)', re.S)
 
     def split(self, text, level):
-        text = strip_comments(re.sub(r'\\begin\{comment\}.*?\\end\{comment\}', '', text, flags=re.S))
+        # problems in comment environments are kept: ZAO hides problems reused in a later year that way
+        text = strip_comments(re.sub(r'\\(begin|end)\{comment\}', '', text))
         pat = re.compile(r'\\' + level + r'(?:AutorNewline|Autor)?\{')
         parts, ms = [], list(pat.finditer(text))
         for i, m in enumerate(ms):
@@ -297,6 +299,12 @@ class LayoutZAO:
     def key(self, title):
         m = self.TITLE.search(title)
         return (int(m.group(1)), m.group(2) or m.group(3).strip()) if m else title.strip()
+
+    def problem_name(self, title):
+        """Lower-case problem name from a title, without „AO year, úloha n“ and „(riešenie)“."""
+        m = self.TITLE.search(clean_meta(title))
+        name = re.sub(r'^(A[O0]\s*\d{4}\s*(,\s*úl(oha|\.)\s*\d+)?\s*[-–,]?\s*)+', '', (m.group(3) if m else '') or '')
+        return re.sub(r'\(rie[šs]eni[ea]\)', '', name).strip(' .').lower()
 
     def load(self, root: Path, year=None) -> Source:
         probs, notes = [], []
@@ -318,25 +326,50 @@ class LayoutZAO:
                 continue
             m = re.match(r'\d+_(ZS|SS)_(DK|FI)', zf.stem)
             cat, rnd = ('ZŠ' if m.group(1) == 'ZS' else 'SŠ'), ('DK' if m.group(2) == 'DK' else 'CK')
-            sols = {self.key(t): b for t, a, b in (self.split(read(rf), 'subsection') if rf.exists() else [])}
-            for title, author, body in self.split(read(zf), 'subsection'):
+            sol_parts = self.split(read(rf), 'subsection') if rf.exists() else []
+            sols = {self.key(t): b for t, a, b in sol_parts}
+            sol_titles = {self.key(t): t for t, a, b in sol_parts}
+            stmts = self.split(read(zf), 'subsection')
+            # titles that differ between statement and solution (other year, abbreviated name):
+            # pair the leftovers of this file by a similar problem name
+            used = {self.key(t) for t, a, b in stmts}
+            spare = [(self.problem_name(t), self.key(t)) for t, a, b in sol_parts if self.key(t) not in used]
+            for t, a, b in stmts:
+                k = self.key(t)
+                if k in sols or not self.problem_name(t):
+                    continue
+                best = max(spare, key=lambda x: SequenceMatcher(None, x[0], self.problem_name(t)).ratio(), default=None)
+                if best and best[0] and SequenceMatcher(None, best[0], self.problem_name(t)).ratio() >= 0.75:
+                    sols[k] = sols[best[1]]
+                    spare.remove(best)
+                    notes.append('solution "%s" paired by name with "%s" in %s' % (best[1], clean_meta(t), zf.name))
+            for title, author, body in stmts:
                 k = self.key(title)
                 tm = self.TITLE.search(clean_meta(title))
                 if not tm or not (tm.group(2) or tm.group(3)):
-                    notes.append('ZAO: unrecognised title "%s" in %s' % (clean_meta(title), zf.name))
+                    notes.append('unrecognised title "%s" in %s' % (clean_meta(title), zf.name))
                     continue
                 y, n, name = int(tm.group(1)), tm.group(2) or '', (tm.group(3) or '').strip()
-                name = re.sub(r'^(A[O0]\s*\d{4}\s*(,\s*úloha\s*\d+)?\s*[-–,]?\s*)+', '', name).strip()
+                name = re.sub(r'^(A[O0]\s*\d{4}\s*(,\s*úl(oha|\.)\s*\d+)?\s*[-–,]?\s*)+', '', name).strip()
                 if not n:
                     n = str(90 + sum(1 for q in probs if q.year == y and q.round == rnd and q.category == cat and q.label.startswith('Ú9')))
                 typ = 'prakticka' if topic_key == 'Prakticke' else 'teoria'
-                probs.append(Problem(y, rnd, cat, typ, 0, name or 'Úloha %s' % n, body, sols.get(k, ''),
-                                     str(zf.relative_to(root)), [root, root / 'images'], authors=names(author),
-                                     topics=[topic] if topic else [], collection='ZAO', label='Ú' + n))
+                p = Problem(y, rnd, cat, typ, 0, name or 'Úloha %s' % n, body, sols.get(k, ''),
+                            str(zf.relative_to(root)), [root, root / 'images'], authors=names(author),
+                            topics=[topic] if topic else [], collection='ZAO', label='Ú' + n)
+                probs.append(p)
+                # "AO 2011, úloha 2, AO 2015, úloha 1 - …": the problem was used again in another year
+                # (also when only the solution title says so); without a number see fixes/reused.yaml
+                again = set()
+                for t in (clean_meta(title), clean_meta(sol_titles.get(k, ''))):
+                    again |= {(int(y2), n2) for y2, n2 in re.findall(r'A[O0]\s*(\d{4})\s*,?\s*úl(?:oha|\.)\s*(\d+(?:\.\d+)?)', t)}
+                for y2, n2 in sorted(again - {(y, n)}):
+                    probs.append(replace(p, year=y2, label='Ú' + n2, title=name or 'Úloha %s' % n2))
         # same problem used in several categories is listed once per category; order by original number
-        probs.sort(key=lambda p: (p.year, p.round, p.category, int(re.sub(r'\D', '', p.label) or 0)))
+        num = lambda p: float(re.search(r'\d+(\.\d+)?', p.label).group(0)) if re.search(r'\d', p.label) else 0
+        probs.sort(key=lambda p: (p.year, p.round, p.category, num(p)))
         for p in probs:
-            p.order = int(re.sub(r'\D', '', p.label) or 0)
+            p.order = int(num(p))
         intro = read(root / 'Uvod.tex') if (root / 'Uvod.tex').exists() else ''
         return Source('ZAO', root, probs, read(root / '_macros_.tex'), '\\providecommand{\\chaptermark}[1]{}\\providecommand{\\chapter}[1]{}\n\\input{_config_}\n\\input{_macros_}',
                       intro={'ZAO': intro}, constants={'': read(root / 'ZoznamKonstant.tex')}, notes=notes)
