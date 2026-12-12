@@ -12,6 +12,7 @@ disableKinds = ["rss"]
 [params]
   description = "Zadania a vzorové riešenia úloh Astronomickej olympiády na Slovensku"
   website = "https://www.astronomickaolympiada.sk/"
+  repo = "https://github.com/Jajopi/AOSK-public-archive"
   # order of the groups everywhere (year pages, overview table): category first, then round
   # (the order of problems inside a group comes from `weight`, tools/build.py CAT_ORDER/ROUND_ORDER)
   categories = ["ZŠ", "SŠ"]
