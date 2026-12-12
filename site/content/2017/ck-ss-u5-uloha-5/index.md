@@ -19,7 +19,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Nebeská mechanika
+- Praktické úlohy
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -29,7 +31,7 @@ Identifikujte planéty podľa ich ročného pohybu na obrázkoch 1, 2, 3, 4.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_1.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_1.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -40,7 +42,7 @@ Identifikujte planéty podľa ich ročného pohybu na obrázkoch 1, 2, 3, 4.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_2.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_2.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -51,7 +53,7 @@ Identifikujte planéty podľa ich ročného pohybu na obrázkoch 1, 2, 3, 4.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_3.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_3.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -62,7 +64,7 @@ Identifikujte planéty podľa ich ročného pohybu na obrázkoch 1, 2, 3, 4.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_4.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_5_4.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 

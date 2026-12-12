@@ -31,7 +31,7 @@ Jednoduchý spôsob, ako určiť relatívne vzdialenosti Mesiaca od Zeme a Zeme 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2011_SS_FI_1.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO2011_SS_FI_1.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 </figure>
 

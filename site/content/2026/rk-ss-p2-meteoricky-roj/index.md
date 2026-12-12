@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -101,7 +102,7 @@ Zo stredu súhvezdia Havran k hviezde Alpha Col.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="meteory-zad.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="meteory-zad.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -117,7 +118,7 @@ Stopy meteorov predĺžime smerom dozadu k oblasti, z ktorej vyleteli. Zakreslen
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="meteory-ries.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="meteory-ries.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

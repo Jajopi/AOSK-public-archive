@@ -23,7 +23,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -52,7 +52,7 @@ Táto jednoduchá priama úmera platí, pretože $R_\Sun \ll a_\Ea$ (Slnko je ve
 
 <figure>
 
-<div class="fig-images"><img src="DK-SS-Zatmenie-1-riesenie.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="DK-SS-Zatmenie-1-riesenie.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -84,6 +84,9 @@ V realite by pre kruhové dráhy Zeme a Mesiaca nastávali iba prstencové zatme
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Janka a Michal boli v Amerike pozorovať zatmenie Slnka. V skutočnosti im utekanie pred mrakmi zabralo oveľa dlhšie a precestovali pri tom viac ako $700\,\mathrm{km}$. Na miesto pozorovania ale dorazili pár minút pred začiatkom čiastočného zatmenia.
+
+</details>

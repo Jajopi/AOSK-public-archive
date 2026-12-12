@@ -42,7 +42,7 @@ Dráhy planét predpokladajte kruhové. Zanedbajte rotáciu planét a môžete p
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2015_ZS_DK_5.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO2015_ZS_DK_5.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 </figure>
 

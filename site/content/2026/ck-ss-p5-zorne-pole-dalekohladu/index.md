@@ -22,7 +22,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Optika a detektory
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie

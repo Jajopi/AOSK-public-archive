@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Optika a detektory
 ---
 
 ## Zadanie
@@ -161,7 +162,7 @@ Druhá ponúkaná možnosť nebola správna, no za istých podmienok by sme mohl
 
 <figure>
 
-<div class="fig-images"><img src="Ceres_opposition_effect.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img src="Ceres_opposition_effect.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -176,6 +177,9 @@ Druhá ponúkaná možnosť nebola správna, no za istých podmienok by sme mohl
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 V súčastnosti klasifikovaný ako trpasličia planéta sa svojím objavom v roku 1801 Ceres stal prvým objektom slnečnej sústavy, ktorý nebol planétou.
+
+</details>

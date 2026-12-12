@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Optika a detektory
 ---
 
 ## Zadanie
@@ -43,7 +43,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO-drawings-0.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO-drawings-0.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -101,7 +101,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO-drawings-4.svg" alt="obrázok" loading="lazy" style="width:40%"><img class="invert" src="AO-drawings-3.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO-drawings-4.svg" alt="obrázok" loading="lazy" style="width:8.8rem"><img class="invert" src="AO-drawings-3.svg" alt="obrázok" loading="lazy" style="width:13.2rem"></div>
 
 <figcaption>
 
@@ -126,6 +126,9 @@ Záverom teda vieme písať, že na jednu plôšku pripadá $n^2=15\,625\,\mathr
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Hoci možno na prvý pohľad dlhší a ťažšie pochopiteľný príklad, v útrobách veľmi jednoduchý. Predsa len je z neho možné pochopiť, ako funguje adaptívna optika a ako rátať príklady, v ktorých sa pracuje s nejakým typom snímača.
+
+</details>

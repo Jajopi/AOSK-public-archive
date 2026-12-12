@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -34,7 +34,7 @@ Asteroid je najbližšie k Zemi $r_{\textrm{min}} = 1\,\mathrm{au}$ a najďalej 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="neznamy_asteroid.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="neznamy_asteroid.svg" alt="obrázok" loading="lazy" style="width:27.0rem"></div>
 
 <figcaption>
 

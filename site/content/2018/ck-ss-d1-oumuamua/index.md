@@ -19,7 +19,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Nebeská mechanika
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -95,7 +97,7 @@ Vypočítajte vzdialenosť od Slnka v perihéliu $q$ a rýchlosť v perihéliu $
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="09_Oumuamua_1.jpg" alt="obrázok" loading="lazy" style="width:99%"></div>
+<div class="fig-images"><img class="invert" src="09_Oumuamua_1.jpg" alt="obrázok" loading="lazy" style="width:48.5rem"></div>
 
 <figcaption>
 
@@ -106,7 +108,7 @@ Trajektória **1I** po pozemskej oblohe.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="09_Oumuamua_2.jpg" alt="obrázok" loading="lazy" style="width:99%"></div>
+<div class="fig-images"><img class="invert" src="09_Oumuamua_2.jpg" alt="obrázok" loading="lazy" style="width:48.5rem"></div>
 
 <figcaption>
 

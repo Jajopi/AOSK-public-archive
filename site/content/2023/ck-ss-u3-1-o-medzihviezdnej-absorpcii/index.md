@@ -1,12 +1,12 @@
 ---
-title: .1 - O medzihviezdnej absorpcii
+title: O medzihviezdnej absorpcii
 year: 2023
 round: CK
 roundName: Celoštátne kolo
 category: SŠ
 type: teoria
 typeName: Teória
-label: Ú3
+label: Ú3.1
 weight: 5003
 hasSolution: true
 source: ZAO:I_Zadania/04_FotoSpek/04_SS_FI.tex

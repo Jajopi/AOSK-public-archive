@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -129,7 +129,7 @@ Inak povedané, trajektóriu stredu hviezdy vieme ohraničiť sústrednými kru�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="pohyb-hviezdy-riesenie.svg" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="pohyb-hviezdy-riesenie.svg" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 

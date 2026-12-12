@@ -24,7 +24,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -49,7 +50,7 @@ Po vstupe do planetária bude zobrazená obloha č. 1 (ako je na obrázku 1). Do
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mapa1planetarko.png" alt="obrázok" loading="lazy" style="width:94%"></div>
+<div class="fig-images"><img class="invert" src="mapa1planetarko.png" alt="obrázok" loading="lazy" style="width:46.1rem"></div>
 
 <figcaption>
 
@@ -64,7 +65,7 @@ Postupne bude zakrúžkovaných 5 hviezd, každá na 90 sekúnd. Napíšte názo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planetarium-mapa-2-vyplnene.png" alt="obrázok" loading="lazy" style="width:94%"></div>
+<div class="fig-images"><img class="invert" src="planetarium-mapa-2-vyplnene.png" alt="obrázok" loading="lazy" style="width:46.1rem"></div>
 
 <figcaption>
 
@@ -274,7 +275,7 @@ V druhej časti je obloha zobrazená na Hurbanovo, 5. 5. 53 300, 21:00 UTC. Posu
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planetarium-mapa-1-vyplnene.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="planetarium-mapa-1-vyplnene.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 

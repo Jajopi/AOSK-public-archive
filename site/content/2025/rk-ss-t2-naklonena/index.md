@@ -23,14 +23,14 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-final.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-final.svg" alt="obrázok" loading="lazy" style="width:16.7rem"></div>
 
 <figcaption>
 
@@ -116,7 +116,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-B-ries-new.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-B-ries-new.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -132,7 +132,7 @@ Pozorovaná polos $p$ je priemet reálnej polosi $a$, ktorá je vyznačená modr
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-B-ries-new-q.svg" alt="obrázok" loading="lazy" style="width:53%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Naklonena-B-ries-new-q.svg" alt="obrázok" loading="lazy" style="width:26.0rem"></div>
 
 <figcaption>
 
@@ -183,6 +183,9 @@ Dôležité je ale rozmyslieť si, že hoci píšeme, že inklinácia a excentri
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Nie vždy je všetko také, ako sa na prvý pohľad môže zdať.
+
+</details>

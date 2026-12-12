@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -43,7 +44,7 @@ Iba pomocou informácií nameraných pri vašich pozorovaniach sa pokúste vypo�
 
 <figure>
 
-<div class="fig-images"><img src="phases.jpeg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img src="phases.jpeg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 
@@ -54,7 +55,7 @@ Iba pomocou informácií nameraných pri vašich pozorovaniach sa pokúste vypo�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="luna-mapa.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="luna-mapa.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -149,7 +150,7 @@ Pri hodnotení tejto úlohy nerozhodovala iba presnosť získaného výsledku, a
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="luna-mapa-ries.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="luna-mapa-ries.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -145,6 +146,9 @@ Hoci sa môže táto hodnota zdať nehorázne vysoká, v skutočnosti by začala
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Celá podstata úlohy je dostať do Astronomickej olympiády úlohu z molekulovej fyziky. No i tak môže názorne ukázať, ako je možné, že si planéty dokážu udržať stabilné atmosféry.
+
+</details>

@@ -32,7 +32,7 @@ ET Mimozemšťan na planéte X pozoruje po západe Slnka na večernej oblohe Zem
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_4.svg" alt="obrázok" loading="lazy" style="width:20%"></div>
+<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_4.svg" alt="obrázok" loading="lazy" style="width:9.8rem"></div>
 
 </figure>
 

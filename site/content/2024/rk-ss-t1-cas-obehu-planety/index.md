@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -31,7 +31,7 @@ Planéta obieha okolo Slnka po eliptickej trajektórii proti smeru hodinových r
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="elipsaAB.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="elipsaAB.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 
@@ -70,7 +70,7 @@ Ako bolo spomenuté vyššie, pre zistenie času, za ktorý planéta prejde neja
 
 <figure>
 
-<div class="fig-images"><img src="elipsa_riesenie.svg" alt="obrázok" loading="lazy" style="width:45%"></div>
+<div class="fig-images"><img src="elipsa_riesenie.svg" alt="obrázok" loading="lazy" style="width:22.1rem"></div>
 
 <figcaption>
 

@@ -22,7 +22,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Geometria a čas
+- Optika a detektory
 ---
 
 ## Zadanie
@@ -35,7 +37,7 @@ Teraz môžeme pristúpiť k samotnému meraniu. Našu cameru obscuru namierime 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK-ZS-Slnko.svg" alt="obrázok" loading="lazy" style="width:30%"></div>
+<div class="fig-images"><img class="invert" src="DK-ZS-Slnko.svg" alt="obrázok" loading="lazy" style="width:14.7rem"></div>
 
 <figcaption>
 
@@ -53,7 +55,7 @@ Pre praktickú úlohu, kde je súčasťou riešenia aj tvorba samotnej aparatúr
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK-ZS-Velkost-Slnka-riesenie-v3.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="DK-ZS-Velkost-Slnka-riesenie-v3.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -86,6 +88,9 @@ Zdroje chýb, ktoré môžu ovplyvniť naše meranie pochádzajú zo samotného 
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Táto úloha vychádza zo spojenia histórie fotografie a slnečnej fyziky. Jedno je moje hobby, to druhé moja práca. Zároveň možnosť uskutočniť meranie veľkosti Slnka iba za pomoci jednoduchých pomôcok je rozhodne zaujímavé.
+
+</details>

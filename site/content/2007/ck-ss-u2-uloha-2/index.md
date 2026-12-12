@@ -38,7 +38,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2020_SS_DK_3.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO2020_SS_DK_3.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 </figure>
 

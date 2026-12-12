@@ -19,7 +19,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Geometria a čas
+- Praktické úlohy
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -29,7 +31,7 @@ Z mapky na obr. 1 odhadnite dátum a zemepisnú šírku, pre ktoré bola mapka v
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_FI_4.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_FI_4.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

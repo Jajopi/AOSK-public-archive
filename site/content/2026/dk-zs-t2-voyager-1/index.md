@@ -22,14 +22,14 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
 ---
 
 ## Zadanie
 
 <figure>
 
-<div class="fig-images"><img src="voyager-doska.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="voyager-doska.jpg" alt="obrázok" loading="lazy" style="width:12.2rem"></div>
 
 </figure>
 
@@ -134,6 +134,9 @@ V realite sa Voyager 1 priblíži k hviezde Gliese 445 v súhvezdí Žirafa už 
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Skúmala planéty Jupiter, Saturn či mesiac Titan a momentálne sa nachádza za hranicou heliopauzy - hranice slnečnej sústavy.
+
+</details>

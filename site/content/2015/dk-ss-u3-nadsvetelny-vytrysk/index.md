@@ -32,7 +32,7 @@ V okolí mnohých extragalaktických objektov pozorujeme unikajúce štruktúry 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2015_SS_DK_3.svg" alt="obrázok" loading="lazy" style="width:15%"></div>
+<div class="fig-images"><img class="invert" src="AO2015_SS_DK_3.svg" alt="obrázok" loading="lazy" style="width:7.3rem"></div>
 
 </figure>
 

@@ -105,7 +105,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2018_SS_DK_3.png" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2018_SS_DK_3.png" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 
@@ -167,7 +167,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2019_SS_FI_1_1.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2019_SS_FI_1_1.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 
@@ -191,7 +191,7 @@ Vieme, že ak sa pozorovateľ nachádza v určitej výške nad Zemou je schopný
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2019_SS_FI_1_2.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2019_SS_FI_1_2.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

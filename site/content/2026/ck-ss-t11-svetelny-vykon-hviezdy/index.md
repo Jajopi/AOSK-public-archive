@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
 ---
 
 ## Zadanie
@@ -47,7 +47,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="svetelny-vykon-graf.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="svetelny-vykon-graf.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -73,7 +73,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="svetelny-vykon-graf-riesenie.png" alt="obrázok" loading="lazy" style="width:94%"></div>
+<div class="fig-images"><img class="invert" src="svetelny-vykon-graf-riesenie.png" alt="obrázok" loading="lazy" style="width:46.1rem"></div>
 
 <figcaption>
 

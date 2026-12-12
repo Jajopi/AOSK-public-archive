@@ -30,7 +30,7 @@ Predstavme si fiktívnu galaxiu, v ktorej strede sedí čierna diera s hmotnosť
 
 <figure>
 
-<div class="fig-images"><img src="AO2019_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:95%"><img class="invert" src="AO2019_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img src="AO2019_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:23.0rem"><img class="invert" src="AO2019_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:23.0rem"></div>
 
 </figure>
 
@@ -159,7 +159,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2019_SS_FI_3_3.svg" alt="obrázok" loading="lazy" style="width:65%"></div>
+<div class="fig-images"><img class="invert" src="AO2019_SS_FI_3_3.svg" alt="obrázok" loading="lazy" style="width:31.9rem"></div>
 
 </figure>
 
@@ -191,7 +191,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2019_SS_FI_3_4.svg" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="AO2019_SS_FI_3_4.svg" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 </figure>
 

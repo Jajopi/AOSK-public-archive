@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -144,6 +145,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Netradičný príklad predstavujúci zaujímavú tému relativistickej astrofyziky.
+
+</details>

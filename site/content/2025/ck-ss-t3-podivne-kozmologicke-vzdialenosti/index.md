@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Kozmológia
 ---
 
 ## Zadanie
@@ -31,7 +31,7 @@ V kozmológii sa vyskytujú javy, ktoré sa natoľko vymykajú našej bežnej sk
 
 V kozmológii to ale nie je tak jednoduché. Existuje určitá vzdialenosť, od ktorej sa uhlový priemer objektu s pribúdajúcou vzdialenosťou začne zväčšovať. Tento efekt sa dá zjednodušene vysvetliť ako dôsledok konečnej rýchlosti svetla. Lúče svetla pochádzajúce z galaxie z raného vesmíru k nám od nej cestovali dlhú dobu a pochádzajú z čias, kedy bola galaxia oveľa bližšie. Galaxiu kvôli tomu v podstate pozorujeme s uhlovým priemerom, aký mala v čase, keď z nej vyrazili lúče svetla. Kvôli expanzii vesmíru je ale v súčasnosti vo väčšej vzdialenosti, ktorá by mala zodpovedať menšiemu uhlovému priemeru, ako pozorujeme (zobrazené na obrázku nižšie).
 
-<img class="invert" src="CK-Kozmologia.svg" style="width:90.0%" alt="image" />
+<img class="invert" src="CK-Kozmologia.svg" alt="obrázok" loading="lazy" style="width:44.1rem">
 
 Konkrétna vzdialenosť, v ktorej prevládne tento kozmologický efekt a uhlový priemer objektov sa začne zväčšovať, závisí na geometrii a hustote jednotlivých zložiek vesmíru. Vzdialenosť, v  ktorej k tomu dochádza, nazveme bod obratu uhlovej vzdialenosti.
 

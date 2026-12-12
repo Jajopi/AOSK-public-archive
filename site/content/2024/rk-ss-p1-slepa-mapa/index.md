@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -69,7 +70,7 @@ Na mape 2 (obr. 2) zakrúžkujte pozíciu ľubovoľných 7 Messierových objekto
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_1.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -80,7 +81,7 @@ Na mape 2 (obr. 2) zakrúžkujte pozíciu ľubovoľných 7 Messierových objekto
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -122,7 +123,7 @@ Všetky Messierove objekty v tejto časti oblohy sú zakreslené na obr. 5.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_1_riesenie.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_1_riesenie.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -133,7 +134,7 @@ Všetky Messierove objekty v tejto časti oblohy sú zakreslené na obr. 5.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2_hviezdy.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2_hviezdy.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -144,7 +145,7 @@ Všetky Messierove objekty v tejto časti oblohy sú zakreslené na obr. 5.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2_messier.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_slepa_mapa_2_messier.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

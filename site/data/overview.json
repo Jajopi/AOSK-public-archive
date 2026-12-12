@@ -6,8 +6,8 @@
   ],
   "cells": {
    "DK ZŠ": [
-    6,
-    0,
+    7,
+    1,
     0
    ],
    "CK ZŠ": [
@@ -16,8 +16,8 @@
     0
    ],
    "DK SŠ": [
-    4,
-    0,
+    6,
+    2,
     0
    ],
    "CK SŠ": [
@@ -27,6 +27,30 @@
    ]
   },
   "issues": [
+   {
+    "title": "Astronomická pomôcka",
+    "where": "DK ZŠ Ú6",
+    "url": "2007/dk-zs-u6-astronomicka-pomocka/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Úloha 4",
+    "where": "DK SŠ Ú4",
+    "url": "2007/dk-ss-u4-uloha-4/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Astronomická pomôcka",
+    "where": "DK SŠ Ú6",
+    "url": "2007/dk-ss-u6-astronomicka-pomocka/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
    {
     "title": "Úloha 4",
     "where": "CK SŠ Ú4",
@@ -64,16 +88,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Zákrytový binárny systém",
-    "where": "CK SŠ Ú4",
-    "url": "2008/ck-ss-u4-zakrytovy-binarny-system/",
-    "issues": [
-     "text spomína obrázok, ktorý v zdroji nie je"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2009,
@@ -88,7 +103,7 @@
    ],
    "DK SŠ": [
     7,
-    1,
+    0,
     0
    ],
    "CK SŠ": [
@@ -97,16 +112,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Galileiho dedičstvo",
-    "where": "DK SŠ Ú7",
-    "url": "2009/dk-ss-u7-galileiho-dedicstvo/",
-    "issues": [
-     "bez riešenia"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2010,
@@ -115,7 +121,7 @@
   ],
   "cells": {
    "CK ZŠ": [
-    3,
+    4,
     0,
     0
    ],
@@ -144,8 +150,8 @@
     0
    ],
    "DK SŠ": [
-    6,
-    0,
+    7,
+    1,
     0
    ],
    "CK SŠ": [
@@ -154,7 +160,16 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Meteoroid",
+    "where": "DK SŠ Ú1",
+    "url": "2011/dk-ss-u1-meteoroid/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2012,
@@ -168,8 +183,8 @@
     0
    ],
    "DK SŠ": [
-    5,
-    0,
+    7,
+    2,
     0
    ],
    "CK SŠ": [
@@ -178,7 +193,24 @@
     0
    ]
   },
-  "issues": []
+  "issues": [
+   {
+    "title": "Biely trpaslík",
+    "where": "DK SŠ Ú5",
+    "url": "2012/dk-ss-u5-biely-trpaslik/",
+    "issues": [
+     "bez riešenia"
+    ]
+   },
+   {
+    "title": "Oortov oblak",
+    "where": "DK SŠ Ú6",
+    "url": "2012/dk-ss-u6-oortov-oblak/",
+    "issues": [
+     "bez riešenia"
+    ]
+   }
+  ]
  },
  {
   "year": 2013,
@@ -187,7 +219,7 @@
   ],
   "cells": {
    "CK ZŠ": [
-    3,
+    4,
     0,
     0
    ],
@@ -197,7 +229,7 @@
     0
    ],
    "CK SŠ": [
-    4,
+    5,
     0,
     0
    ]
@@ -216,7 +248,7 @@
     0
    ],
    "CK ZŠ": [
-    2,
+    4,
     0,
     0
    ],
@@ -226,21 +258,12 @@
     0
    ],
    "CK SŠ": [
-    4,
+    5,
     0,
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Neznáma planéta",
-    "where": "DK SŠ Ú1",
-    "url": "2014/dk-ss-u1-neznama-planeta/",
-    "issues": [
-     "text spomína obrázok, ktorý v zdroji nie je"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2015,
@@ -249,7 +272,7 @@
   ],
   "cells": {
    "DK ZŠ": [
-    5,
+    6,
     0,
     0
    ],
@@ -259,7 +282,7 @@
     0
    ],
    "CK SŠ": [
-    6,
+    7,
     0,
     0
    ]
@@ -273,13 +296,13 @@
   ],
   "cells": {
    "DK ZŠ": [
-    4,
+    5,
     0,
     0
    ],
    "DK SŠ": [
     5,
-    1,
+    0,
     0
    ],
    "CK SŠ": [
@@ -288,16 +311,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Tepelné rozšírenie spektrálnej čiary",
-    "where": "DK SŠ Ú2",
-    "url": "2016/dk-ss-u2-tepelne-rozsirenie-spektralnej-ciary/",
-    "issues": [
-     "bez riešenia"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2017,
@@ -325,12 +339,12 @@
   ],
   "cells": {
    "DK SŠ": [
-    4,
+    5,
     0,
     0
    ],
    "CK SŠ": [
-    3,
+    4,
     0,
     0
    ]
@@ -363,7 +377,7 @@
   ],
   "cells": {
    "DK SŠ": [
-    4,
+    5,
     0,
     0
    ],
@@ -373,16 +387,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Ďalekohľad",
-    "where": "CK SŠ Ú4",
-    "url": "2020/ck-ss-u4-dalekohlad/",
-    "issues": [
-     "text spomína obrázok, ktorý v zdroji nie je"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2021,
@@ -391,7 +396,7 @@
   ],
   "cells": {
    "DK SŠ": [
-    4,
+    7,
     0,
     0
    ],
@@ -419,7 +424,7 @@
   ],
   "cells": {
    "DK SŠ": [
-    1,
+    5,
     0,
     0
    ],
@@ -438,7 +443,7 @@
   ],
   "cells": {
    "DK SŠ": [
-    3,
+    5,
     0,
     0
    ],
@@ -482,16 +487,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Gnómon",
-    "where": "DK ZŠ P1",
-    "url": "2024/dk-zs-p1-gnomon/",
-    "issues": [
-     "text spomína obrázok, ktorý v zdroji nie je"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2025,
@@ -525,24 +521,7 @@
     0
    ]
   },
-  "issues": [
-   {
-    "title": "Originálny názov",
-    "where": "RK ZŠ P1",
-    "url": "2025/rk-zs-p1-originalny-nazov/",
-    "issues": [
-     "text spomína obrázok, ktorý v zdroji nie je"
-    ]
-   },
-   {
-    "title": "Rýchlostná dátovka",
-    "where": "RK SŠ D1",
-    "url": "2025/rk-ss-d1-rychlostna-datovka/",
-    "issues": [
-     "odkaz na neexistujúci obrázok/rovnicu/tabuľku (??)"
-    ]
-   }
-  ]
+  "issues": []
  },
  {
   "year": 2026,

@@ -23,7 +23,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -67,7 +68,7 @@ Priložená mapa zobrazuje pohľad na nočnú oblohu pre Liptovský Mikuláš z 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mapaRK.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="mapaRK.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -124,6 +125,9 @@ Niektoré planéty išlo takisto okamžite vylúčiť na základe jasnosti alebo
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Rýchla poznávačka, ktorá testuje znalosti nočnej oblohy všeobecne, ale aj v deň konania súťaže (polohy planét), a to konkrétne 23. 3. 2026.
+
+</details>

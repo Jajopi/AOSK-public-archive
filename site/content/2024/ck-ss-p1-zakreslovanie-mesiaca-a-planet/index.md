@@ -22,7 +22,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Geometria a čas
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -49,7 +51,7 @@ Pre každý jeden objekt aspoň stručne odôvodnite váš postup.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Venusa_schema_hq.png" alt="obrázok" loading="lazy" style="width:52%"></div>
+<div class="fig-images"><img class="invert" src="Venusa_schema_hq.png" alt="obrázok" loading="lazy" style="width:25.5rem"></div>
 
 <figcaption>
 
@@ -60,7 +62,7 @@ Pre každý jeden objekt aspoň stručne odôvodnite váš postup.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_CK_slepa_mapa.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_CK_slepa_mapa.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -76,7 +78,7 @@ Modrá čiara na mape je ekliptika a zelená je rovník. Vďaka Mercatorovej pro
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_1.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_1.svg" alt="obrázok" loading="lazy" style="width:11.8rem"></div>
 
 <figcaption>
 
@@ -121,7 +123,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_2.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_2.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 
@@ -132,7 +134,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_3.svg" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_3.svg" alt="obrázok" loading="lazy" style="width:14.7rem"></div>
 
 <figcaption>
 
@@ -234,7 +236,7 @@ Všetky planéty a Mesiac sú zakreslené v mape 7 na ďalšej strane.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_5.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="SS_CK_prakticka_ries_5.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

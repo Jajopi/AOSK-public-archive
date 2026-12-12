@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -202,6 +202,9 @@ hodnota ďaleko mimo viditeľnej oblasti.
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Spektrografia je zaujímavá oblasť a možnosť preskúmať zmenu vlnových dĺžok v závislosti od hmotnosti nabitej častice v obale atómu komplexne overí, či účastník rozumie atómovej fyzike.
+
+</details>

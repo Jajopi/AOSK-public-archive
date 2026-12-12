@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -100,7 +101,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planets.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planets.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -111,7 +112,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="voyager2velocity.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="voyager2velocity.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -122,7 +123,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="voyager2.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="voyager2.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -186,7 +187,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Voyager2riesenie.jpg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="Voyager2riesenie.jpg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 

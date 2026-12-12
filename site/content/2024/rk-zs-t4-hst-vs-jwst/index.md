@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Optika a detektory
 ---
 
 ## Zadanie
@@ -57,7 +57,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="JST-HST.svg" alt="obrázok" loading="lazy" style="width:65%"></div>
+<div class="fig-images"><img src="JST-HST.svg" alt="obrázok" loading="lazy" style="width:31.9rem"></div>
 
 <figcaption>
 

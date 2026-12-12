@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -36,7 +36,7 @@ Najskôr je potrebné si uvedomiť, na ktorom mieste na Zemi by sa dalo úplné 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK-ZS-zatmenie-riesenie-v4.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="DK-ZS-zatmenie-riesenie-v4.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 

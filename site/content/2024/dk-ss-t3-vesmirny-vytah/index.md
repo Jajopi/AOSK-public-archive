@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -90,7 +90,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Vesmi-rny_vy-t-ah.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="Vesmi-rny_vy-t-ah.png" alt="obrázok" loading="lazy" style="width:13.2rem"></div>
 
 <figcaption>
 

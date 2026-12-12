@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -41,7 +42,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="kozmo-wfc3_ir_f160w.png" alt="obrázok" loading="lazy" style="width:49%"></div>
+<div class="fig-images"><img class="invert" src="kozmo-wfc3_ir_f160w.png" alt="obrázok" loading="lazy" style="width:24.0rem"></div>
 
 <figcaption>
 
@@ -99,7 +100,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="kozmo-comoving-distance.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="kozmo-comoving-distance.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 
@@ -138,7 +139,7 @@ Rozpínanie vesmíru spôsobuje naťahovanie vĺn elektromagnetického žiarenia
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="kozmo-Comparative-supernova-type-light-curves.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="kozmo-Comparative-supernova-type-light-curves.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -167,7 +168,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="kozmo-wfc3_ir_f160w-RIESENIE.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="kozmo-wfc3_ir_f160w-RIESENIE.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 
@@ -269,7 +270,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="kozmo-comoving-distance-RIESENIE.png" alt="obrázok" loading="lazy" style="width:40%"></div>
+<div class="fig-images"><img class="invert" src="kozmo-comoving-distance-RIESENIE.png" alt="obrázok" loading="lazy" style="width:19.6rem"></div>
 
 <figcaption>
 

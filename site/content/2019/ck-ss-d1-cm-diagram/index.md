@@ -19,7 +19,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
+- Kozmológia
 collection: ZAO
 ---
 
@@ -109,7 +111,7 @@ Diskutujte výsledok, najmä prítomnosť chýb, ako štatistických, tak system
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="09_CMdiagram_1.png" alt="obrázok" loading="lazy" style="width:99%"></div>
+<div class="fig-images"><img class="invert" src="09_CMdiagram_1.png" alt="obrázok" loading="lazy" style="width:48.5rem"></div>
 
 <figcaption>
 
@@ -139,7 +141,7 @@ Hodnoty v úlohe určíme porovnaním diagramov pre M3 a ostatné hviezdokopy. T
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="09_CMdiagram_2.png" alt="obrázok" loading="lazy" style="width:42%"></div>
+<div class="fig-images"><img class="invert" src="09_CMdiagram_2.png" alt="obrázok" loading="lazy" style="width:20.6rem"></div>
 
 <figcaption>
 
@@ -244,7 +246,7 @@ Avšak aj tu je otázkou vplyv systematickej, resp. hrubej chyby. Totiž, **lež
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="09_CMdiagram_3.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="09_CMdiagram_3.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

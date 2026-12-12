@@ -23,7 +23,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Nebeská mechanika
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -105,7 +107,7 @@ V tomto riešení sme rozobrali niekoľko návrhov na možnosti merania a určit
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Prak-SS-SK-sextant.png" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="Prak-SS-SK-sextant.png" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 

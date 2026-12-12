@@ -34,7 +34,7 @@ Na planéte, obiehajúcej okolo vzdialenej hviezdy, je na určitom mieste na pov
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_DK_6.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_DK_6.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 
@@ -76,7 +76,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2018_SS_DK_3.png" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2018_SS_DK_3.png" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 

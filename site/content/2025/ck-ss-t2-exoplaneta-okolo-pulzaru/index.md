@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -63,7 +63,7 @@ K úlohe je priložený graf časového vývoja O – C (obr. 1), teda rozdiel p
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="pulsar-planet-OC.png" alt="obrázok" loading="lazy" style="width:75%"></div>
+<div class="fig-images"><img class="invert" src="pulsar-planet-OC.png" alt="obrázok" loading="lazy" style="width:36.8rem"></div>
 
 <figcaption>
 

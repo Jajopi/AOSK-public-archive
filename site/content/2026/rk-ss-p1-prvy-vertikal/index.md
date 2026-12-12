@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -91,7 +92,7 @@ V poslednej podúlohe tieto časti porovnajte.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="prvyVertikal-mapa.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="prvyVertikal-mapa.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -173,7 +174,7 @@ Z úvahy aj z výpočtu vieme, že na skutočnej oblohe sú obe tieto oblasti oh
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="prvyVertikal-mapa-riesenie.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="prvyVertikal-mapa-riesenie.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

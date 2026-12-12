@@ -22,7 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -143,7 +144,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-obr-1.svg" alt="obrázok" loading="lazy" style="width:80%"><img class="invert" src="Zatmenie-SS-III-obr-2.svg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-obr-1.svg" alt="obrázok" loading="lazy" style="width:17.6rem"><img class="invert" src="Zatmenie-SS-III-obr-2.svg" alt="obrázok" loading="lazy" style="width:17.6rem"></div>
 
 <figcaption>
 
@@ -248,7 +249,7 @@ Akýkoľvek iný zmysluplný postup bude uznaný za správny.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-1.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-1.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -313,7 +314,7 @@ Pri hľadaní ideálnej polohy $(\varphi, \lambda)$ sme v tejto úlohe $\varphi$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-2.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-2.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -324,7 +325,7 @@ Pri hľadaní ideálnej polohy $(\varphi, \lambda)$ sme v tejto úlohe $\varphi$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-3.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="Zatmenie-SS-III-graf-3.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -335,6 +336,9 @@ Pri hľadaní ideálnej polohy $(\varphi, \lambda)$ sme v tejto úlohe $\varphi$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Ďakujem Dejanovi za inšpiráciu k tejto úlohe. Údaje v tabuľke boli prevzaté z aplikácie *EclipseDroid*.
+
+</details>

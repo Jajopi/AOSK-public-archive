@@ -1,12 +1,12 @@
 ---
-title: .2 - O vesmíre
+title: O vesmíre
 year: 2023
 round: CK
 roundName: Celoštátne kolo
 category: SŠ
 type: teoria
 typeName: Teória
-label: Ú3
+label: Ú3.2
 weight: 5003
 hasSolution: true
 source: ZAO:I_Zadania/07_Kozmo/07_SS_FI.tex

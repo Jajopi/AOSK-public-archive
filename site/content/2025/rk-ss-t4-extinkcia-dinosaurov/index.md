@@ -22,14 +22,15 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Nebeská mechanika
 ---
 
 ## Zadanie
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:7.3rem"></div>
 
 <figcaption>
 

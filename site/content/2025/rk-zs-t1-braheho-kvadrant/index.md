@@ -50,6 +50,9 @@ Zlepšiť presnosť takéhoto merania je možné opakovaným meraním.
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Tycho Brahe je právom považovaný za najlepšieho pozorovateľa oblohy pred vynájdením ďalekohľadu. Dokázal to najmä vďaka svojej precíznosti a dômyselným prístrojom.
+
+</details>

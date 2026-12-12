@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Optika a detektory
 ---
 
 ## Zadanie
@@ -198,6 +199,9 @@ Po prepočte na dni nám vyjde až $t=298\,\mathrm{dní}$, je teda jasné, že z
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Za nápad na úlohu ďakujem Anni Kasikov, ktorá sa pri nočných pozorovaniach s NOT zamýšľala nad naozaj podstatnými vecami.
+
+</details>

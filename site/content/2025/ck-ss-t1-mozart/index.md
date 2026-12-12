@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -170,6 +171,9 @@ Realisticky jediný dôležitý vplyv pre náš výsledok je elipticita dráh. K
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Aj laikov a neastronómov fascinuje vesmír.
+
+</details>

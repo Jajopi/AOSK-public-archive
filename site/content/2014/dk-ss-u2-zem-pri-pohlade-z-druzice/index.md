@@ -56,7 +56,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2014_SS_DK_2.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2014_SS_DK_2.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

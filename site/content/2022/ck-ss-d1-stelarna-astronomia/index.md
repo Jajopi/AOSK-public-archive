@@ -19,7 +19,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
+- Fyzika hviezd a planét
 collection: ZAO
 ---
 
@@ -138,7 +140,7 @@ Aký ďalší typ pozorovania potrebujeme pre určenie hmotností a skutočných
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Stelarna.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Stelarna.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -166,7 +168,7 @@ Primárne a sekundárne minimum nakreslíme do samostatných grafov s odlišným
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2022_Dodovka_prim.png" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO_2022_Dodovka_prim.png" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 
@@ -177,7 +179,7 @@ Primárne a sekundárne minimum nakreslíme do samostatných grafov s odlišným
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2022_Dodovka_sek.png" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO_2022_Dodovka_sek.png" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 
@@ -268,7 +270,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1_2.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1_2.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 
@@ -410,7 +412,7 @@ Spektrálne pozorovanie - meranie radiálnych rýchlostí - umožní určiť z d
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="II_09_SSFI_Stelarna_2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="II_09_SSFI_Stelarna_2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

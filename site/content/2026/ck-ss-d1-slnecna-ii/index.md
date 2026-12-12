@@ -22,7 +22,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Geometria a čas
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -51,7 +53,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="00000000000.png" alt="obrázok" loading="lazy" style="width:82%"></div>
+<div class="fig-images"><img class="invert" src="00000000000.png" alt="obrázok" loading="lazy" style="width:40.2rem"></div>
 
 <figcaption>
 
@@ -160,11 +162,11 @@ Rozdiel pravej a strednej anomálie $(\nu - M)$ je zodpovedný za „excentrick�
 |  | **Merkúr** | **Venuša** | **Mars** | **Jupiter** | **Saturn** | **Urán** | **Neptún** |
 |:---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | $e$ | 0,2 | 0 | 0,1 | 0,05 | 0,05 | 0,05 | 0,01 |
-| $\varepsilon$ | $<10^{\circ}$ | $>170^{\circ}$ | $\sim25^{\circ}$ | $<10^{\circ}$ | $\sim25^{\circ}$ | <img src="machula3.jpg" style="width:6.0%" alt="image" /> | $\sim25^{\circ}$ |
+| $\varepsilon$ | $<10^{\circ}$ | $>170^{\circ}$ | $\sim25^{\circ}$ | $<10^{\circ}$ | $\sim25^{\circ}$ | <img src="machula3.jpg" alt="obrázok" loading="lazy" style="width:2.9rem"> | $\sim25^{\circ}$ |
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Mars-an-1.png" alt="obrázok" loading="lazy" style="width:100%"><img class="invert" src="slne-n-2-2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Mars-an-1.png" alt="obrázok" loading="lazy" style="width:23.5rem"><img class="invert" src="slne-n-2-2.png" alt="obrázok" loading="lazy" style="width:23.5rem"></div>
 
 <figcaption>
 
@@ -175,7 +177,7 @@ Rozdiel pravej a strednej anomálie $(\nu - M)$ je zodpovedný za „excentrick�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Uranus-an-1.png" alt="obrázok" loading="lazy" style="width:100%"><img class="invert" src="Mercury-an-1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Uranus-an-1.png" alt="obrázok" loading="lazy" style="width:23.5rem"><img class="invert" src="Mercury-an-1.png" alt="obrázok" loading="lazy" style="width:23.5rem"></div>
 
 <figcaption>
 
@@ -252,7 +254,7 @@ Z rovnakého grafu vieme určiť aj dátumy, kedy sa pravý slnečný a stredný
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Slnecna2-graf.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Slnecna2-graf.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -271,7 +273,7 @@ Na južnom póle je situácia zrkadlovo obrátená, takže analéma vyzerá ako 
 
 <figure>
 
-<div class="fig-images"><img src="ANALEMYYYYYY.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img src="ANALEMYYYYYY.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 
@@ -340,7 +342,7 @@ Obdobným spôsobom by sme vedeli určiť analému akejkoľvek planéty, ak pozn
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Anal-my-plan-t---lep-ie.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Anal-my-plan-t---lep-ie.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -355,6 +357,9 @@ Obdobným spôsobom by sme vedeli určiť analému akejkoľvek planéty, ak pozn
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Slnko nám počas roka robí na oblohe osmičku.
+
+</details>

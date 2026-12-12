@@ -94,7 +94,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_DK_4.png" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_DK_4.png" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 </figure>
 

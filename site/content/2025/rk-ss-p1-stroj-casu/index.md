@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -78,7 +79,7 @@ Svoje odpovede zdôvodnite. Všetky body a kružnice na nočnej oblohe hľadajte
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Prakticka-mapa-v2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Prakticka-mapa-v2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -129,7 +130,7 @@ Následne si zostavíme trojuholník ako na obrázku 4, kde SEP označuje severn
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Prakticka.svg" alt="obrázok" loading="lazy" style="width:100%"><img class="invert" src="RK-SS-Prakticka-v2.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Prakticka.svg" alt="obrázok" loading="lazy" style="width:26.0rem"><img class="invert" src="RK-SS-Prakticka-v2.svg" alt="obrázok" loading="lazy" style="width:22.5rem"></div>
 
 <figcaption>
 
@@ -195,6 +196,9 @@ M 1, M 31, M 32, M 33, M 34, M 35, M 36, M 37, M 38, M 40, M 41, M 4
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 V dnešnej dobe, keď sa neustále zvyšuje úroveň svetelného znečistenia a množstvo satelitov na oblohe, amatérski astronómovia by určite ocenili vynález stroja času ako jeden z prostriedkov, ako uskutočniť kvalitné nočné pozorovanie.
+
+</details>

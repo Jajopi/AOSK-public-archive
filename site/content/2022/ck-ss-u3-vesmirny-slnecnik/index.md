@@ -150,7 +150,7 @@ Vychádzame z nákresu. Slnečník v L1 (v strede) a Slnko (vľavo) sa premietaj
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2022_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2022_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 
@@ -259,7 +259,7 @@ Základný model je na obrázku. Žltá šípka označuje slnečné žiarenie, �
 
 <figure>
 
-<div class="fig-images"><img src="AO2022_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img src="AO2022_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

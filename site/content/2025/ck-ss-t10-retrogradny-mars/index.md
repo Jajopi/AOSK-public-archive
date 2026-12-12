@@ -23,7 +23,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -599,7 +600,7 @@ Ako bonus sem pridávame grafické znázornenie funkcií $\Delta t,\ R,\ \vareps
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Retro-graf.svg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Retro-graf.svg" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -729,7 +730,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Retro-porovnavaci.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Retro-porovnavaci.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -752,6 +753,9 @@ Rado je samozrejme znamenie Býka $\Taurus$.
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Retrográdny pohyb straší v snoch mnohých súťažiacich po IOAA 2023. Čo teda môže byť lepšie, ako na túto tému pripraviť príklad na AO?
+
+</details>

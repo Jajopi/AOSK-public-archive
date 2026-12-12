@@ -76,7 +76,7 @@ Na základe schémy môžeme z podobnosti trojuholníkov písať
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_1.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 </figure>
 
@@ -156,7 +156,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 </figure>
 
@@ -184,7 +184,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_3.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_FI_2_3.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 </figure>
 

@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -66,6 +66,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Príklad sa účastníka snaží oboznámiť s koncepciou prvej kozmickej rýchlosti z nebeskej mechaniky. Napojenie na športovú olympiádu je pre spestrenie a zaujatie.
+
+</details>

@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Optika a detektory
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -49,7 +50,7 @@ David sa pripravoval na Astronomickú olympiádu. Pozoroval pri tom jedným okom
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Skvrny-plain-do-zadania.svg" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Skvrny-plain-do-zadania.svg" alt="obrázok" loading="lazy" style="width:18.6rem"></div>
 
 <figcaption>
 
@@ -67,7 +68,7 @@ Rýchlosť lietadla je $850\,\mathrm{km}\,{\mathrm{h}}^{-1}$, pričom pre jednod
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Skvrny-chema-oka.png" alt="obrázok" loading="lazy" style="width:41%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Skvrny-chema-oka.png" alt="obrázok" loading="lazy" style="width:20.1rem"></div>
 
 <figcaption>
 
@@ -92,7 +93,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK-SS-Skvrny-v-oku-1-v2.svg" alt="obrázok" loading="lazy" style="width:61%"></div>
+<div class="fig-images"><img class="invert" src="DK-SS-Skvrny-v-oku-1-v2.svg" alt="obrázok" loading="lazy" style="width:29.9rem"></div>
 
 <figcaption>
 
@@ -165,6 +166,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Konceptuálne možno trochu náročnejšia úloha, ktorá prepája optiku, biológiu a trigonometriu.
+
+</details>

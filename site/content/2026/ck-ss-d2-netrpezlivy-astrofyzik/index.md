@@ -23,7 +23,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fyzika hviezd a planét
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -218,7 +220,7 @@ To je ale rádovo nižšia hmotnosť, než vyšla v podúlohe (e)! Niečo v dote
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RVcurve.png" alt="obrázok" loading="lazy" style="width:49%"><img class="invert" src="RVcurve-star.png" alt="obrázok" loading="lazy" style="width:49%"></div>
+<div class="fig-images"><img class="invert" src="RVcurve.png" alt="obrázok" loading="lazy" style="width:24.0rem"><img class="invert" src="RVcurve-star.png" alt="obrázok" loading="lazy" style="width:24.0rem"></div>
 
 <figcaption>
 
@@ -250,7 +252,7 @@ Elipsa má jednu nepríjemnú vlastnosť – ak máme bodmi pokrytý len nejaký
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Astrometric-orbit2.png" alt="obrázok" loading="lazy" style="width:77%"><img class="invert" src="Astrometric-orbit3.png" alt="obrázok" loading="lazy" style="width:77%"></div>
+<div class="fig-images"><img class="invert" src="Astrometric-orbit2.png" alt="obrázok" loading="lazy" style="width:37.7rem"><img class="invert" src="Astrometric-orbit3.png" alt="obrázok" loading="lazy" style="width:37.7rem"></div>
 
 <figcaption>
 
@@ -418,7 +420,7 @@ Graf je nakreslený na obr. 4.<span class="subbody">[60 b]</span>
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="HRD.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="HRD.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 

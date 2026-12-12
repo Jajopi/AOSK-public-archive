@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
 ---
 
 ## Zadanie

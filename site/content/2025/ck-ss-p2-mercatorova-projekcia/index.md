@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -35,7 +36,7 @@ V tejto úlohe sa zameriame aj na Mercatorovu projekciu, ktorá je o niečo viac
 
 <figure>
 
-<div class="fig-images"><img src="CK-SS-prak2.png" alt="obrázok" loading="lazy" style="width:80%"><img src="CK-SS-prak1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="CK-SS-prak2.png" alt="obrázok" loading="lazy" style="width:17.6rem"><img src="CK-SS-prak1.png" alt="obrázok" loading="lazy" style="width:22.1rem"></div>
 
 <figcaption>
 
@@ -132,7 +133,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Mercator.png" alt="obrázok" loading="lazy" style="width:71%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Mercator.png" alt="obrázok" loading="lazy" style="width:34.8rem"></div>
 
 <figcaption>
 
@@ -143,7 +144,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-Prakticka-1.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="CK-Prakticka-1.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -261,7 +262,7 @@ Súradnice na mape v Mercatorovej projekcii získame obráteným procesom popís
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-mercator-riesenie2.png" alt="obrázok" loading="lazy" style="width:69%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-mercator-riesenie2.png" alt="obrázok" loading="lazy" style="width:33.8rem"></div>
 
 <figcaption>
 
@@ -272,7 +273,7 @@ Súradnice na mape v Mercatorovej projekcii získame obráteným procesom popís
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-Prakticka-2.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="CK-Prakticka-2.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -283,6 +284,9 @@ Súradnice na mape v Mercatorovej projekcii získame obráteným procesom popís
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Aj keď práca s papierovou mapou, pravítkom a ceruzkou sa môže zdať v astronómii zbytočná, môže nám aspoň ukázať genialitu tvorcov rôznych máp a projekcií, ktorí sa rozhodli popasovať s neľahkou úlohou mapovania plochy trojrozmernej sféry na dvojrozmerný papier.
+
+</details>

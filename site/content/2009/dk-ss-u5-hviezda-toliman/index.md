@@ -92,7 +92,7 @@ Z obrázku vidíme, že je to na zemepisnej šírke $\varphi=60^{\circ}\,50'\,15
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2009_SS_FI_5.svg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2009_SS_FI_5.svg" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 

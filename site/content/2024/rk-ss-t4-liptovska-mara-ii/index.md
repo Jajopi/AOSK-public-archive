@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
+- Sférická astronómia
 ---
 
 ## Zadanie

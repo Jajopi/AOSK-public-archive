@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -90,7 +90,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Obrazok1.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="Obrazok1.png" alt="obrázok" loading="lazy" style="width:22.1rem"></div>
 
 <figcaption>
 
@@ -194,6 +194,9 @@ Veľkosť vektorového súčinu je rovná ploche rovnobežníka, ktorý vznikne 
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Všetci poznáme príbeh misie Apolla 13, ktorej posádka sa po výbuchu jednej z kyslíkových nádrží a neúspešnom pokuse o pristátie na Mesiaci snažila bezpečne vrátiť na Zem. V tomto príklade sme si predstavili túto situáciu a snažili sa pomôcť astronautom bezpečne pristáť.
+
+</details>

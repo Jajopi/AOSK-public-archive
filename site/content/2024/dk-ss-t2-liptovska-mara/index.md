@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -38,7 +38,7 @@ Solárna konštanta $k$ je definovaná ako energia dopadajúca na kolmú plochu.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="liptovska_mara_sinus.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="liptovska_mara_sinus.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -57,7 +57,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="liptovska_mara_vyska_1.svg" alt="obrázok" loading="lazy" style="width:45%"></div>
+<div class="fig-images"><img class="invert" src="liptovska_mara_vyska_1.svg" alt="obrázok" loading="lazy" style="width:22.1rem"></div>
 
 <figcaption>
 

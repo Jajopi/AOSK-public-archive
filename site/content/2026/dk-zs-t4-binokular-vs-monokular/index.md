@@ -22,14 +22,14 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Optika a detektory
 ---
 
 ## Zadanie
 
 <figure>
 
-<div class="fig-images"><img src="binar.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="binar.jpg" alt="obrázok" loading="lazy" style="width:17.1rem"></div>
 
 </figure>
 

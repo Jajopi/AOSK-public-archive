@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -55,9 +56,9 @@ $$
 
 Celý proces dokumentujte a vybrané postupy odôvodnite. Zamerajte sa najmä na výber trojuholníkov, odhad vašich schopností pozorovania, meteorologické a astronomické podmienky, presnosť určenia plochy trojuholníka a spôsob prepojenia výsledkov viacerých meraní. Na meranie polôh hviezd si môžete vyrobiť azimutálny stolček pomocou priloženej grafiky. Obrázok so stupnicou $\left\langle 0^{\circ} \,;\,360^{\circ} \right\rangle$ je horizontálne meradlo a obrázok s dvoma stupnicami $\left\langle 0^{\circ} \,;\,180^{\circ} \right\rangle$ po zložení na polovicu slúži ako meradlo vo vertikálnom smere.
 
-<img class="invert" src="02-Azimut-stupnica-orez.png" style="width:90.0%" alt="image" />
+<img class="invert" src="02-Azimut-stupnica-orez.png" alt="obrázok" loading="lazy" style="width:44.1rem">
 
-<img class="invert" src="03-Vyska-stupnica-orez.png" style="width:90.0%" alt="image" />
+<img class="invert" src="03-Vyska-stupnica-orez.png" alt="obrázok" loading="lazy" style="width:44.1rem">
 
 <details class="solution">
 <summary>Riešenie</summary>
@@ -117,6 +118,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Tento rok o niečo náročnejšia praktická úloha. Preverí najmä schopnosti orientácie na oblohe, kvalitu pozorovania jednoduchými prístrojmi a vlastným okom, ako aj čo-to zo znalostí sférickej geometrie.
+
+</details>

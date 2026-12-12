@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -117,7 +118,7 @@ V poslednej časti úlohy sa pozrieme na ostatné hviezdy a objekty vzdialeného
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mlieko-sever-zad.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="mlieko-sever-zad.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -128,7 +129,7 @@ V poslednej časti úlohy sa pozrieme na ostatné hviezdy a objekty vzdialeného
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mlieko-juh-zad.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="mlieko-juh-zad.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -235,7 +236,7 @@ Najviac galaxií je možné pozorovať predovšetkým na jar, keďže jarnou obl
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mlieko-sever-ries.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="mlieko-sever-ries.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -246,7 +247,7 @@ Najviac galaxií je možné pozorovať predovšetkým na jar, keďže jarnou obl
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="mlieko-juh-ries.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="mlieko-juh-ries.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

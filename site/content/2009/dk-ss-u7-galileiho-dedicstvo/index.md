@@ -8,7 +8,7 @@ type: prakticka
 typeName: Praktická úloha
 label: Ú7
 weight: 3207
-hasSolution: false
+hasSolution: true
 source: ZAO:I_Zadania/10_Prakticke/10_SS_DK.tex
 years:
 - '2009'
@@ -19,7 +19,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Fotometria a spektroskopia
+- Optika a detektory
 collection: ZAO
 ---
 
@@ -53,8 +55,13 @@ Pomôcka: skúste pozorovať túto oblasť oblohy malým ďalekohľadom. Postupn
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2009_SS_DK_7.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2009_SS_DK_7.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 
-<p class="missing">Riešenie tejto úlohy sa nezachovalo.</p>
+<details class="solution">
+<summary>Riešenie</summary>
+
+Bude doplnené čoskoro.
+
+</details>

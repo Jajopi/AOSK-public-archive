@@ -23,7 +23,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -36,7 +37,7 @@ Na základe premietnutej oblohy takisto vyriešte ďalšie priložené úlohy (a
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planetarkoCast1.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="planetarkoCast1.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -49,7 +50,7 @@ Na základe premietnutej oblohy takisto vyriešte ďalšie priložené úlohy (a
 |:--:|:--:|:--:|:--:|:--:|
 |  |  |  |  |  |
 | číslo krížika: | číslo krížika: | číslo krížika: | číslo krížika: | číslo krížika: |
-| ![image](1-M31.jpg) | ![image](2-M57.png) | ![image](3-M16.png) | ![image](4-M104.jpg) | ![image](5-M45.jpg) |
+| <img src="1-M31.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="2-M57.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="3-M16.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="4-M104.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="5-M45.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> |
 | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom |
 |  |  |  |  |  |
 | názov alebo označenie | názov alebo označenie | názov alebo označenie | názov alebo označenie | názov alebo označenie |
@@ -59,7 +60,7 @@ Na základe premietnutej oblohy takisto vyriešte ďalšie priložené úlohy (a
 |:--:|:--:|:--:|:--:|:--:|
 |  |  |  |  |  |
 | číslo krížika: | číslo krížika: | číslo krížika: | číslo krížika: | číslo krížika: |
-| ![image](6-Sun.jpg) | ![image](7-Venus.jpg) | ![image](8-Betelgeuse.png) | ![image](9-Pluto.png) | ![image](10-Oumuamua.jpg) |
+| <img src="6-Sun.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="7-Venus.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="8-Betelgeuse.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="9-Pluto.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="10-Oumuamua.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> |
 | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom |
 |  |  |  |  |  |
 | názov alebo označenie | názov alebo označenie | názov alebo označenie | názov alebo označenie | názov alebo označenie |
@@ -316,7 +317,7 @@ Južná koruna CrA
 |:--:|:--:|:--:|:--:|:--:|
 |  |  |  |  |  |
 | číslo krížika: 2 | číslo krížika: 5 | číslo krížika: 3 | číslo krížika: | číslo krížika: 8 |
-| ![image](1-M31.jpg) | ![image](2-M57.png) | ![image](3-M16.png) | ![image](4-M104.jpg) | ![image](5-M45.jpg) |
+| <img src="1-M31.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="2-M57.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="3-M16.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="4-M104.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="5-M45.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> |
 | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom |
 |  |  |  |  |  |
 | M31/ M32/ M110 | M57/ Prstenec | M16/ Orlia hmlovina | M104/ Sombrero | M45/ Plejády |
@@ -326,7 +327,7 @@ Južná koruna CrA
 |:--:|:--:|:--:|:--:|:--:|
 |  |  |  |  |  |
 | číslo krížika: 1 | číslo krížika: 7 | číslo krížika: | číslo krížika: 4 | číslo krížika: 6 |
-| ![image](6-Sun.jpg) | ![image](7-Venus.jpg) | ![image](8-Betelgeuse.png) | ![image](9-Pluto.png) | ![image](10-Oumuamua.jpg) |
+| <img src="6-Sun.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="7-Venus.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="8-Betelgeuse.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="9-Pluto.png" alt="obrázok" loading="lazy" style="width:12.7rem"> | <img src="10-Oumuamua.jpg" alt="obrázok" loading="lazy" style="width:12.7rem"> |
 | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom | NAD / POD obzorom |
 |  |  |  |  |  |
 | Slnko | Venuša | $\beta$ Ori/ Betelgeuse | Pluto | ’Oumuamua |

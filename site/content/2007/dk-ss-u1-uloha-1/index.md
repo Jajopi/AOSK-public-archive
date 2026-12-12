@@ -136,7 +136,7 @@ Počas jesennej rovnodennosti je ekliptikálna dĺžka Slnka $180^{\circ}$, ekli
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2007_SS_DK_1.png" alt="obrázok" loading="lazy" style="width:40%"></div>
+<div class="fig-images"><img class="invert" src="AO2007_SS_DK_1.png" alt="obrázok" loading="lazy" style="width:19.6rem"></div>
 
 </figure>
 

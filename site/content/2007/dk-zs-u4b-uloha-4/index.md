@@ -19,7 +19,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Sférická astronómia
 collection: ZAO
 ---
 

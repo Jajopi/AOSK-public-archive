@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -51,7 +52,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"></div>
+<div class="fig-images"><img class="invert" src="AO-ZS-RK-mapa1.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -62,7 +63,7 @@ topics:
 
 <figure>
 
-<div class="fig-images"></div>
+<div class="fig-images"><img class="invert" src="AO-ZS-RK-mapa2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

@@ -22,14 +22,15 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Fyzika hviezd a planét
 ---
 
 ## Zadanie
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:45%"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:45%"></div>
+<div class="fig-images"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:6.9rem"><img class="invert" src="dinosaurus.png" alt="obrázok" loading="lazy" style="width:6.9rem"></div>
 
 <figcaption>
 
@@ -62,7 +63,7 @@ Oba režimy rozptylu vidno na dekadicky logaritmickom grafe 2 (krivka vľavo), k
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Rayleigh-Mie-svk-popis.png" alt="obrázok" loading="lazy" style="width:100%"><img class="invert" src="spektralna-reflektancia.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Rayleigh-Mie-svk-popis.png" alt="obrázok" loading="lazy" style="width:24.0rem"><img class="invert" src="spektralna-reflektancia.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 
@@ -151,7 +152,7 @@ Využijúc definíciu relatívnej frekvencie ako $\linfrac{2\pi r_s}{\lambda}$ a
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Rayleigh-Mie-svk-popis-3body.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="Rayleigh-Mie-svk-popis-3body.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 

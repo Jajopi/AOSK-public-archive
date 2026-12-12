@@ -22,7 +22,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fyzika hviezd a planét
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -137,7 +139,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_SS_RK_Graf.jpg" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="AO_SS_RK_Graf.jpg" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 

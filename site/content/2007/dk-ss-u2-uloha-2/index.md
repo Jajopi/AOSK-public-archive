@@ -54,7 +54,7 @@ V akom poradí nastáva vstup mesiaca a jeho tieňa pri zmieňovaných aspektoch
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2007_SS_DK_2_1.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2007_SS_DK_2_1.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 
@@ -94,7 +94,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2007_SS_DK_2_2.svg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2007_SS_DK_2_2.svg" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 

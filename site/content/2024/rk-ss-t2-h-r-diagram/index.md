@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
 ---
 
 ## Zadanie
@@ -77,7 +77,7 @@ hviezda hlavnej postupnosti s polomerom 10-krát väčším ako je polomer Slnka
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="HRdiagram.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="HRdiagram.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -130,7 +130,7 @@ Poloha Slnka je nakreslená na obrázku 2 a označená číslom 4.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="HRdiagram_riesenie.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="HRdiagram_riesenie.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 

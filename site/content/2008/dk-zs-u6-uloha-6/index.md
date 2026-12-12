@@ -32,7 +32,7 @@ Najväčšia uhlová vzdialenosť medzi Venušou a Slnkom pri pozorovaní zo Zem
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_6.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_6.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

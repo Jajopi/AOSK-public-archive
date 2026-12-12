@@ -111,7 +111,7 @@ Vypočítajte či je možné aby snímač zachytil bolid, ak viete, že priepust
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_DK_2_1.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_DK_2_1.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -122,7 +122,7 @@ Vypočítajte či je možné aby snímač zachytil bolid, ak viete, že priepust
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_DK_2_2.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_DK_2_2.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 

@@ -32,7 +32,7 @@ V ktorej zemepisnej šírke a pre hviezdy s akou deklináciou platí, že ich ho
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2016_ZS_DK_1_2.svg" alt="obrázok" loading="lazy" style="width:40%"></div>
+<div class="fig-images"><img class="invert" src="AO2016_ZS_DK_1_2.svg" alt="obrázok" loading="lazy" style="width:19.6rem"></div>
 
 </figure>
 

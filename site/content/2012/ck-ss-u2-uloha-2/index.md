@@ -34,7 +34,7 @@ Pozorujeme zatmenie Mesiaca, to znamená, že Mesiac je v Splne a na nebeskej sf
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2012_SS_FI_2.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2012_SS_FI_2.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 

@@ -1,4 +1,15 @@
 {
+ "2007/ck-ss-u2-uloha-2": [
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Zatmenie Mesiaca",
+   "url": "2020/dk-ss-u3-zatmenie-mesiaca/",
+   "year": 2020
+  }
+ ],
  "2007/ck-ss-u3-uloha-3": [
   {
    "category": "SŠ",
@@ -32,6 +43,81 @@
    "year": 2018
   }
  ],
+ "2007/ck-zs-u5-uloha-5": [
+  {
+   "category": "ZŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 2",
+   "url": "2010/ck-zs-u2-uloha-2/",
+   "year": 2010
+  }
+ ],
+ "2007/dk-ss-u6-astronomicka-pomocka": [
+  {
+   "category": "ZŠ",
+   "label": "Ú6",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Astronomická pomôcka",
+   "url": "2007/dk-zs-u6-astronomicka-pomocka/",
+   "year": 2007
+  }
+ ],
+ "2007/dk-zs-u6-astronomicka-pomocka": [
+  {
+   "category": "SŠ",
+   "label": "Ú6",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Astronomická pomôcka",
+   "url": "2007/dk-ss-u6-astronomicka-pomocka/",
+   "year": 2007
+  }
+ ],
+ "2008/ck-ss-u2-slapove-posobenie-mesiaca": [
+  {
+   "category": "SŠ",
+   "label": "Ú4",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Slapové pôsobenie Mesiaca",
+   "url": "2021/dk-ss-u4-slapove-posobenie-mesiaca/",
+   "year": 2021
+  }
+ ],
+ "2008/ck-ss-u3-vlastny-pohyb-hviezdy": [
+  {
+   "category": "SŠ",
+   "label": "Ú5",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vlastný pohyb hviezdy",
+   "url": "2021/dk-ss-u5-vlastny-pohyb-hviezdy/",
+   "year": 2021
+  }
+ ],
+ "2008/dk-ss-u2-vzdialenost-galaxie": [
+  {
+   "category": "SŠ",
+   "label": "Ú4",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2018/dk-ss-u4-vzdialenost-galaxie/",
+   "year": 2018
+  },
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2021/dk-ss-u3-vzdialenost-galaxie/",
+   "year": 2021
+  }
+ ],
  "2008/dk-zs-u2-uloha-2": [
   {
    "category": "ZŠ",
@@ -41,6 +127,149 @@
    "title": "Obeh kométy",
    "url": "2014/dk-zs-u5-obeh-komety/",
    "year": 2014
+  }
+ ],
+ "2008/dk-zs-u7-nicivy-impakt": [
+  {
+   "category": "ZŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Ničivý impakt",
+   "url": "2015/dk-zs-u3-nicivy-impakt/",
+   "year": 2015
+  }
+ ],
+ "2009/ck-ss-u1-umela-druzica-zeme": [
+  {
+   "category": "SŠ",
+   "label": "Ú1",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Umelá družica Zeme",
+   "url": "2023/dk-ss-u1-umela-druzica-zeme/",
+   "year": 2023
+  }
+ ],
+ "2009/ck-ss-u2-rovnakym-ziarivy-vykon": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Rovnaký žiarivý výkon",
+   "url": "2023/dk-ss-u2-rovnaky-ziarivy-vykon/",
+   "year": 2023
+  }
+ ],
+ "2009/ck-zs-u3-dve-galaxie": [
+  {
+   "category": "ZŠ",
+   "label": "Ú4",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Dve galaxie",
+   "url": "2014/ck-zs-u4-dve-galaxie/",
+   "year": 2014
+  }
+ ],
+ "2009/ck-zs-u4-energia-asteroidu": [
+  {
+   "category": "ZŠ",
+   "label": "Ú3",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Energia asteroidu",
+   "url": "2014/ck-zs-u3-energia-asteroidu/",
+   "year": 2014
+  }
+ ],
+ "2010/ck-zs-u2-uloha-2": [
+  {
+   "category": "ZŠ",
+   "label": "Ú5",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 5",
+   "url": "2007/ck-zs-u5-uloha-5/",
+   "year": 2007
+  }
+ ],
+ "2011/ck-ss-u2-uloha-2": [
+  {
+   "category": "SŠ",
+   "label": "Ú1",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 1",
+   "url": "2015/ck-ss-u1-uloha-1/",
+   "year": 2015
+  }
+ ],
+ "2011/ck-zs-u4-uloha-4": [
+  {
+   "category": "ZŠ",
+   "label": "Ú3",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 3",
+   "url": "2013/ck-zs-u3-uloha-3/",
+   "year": 2013
+  }
+ ],
+ "2013/ck-zs-u3-uloha-3": [
+  {
+   "category": "ZŠ",
+   "label": "Ú4",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 4",
+   "url": "2011/ck-zs-u4-uloha-4/",
+   "year": 2011
+  }
+ ],
+ "2014/ck-ss-u5-dvojhviezda": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Dvojhviezda",
+   "url": "2018/ck-ss-u2-dvojhviezda/",
+   "year": 2018
+  }
+ ],
+ "2014/ck-zs-u3-energia-asteroidu": [
+  {
+   "category": "ZŠ",
+   "label": "Ú4",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Energia asteroidu",
+   "url": "2009/ck-zs-u4-energia-asteroidu/",
+   "year": 2009
+  }
+ ],
+ "2014/ck-zs-u4-dve-galaxie": [
+  {
+   "category": "ZŠ",
+   "label": "Ú3",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Dve galaxie",
+   "url": "2009/ck-zs-u3-dve-galaxie/",
+   "year": 2009
+  }
+ ],
+ "2014/dk-ss-u3-navigacia-lietadla-i": [
+  {
+   "category": "SŠ",
+   "label": "Ú4",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Navigácia lietadla I.",
+   "url": "2022/dk-ss-u4-navigacia-lietadla-i/",
+   "year": 2022
   }
  ],
  "2014/dk-ss-u6-uloha-6": [
@@ -76,6 +305,17 @@
    "year": 2014
   }
  ],
+ "2015/ck-ss-u1-uloha-1": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 2",
+   "url": "2011/ck-ss-u2-uloha-2/",
+   "year": 2011
+  }
+ ],
  "2015/dk-ss-u5-uloha-5": [
   {
    "category": "ZŠ",
@@ -87,6 +327,17 @@
    "year": 2015
   }
  ],
+ "2015/dk-zs-u3-nicivy-impakt": [
+  {
+   "category": "ZŠ",
+   "label": "Ú7",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Ničivý impakt",
+   "url": "2008/dk-zs-u7-nicivy-impakt/",
+   "year": 2008
+  }
+ ],
  "2015/dk-zs-u6-uloha-6": [
   {
    "category": "SŠ",
@@ -96,6 +347,28 @@
    "title": "Úloha 5",
    "url": "2015/dk-ss-u5-uloha-5/",
    "year": 2015
+  }
+ ],
+ "2016/ck-ss-u1-zakrytova-dvojhviezda": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Zákrytová dvojhviezda",
+   "url": "2022/dk-ss-u2-zakrytova-dvojhviezda/",
+   "year": 2022
+  }
+ ],
+ "2016/dk-ss-u2-tepelne-rozsirenie-spektralnej-ciary": [
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Tepelné rozšírenie spektrálnej čiary",
+   "url": "2022/dk-ss-u3-tepelne-rozsirenie-spektralnej-ciary/",
+   "year": 2022
   }
  ],
  "2016/dk-ss-u5-uloha-5": [
@@ -120,6 +393,17 @@
    "year": 2016
   }
  ],
+ "2018/ck-ss-u2-dvojhviezda": [
+  {
+   "category": "SŠ",
+   "label": "Ú5",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Dvojhviezda",
+   "url": "2014/ck-ss-u5-dvojhviezda/",
+   "year": 2014
+  }
+ ],
  "2018/dk-ss-u1-celkova-jasnost-hviezd": [
   {
    "category": "SŠ",
@@ -129,6 +413,26 @@
    "title": "Úloha 6",
    "url": "2007/ck-ss-u6-uloha-6/",
    "year": 2007
+  }
+ ],
+ "2018/dk-ss-u4-vzdialenost-galaxie": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2008/dk-ss-u2-vzdialenost-galaxie/",
+   "year": 2008
+  },
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2021/dk-ss-u3-vzdialenost-galaxie/",
+   "year": 2021
   }
  ],
  "2020/dk-ss-u1-galaxia": [
@@ -142,6 +446,17 @@
    "year": 2007
   }
  ],
+ "2020/dk-ss-u3-zatmenie-mesiaca": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Úloha 2",
+   "url": "2007/ck-ss-u2-uloha-2/",
+   "year": 2007
+  }
+ ],
  "2020/dk-ss-u4-druzica-hipparcos": [
   {
    "category": "SŠ",
@@ -151,6 +466,103 @@
    "title": "Úloha 5",
    "url": "2007/ck-ss-u5-uloha-5/",
    "year": 2007
+  }
+ ],
+ "2021/dk-ss-u3-vzdialenost-galaxie": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2008/dk-ss-u2-vzdialenost-galaxie/",
+   "year": 2008
+  },
+  {
+   "category": "SŠ",
+   "label": "Ú4",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Vzdialenosť galaxie",
+   "url": "2018/dk-ss-u4-vzdialenost-galaxie/",
+   "year": 2018
+  }
+ ],
+ "2021/dk-ss-u4-slapove-posobenie-mesiaca": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Slapové pôsobenie Mesiaca",
+   "url": "2008/ck-ss-u2-slapove-posobenie-mesiaca/",
+   "year": 2008
+  }
+ ],
+ "2021/dk-ss-u5-vlastny-pohyb-hviezdy": [
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Vlastný pohyb hviezdy",
+   "url": "2008/ck-ss-u3-vlastny-pohyb-hviezdy/",
+   "year": 2008
+  }
+ ],
+ "2022/dk-ss-u2-zakrytova-dvojhviezda": [
+  {
+   "category": "SŠ",
+   "label": "Ú1",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Zákrytová dvojhviezda",
+   "url": "2016/ck-ss-u1-zakrytova-dvojhviezda/",
+   "year": 2016
+  }
+ ],
+ "2022/dk-ss-u3-tepelne-rozsirenie-spektralnej-ciary": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Tepelné rozšírenie spektrálnej čiary",
+   "url": "2016/dk-ss-u2-tepelne-rozsirenie-spektralnej-ciary/",
+   "year": 2016
+  }
+ ],
+ "2022/dk-ss-u4-navigacia-lietadla-i": [
+  {
+   "category": "SŠ",
+   "label": "Ú3",
+   "round": "DK",
+   "roundName": "Domáce kolo",
+   "title": "Navigácia lietadla I.",
+   "url": "2014/dk-ss-u3-navigacia-lietadla-i/",
+   "year": 2014
+  }
+ ],
+ "2023/dk-ss-u1-umela-druzica-zeme": [
+  {
+   "category": "SŠ",
+   "label": "Ú1",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Umelá družica Zeme",
+   "url": "2009/ck-ss-u1-umela-druzica-zeme/",
+   "year": 2009
+  }
+ ],
+ "2023/dk-ss-u2-rovnaky-ziarivy-vykon": [
+  {
+   "category": "SŠ",
+   "label": "Ú2",
+   "round": "CK",
+   "roundName": "Celoštátne kolo",
+   "title": "Rovnakým žiarivý výkon",
+   "url": "2009/ck-ss-u2-rovnakym-ziarivy-vykon/",
+   "year": 2009
   }
  ]
 }

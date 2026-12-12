@@ -29,7 +29,7 @@ Zákrytová dvojhviezda má obežnú periódu 30 dní. Svetelná krivka na obrá
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1.svg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1.svg" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 
@@ -76,7 +76,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1_2.png" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2015_SS_FI_1_2.png" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 

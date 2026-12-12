@@ -32,7 +32,7 @@ Planétka, na ktorej má svoje sídlo Malý princ je takmer dokonalá guľa. Mal
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_3.png" alt="obrázok" loading="lazy" style="width:40%"></div>
+<div class="fig-images"><img class="invert" src="AO2008_ZS_DK_3.png" alt="obrázok" loading="lazy" style="width:19.6rem"></div>
 
 </figure>
 

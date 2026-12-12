@@ -22,7 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fyzika hviezd a planét
 ---
 
 ## Zadanie
@@ -59,7 +60,7 @@ Zmenou rozloženia magnetického poľa Slnka sa mení jeho povrchová aktivita, 
 
 <figure>
 
-<div class="fig-images"><img src="slnecna1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="slnecna1.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -102,7 +103,7 @@ V tejto úlohe budeme pracovať s motýlikovým diagramom na obr. 1. Ako bolo vy
 
 <figure>
 
-<div class="fig-images"><img src="slnecna2.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img src="slnecna2.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -121,7 +122,7 @@ V nasledujúcej podúlohe vynesieme hodnoty z tabuľky 1 do grafu<span class="su
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="slnecna-sken-radouprava.jpg" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="slnecna-sken-radouprava.jpg" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -152,7 +153,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="slnecna3.jpg" alt="obrázok" loading="lazy" style="width:77%"></div>
+<div class="fig-images"><img class="invert" src="slnecna3.jpg" alt="obrázok" loading="lazy" style="width:37.7rem"></div>
 
 <figcaption>
 
@@ -182,7 +183,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="slnecna7.png" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="slnecna7.png" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -205,6 +206,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Motýlikový diagram, ktorému je venovaná táto úloha, je veľmi užitočným a názorným nástrojom na skúmanie vzniku a zániku slnečných škvŕn.
+
+</details>

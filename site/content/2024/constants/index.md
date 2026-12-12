@@ -159,7 +159,7 @@ build:
 </tr>
 <tr>
 <td style="text-align: left;"></td>
-<td colspan="3" rowspan="7" style="text-align: center;"><img class="invert" src="tikz.png" alt="image" /></td>
+<td colspan="3" rowspan="7" style="text-align: center;"><img class="invert" src="tikz.png" alt="obrázok" loading="lazy"></td>
 </tr>
 <tr>
 <td style="text-align: left;"></td>

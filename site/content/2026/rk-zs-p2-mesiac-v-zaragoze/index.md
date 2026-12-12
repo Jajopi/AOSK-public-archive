@@ -22,7 +22,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Geometria a čas
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie

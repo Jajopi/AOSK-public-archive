@@ -23,7 +23,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -162,6 +163,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Druhý zo série príkladov zameraných na možnú zrážku našej galaxie s galaxiou v Androméde ($\messier{31}$). Najnovšie modely zarátavajúce gravitáciu malých galaxií (Magelanove mraky alebo $\messier{31}$) výrazne znížili pravdepodobnosť zrážky Mliečnej cesty a $\messier{31}$.
+
+</details>

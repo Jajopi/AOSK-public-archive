@@ -19,7 +19,7 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
 collection: ZAO
 ---
 

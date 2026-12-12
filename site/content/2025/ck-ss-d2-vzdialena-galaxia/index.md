@@ -22,7 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Kozmológia
 ---
 
 ## Zadanie
@@ -230,7 +231,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="PNLF-XKCD.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="PNLF-XKCD.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -241,7 +242,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-XKCD2.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-XKCD2.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -252,7 +253,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="MM-XKCD2.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="MM-XKCD2.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 
@@ -263,7 +264,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img src="GCLF.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="GCLF.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -274,7 +275,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-Ha.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-Ha.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -285,7 +286,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-Hb.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-Hb.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -296,7 +297,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-La.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-La.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -307,7 +308,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-OIII.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-OIII.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -318,7 +319,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="T-F-SII.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="T-F-SII.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -329,7 +330,7 @@ Význam veličín zo vzťahu (3) je vysvetlený v náčrte grafu 3.
 
 <figure>
 
-<div class="fig-images"><img src="Galaxy.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="Galaxy.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -391,7 +392,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="PNLF-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img src="PNLF-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -422,7 +423,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="GCLF-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:75%"></div>
+<div class="fig-images"><img class="invert" src="GCLF-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:36.8rem"></div>
 
 <figcaption>
 
@@ -546,7 +547,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="Ha-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="Ha-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -557,7 +558,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="Hb-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="Hb-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -568,7 +569,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="La-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="La-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -579,7 +580,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="OIII-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="OIII-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -590,7 +591,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="SII-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="SII-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -601,7 +602,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="inc-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="inc-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -634,7 +635,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img src="MM-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img src="MM-solution-plot.jpg" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -671,6 +672,9 @@ Stále je ale dobré si všimnúť, že aj za použitia štyroch rôznych meran�
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Rád v dátovkách kombinujem viacero metód a spôsobov ako sa dopracovať k výsledku, pričom najpresnejší výsledok človek dostane, ak správne skombinuje všetky. Konkrétna podoba je odvodená od mojej skúšky z predmetu ”Entfernungsbestimmung im Kosmos” (určovanie vzdialeností vo vesmíre) na vysokej škole. Vo výsledku je potrebné poprepájať vlastné znalosti so všetkým, čo je ponúknuté v zadaní úlohy.
+
+</details>

@@ -19,7 +19,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
 collection: ZAO
 ---
 
@@ -76,7 +77,7 @@ Vodík je vo vesmíre najviac zastúpený prvok. Prečo teda spektru hmloviny ne
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_1.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_1.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -87,7 +88,7 @@ Vodík je vo vesmíre najviac zastúpený prvok. Prečo teda spektru hmloviny ne
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_2.png" alt="obrázok" loading="lazy" style="width:66%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_2.png" alt="obrázok" loading="lazy" style="width:32.3rem"></div>
 
 <figcaption>
 
@@ -98,7 +99,7 @@ Vodík je vo vesmíre najviac zastúpený prvok. Prečo teda spektru hmloviny ne
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_3.jpg" alt="obrázok" loading="lazy" style="width:88%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Spektrum_3.jpg" alt="obrázok" loading="lazy" style="width:43.1rem"></div>
 
 <figcaption>
 
@@ -152,7 +153,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2021_Dodovka_BPT.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO_2021_Dodovka_BPT.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 
@@ -170,7 +171,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2021_Dodovka_hustota.jpg" alt="obrázok" loading="lazy" style="width:75%"></div>
+<div class="fig-images"><img class="invert" src="AO_2021_Dodovka_hustota.jpg" alt="obrázok" loading="lazy" style="width:36.8rem"></div>
 
 </figure>
 

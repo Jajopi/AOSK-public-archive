@@ -48,7 +48,7 @@ Jej paralaxu, tangenciálnu a radiálnu rýchlosť a zdanlivú hviezdnu veľkos�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_DK_5.svg" alt="obrázok" loading="lazy" style="width:20%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_DK_5.svg" alt="obrázok" loading="lazy" style="width:9.8rem"></div>
 
 </figure>
 

@@ -23,7 +23,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -188,6 +189,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Tretí zo série príkladov, ktorý sa zoberá Mliečnou cestou a galaxiou v Androméde. Tentoraz sa pozrieme do ďalekej budúcnosti a pokúsime sa odhadnúť ako bude galaxia $\messier{31}$ vyzerať na nočnej oblohe.
+
+</details>

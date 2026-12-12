@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -124,7 +125,7 @@ Dobrodruh počas roka 2026 cestuje po svete a zakresľuje si mapy hviezdnej oblo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-A-zad.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-A-zad.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -135,7 +136,7 @@ Dobrodruh počas roka 2026 cestuje po svete a zakresľuje si mapy hviezdnej oblo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-B-zad.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-B-zad.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -146,7 +147,7 @@ Dobrodruh počas roka 2026 cestuje po svete a zakresľuje si mapy hviezdnej oblo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-C-zad.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-C-zad.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -157,7 +158,7 @@ Dobrodruh počas roka 2026 cestuje po svete a zakresľuje si mapy hviezdnej oblo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-D-zad.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-D-zad.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -168,7 +169,7 @@ Dobrodruh počas roka 2026 cestuje po svete a zakresľuje si mapy hviezdnej oblo
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-E-zad.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-E-zad.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -255,7 +256,7 @@ V mapách 6 až 10 je zakreslená jedna z mnohých možných kombinácií deep-s
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-A-ries.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-A-ries.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -266,7 +267,7 @@ V mapách 6 až 10 je zakreslená jedna z mnohých možných kombinácií deep-s
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-B-ries.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-B-ries.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -277,7 +278,7 @@ V mapách 6 až 10 je zakreslená jedna z mnohých možných kombinácií deep-s
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-C-ries.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-C-ries.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -288,7 +289,7 @@ V mapách 6 až 10 je zakreslená jedna z mnohých možných kombinácií deep-s
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-D-ries.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-D-ries.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -299,7 +300,7 @@ V mapách 6 až 10 je zakreslená jedna z mnohých možných kombinácií deep-s
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="dobrodruh-E-ries.png" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="dobrodruh-E-ries.png" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 

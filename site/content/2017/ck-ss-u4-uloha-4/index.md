@@ -29,7 +29,7 @@ collection: ZAO
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_4.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_4.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -45,7 +45,7 @@ Odmeriame vzdialenosť hviezd na fotke a rozmery fotky, z toho dokážeme vypoč
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_4_2.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_4_2.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

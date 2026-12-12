@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -64,6 +64,9 @@ Takže vidíme, že tok z Mesiaca je $10\,000$-krát väčší ako z jednej hvie
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Veľmi jednoduchá úloha z oblasti diferenciálnej fotometrie, čo je len zložito pomenované porovnávanie jasnosti objektov. Slúži na oboznámenie študenta s prácou s magnitúdami.
+
+</details>

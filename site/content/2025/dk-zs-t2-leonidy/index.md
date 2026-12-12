@@ -88,6 +88,9 @@ Teda napríklad pre severný pól (zemepisnú šírku $90^{\circ}$) musí byť r
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Ľudia sa počas pozorovania tohto intenzívneho meteorického dažďa báli, čo sa to deje.
+
+</details>

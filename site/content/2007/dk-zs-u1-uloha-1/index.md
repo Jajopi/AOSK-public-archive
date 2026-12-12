@@ -34,7 +34,7 @@ Planéta je v najväčšej/najmenšej vzdialenosti od Zeme v momente, kedy sa sp
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2007_ZS_DK_1-png.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2007_ZS_DK_1-png.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 

@@ -46,7 +46,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2018_SS_DK_2.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2018_SS_DK_2.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 

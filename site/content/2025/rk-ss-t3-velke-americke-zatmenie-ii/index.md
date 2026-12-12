@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -52,7 +52,7 @@ Naším cieľom je zistiť zemepisnú šírku $\varphi_{M_1}$ tohto najsevernej�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO-2025-RK-SS-Zatmenie-CV.svg" alt="obrázok" loading="lazy" style="width:58%"></div>
+<div class="fig-images"><img class="invert" src="AO-2025-RK-SS-Zatmenie-CV.svg" alt="obrázok" loading="lazy" style="width:28.4rem"></div>
 
 <figcaption>
 
@@ -89,7 +89,7 @@ Rovnakým spôsobom riešime aj prípad letu z Houstonu do Frankfurtu. Najskôr 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO-2025-RK-SS-Zatmenie-HF.svg" alt="obrázok" loading="lazy" style="width:58%"></div>
+<div class="fig-images"><img class="invert" src="AO-2025-RK-SS-Zatmenie-HF.svg" alt="obrázok" loading="lazy" style="width:28.4rem"></div>
 
 <figcaption>
 

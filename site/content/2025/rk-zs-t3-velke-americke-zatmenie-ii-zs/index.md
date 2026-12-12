@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -46,7 +46,7 @@ Nakreslíme si podobný obrázok ako pri riešení úlohy z domáceho kola. V to
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO-2025-RK-ZS-Zatmenie-1.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO-2025-RK-ZS-Zatmenie-1.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 <figcaption>
 

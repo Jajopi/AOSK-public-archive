@@ -93,7 +93,7 @@ Za 5 miliárd rokov?
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_1.png" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -116,7 +116,7 @@ Bol by možný život pod zrkadlami počas stabilnej fázy zakrúžkovanej na ob
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_2.png" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -219,7 +219,7 @@ $1{,}65\,\mathit{L}_\Sun$ ,
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_3.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_3.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 
@@ -275,7 +275,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_4.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2021_SS_FI_3_4.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 

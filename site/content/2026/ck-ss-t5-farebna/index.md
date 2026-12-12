@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -171,6 +171,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 V tomto príklade chýbali hodnoty referenčných tokov pre nulovú magnitúdu v jednotlivých filtroch. Pre korektnosť úlohy som preto tieto toky do zadania pridal za cenu miernej odlišnosti od originálnej úlohy riešenej na celoslovenskom kole. Ďakujem Peťovi Švrlovi za túto správnu pripomienku.
+
+</details>

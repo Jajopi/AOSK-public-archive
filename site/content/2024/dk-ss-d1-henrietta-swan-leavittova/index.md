@@ -22,7 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -83,7 +84,7 @@ Ako prvé sa môžeme pozrieť na to ako vyzerá graf 1 keď si ho necháme nakr
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK_SS_HSL.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="DK_SS_HSL.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -94,7 +95,7 @@ Ako prvé sa môžeme pozrieť na to ako vyzerá graf 1 keď si ho necháme nakr
 
 <figure>
 
-<div class="fig-images"><img src="DK_SS_HSL-Handdraw.jpg" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img src="DK_SS_HSL-Handdraw.jpg" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 <figcaption>
 
@@ -176,7 +177,7 @@ Ak máme model ktorý disponuje možnosťou ”štatistika” alebo ”tabuľka�
 
 <figure>
 
-<div class="fig-images"><img src="HSL_calc-2.png" alt="obrázok" loading="lazy" style="width:75%"></div>
+<div class="fig-images"><img src="HSL_calc-2.png" alt="obrázok" loading="lazy" style="width:36.8rem"></div>
 
 <figcaption>
 
@@ -206,7 +207,7 @@ Dôležité je si povšimnúť jednej zákernej veci. Konštanta $B$ má jednotk
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="HSL_origos-2.png" alt="obrázok" loading="lazy" style="width:75%"></div>
+<div class="fig-images"><img class="invert" src="HSL_origos-2.png" alt="obrázok" loading="lazy" style="width:36.8rem"></div>
 
 <figcaption>
 

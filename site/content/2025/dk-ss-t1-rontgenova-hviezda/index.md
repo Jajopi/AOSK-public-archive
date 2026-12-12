@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -50,6 +50,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Úloha predstavuje ozajstné elementy práce s magnitúdami. Jedinou zaujímavosťou je finálny číselný výsledok, ktorý môže byť značne prekvapivý, i keď už na prvý pohľad na čísla v zadaní odhadnuteľný.
+
+</details>

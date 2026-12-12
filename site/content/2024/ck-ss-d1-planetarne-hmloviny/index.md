@@ -22,7 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
 ---
 
 ## Zadanie
@@ -84,7 +85,7 @@ Snažte sa o maximálnu možnú presnosť výsledku a výslednej chyby, pretože
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Planet-0.png" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Planet-0.png" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -96,7 +97,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Planet-1.png" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Planet-1.png" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -108,7 +109,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Planet-2.png" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Planet-2.png" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -120,7 +121,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Planet-3.png" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Planet-3.png" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -132,7 +133,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Planet-4.png" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Planet-4.png" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -144,7 +145,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="P1.png" alt="obrázok" loading="lazy" style="width:89%"></div>
+<div class="fig-images"><img class="invert" src="P1.png" alt="obrázok" loading="lazy" style="width:43.6rem"></div>
 
 <figcaption>
 
@@ -155,7 +156,7 @@ Dáta Prevzaté z: Williams College and the University of Oklahoma <https://web.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="P2.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="P2.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -237,7 +238,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-1.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-1.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -249,7 +250,7 @@ doplnený o riešenie a poznámky.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -260,7 +261,7 @@ doplnený o riešenie a poznámky.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-3.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-3.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -271,7 +272,7 @@ doplnený o riešenie a poznámky.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-4.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-4.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -282,7 +283,7 @@ doplnený o riešenie a poznámky.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-5.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-5.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -293,7 +294,7 @@ doplnený o riešenie a poznámky.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="planet-r-6.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="planet-r-6.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

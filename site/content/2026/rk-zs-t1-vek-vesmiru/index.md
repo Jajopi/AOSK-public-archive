@@ -23,7 +23,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Kozmológia
 ---
 
 ## Zadanie
@@ -127,6 +127,9 @@ Dostali sme vek vesmíru približne 2 miliardy rokov. Súčasné kozmologické m
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Túto úlohu sme do Astronomickej olympiády zaradili na počesť nášho organizátora Samuela Amricha. Samo v roku 2024 navrhoval do súťaže toľko úloh, že mohol sám poskladať celý ročník. V našich archívoch sa preto stále nachádzajú úlohy s jeho menom a rozhodli sme sa dve z nich spracovať, jednu v základoškolskej a druhú v stredoškolskej kategórii.
+
+</details>

@@ -22,7 +22,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fyzika hviezd a planét
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -75,7 +76,7 @@ Nasledujúce úlohy riešte pre planéty b – g:
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="TRAPPIST-1.jpg" alt="obrázok" loading="lazy" style="width:92%"></div>
+<div class="fig-images"><img class="invert" src="TRAPPIST-1.jpg" alt="obrázok" loading="lazy" style="width:45.1rem"></div>
 
 <figcaption>
 
@@ -209,6 +210,9 @@ Podmienka pre život na exoplanéte podľa našich doterajších vedomostí je v
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Príklad je ukážka toho, že aj s jednoduchými fyzikálnymi modelmi a zákonmi sa dajú robiť celkom dobré odhady vo svete výskumu exoplanét.
+
+</details>

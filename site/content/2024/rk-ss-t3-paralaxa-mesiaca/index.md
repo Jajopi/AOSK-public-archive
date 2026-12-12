@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
 ---
 
 ## Zadanie
@@ -33,7 +33,7 @@ Fotky poskladali do jednej, a to na základe pozícií hviezd v okolí Mesiaca. 
 
 <figure>
 
-<div class="fig-images"><img src="zatmenie_Mesiaca.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="zatmenie_Mesiaca.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -49,7 +49,7 @@ Pretože v Rockville bol Mesiac presne v zenite, priamka spájajúca stred Zeme 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="paralaxa_mesiaca_2.svg" alt="obrázok" loading="lazy" style="width:70%"></div>
+<div class="fig-images"><img class="invert" src="paralaxa_mesiaca_2.svg" alt="obrázok" loading="lazy" style="width:34.3rem"></div>
 
 <figcaption>
 
@@ -68,7 +68,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="paralaxa_mesiaca_1.png" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="paralaxa_mesiaca_1.png" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 <figcaption>
 

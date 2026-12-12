@@ -19,7 +19,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Nebeská mechanika
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -113,7 +115,7 @@ O aký typ prípadného meteoritu sa jedná? Typu priraďte jeden z obrázkov $2
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Bolid_1.png" alt="obrázok" loading="lazy" style="width:55%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Bolid_1.png" alt="obrázok" loading="lazy" style="width:27.0rem"></div>
 
 <figcaption>
 
@@ -124,7 +126,7 @@ O aký typ prípadného meteoritu sa jedná? Typu priraďte jeden z obrázkov $2
 
 <figure>
 
-<div class="fig-images"><img src="I_09_SSFI_Bolid_3.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="I_09_SSFI_Bolid_3.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -135,7 +137,7 @@ O aký typ prípadného meteoritu sa jedná? Typu priraďte jeden z obrázkov $2
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_09_SSFI_Bolid_2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="I_09_SSFI_Bolid_2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -206,7 +208,7 @@ Do milimetrového papiera zakreslíme polohy pozorovateľov, od každého vediem
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2020_Dodovka_graf.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img class="invert" src="AO_2020_Dodovka_graf.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 
@@ -331,7 +333,7 @@ Zo spektra jasne vyplýva, že ide o železný meteorit, čomu zodpovedá obráz
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_2020_Dodovka_spektrum.png" alt="obrázok" loading="lazy" style="width:99%"></div>
+<div class="fig-images"><img class="invert" src="AO_2020_Dodovka_spektrum.png" alt="obrázok" loading="lazy" style="width:48.5rem"></div>
 
 <figcaption>
 

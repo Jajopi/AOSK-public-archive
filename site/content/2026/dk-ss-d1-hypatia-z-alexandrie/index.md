@@ -22,7 +22,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Geometria a čas
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -104,7 +106,7 @@ Pre objekt 3 sme však tento postup aplikovať nemohli, pretože body očividne 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Naskenov-ru-n-graf.jpg" alt="obrázok" loading="lazy" style="width:98%"></div>
+<div class="fig-images"><img class="invert" src="Naskenov-ru-n-graf.jpg" alt="obrázok" loading="lazy" style="width:48.0rem"></div>
 
 <figcaption>
 
@@ -191,7 +193,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Hyp-riesenie.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="Hyp-riesenie.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -206,6 +208,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Táto úloha je venovaná Samovi Amrichovi, lebo viem, že ju mal veľmi rád.
+
+</details>

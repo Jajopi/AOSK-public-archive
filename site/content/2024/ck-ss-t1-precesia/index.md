@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Sférická astronómia
 ---
 
 ## Zadanie

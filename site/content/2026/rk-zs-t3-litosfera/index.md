@@ -105,6 +105,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Ukážka toho, koľko vody v skutočnosti je na našej planéte.
+
+</details>

@@ -22,9 +22,8 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
-warnings:
-- unknown reference \ref{tab:tabulka-1}
+- Dátová analýza
+- Kozmológia
 ---
 
 ## Zadanie
@@ -35,7 +34,7 @@ $$
 v=H_0 \cdot D \, . \tag{1}
 $$
 
-Jednou z najpriamejších metód merania tohto parametra je súčasné určenie radiálnej rýchlosti objektu (napr. zo spektrografu) a jeho vzdialenosti (napr. vďaka štandardným sviečkam). Vašou úlohou bude touto metódou vykonať odhad hodnoty $H_0$. K dispozícii máte dáta v tabuľke ??, ktoré ste obdržali z trojice pozorovacích prístrojov (HST, JWST, VLT).
+Jednou z najpriamejších metód merania tohto parametra je súčasné určenie radiálnej rýchlosti objektu (napr. zo spektrografu) a jeho vzdialenosti (napr. vďaka štandardným sviečkam). Vašou úlohou bude touto metódou vykonať odhad hodnoty $H_0$. K dispozícii máte dáta v tabuľke 1, ktoré ste obdržali z trojice pozorovacích prístrojov (HST, JWST, VLT).
 
 Tieto merania sú však častokrát zaťažené veľkými náhodnými chybami, preto použite iba relevantné dáta z tabuľky. Tie vyneste do grafu na milimetrovom papieri a preložte ich priamkou pomocou pravítka. Zamyslite sa a odôvodnite, či budete fitovať rovnicou v tvare 
 
@@ -50,6 +49,11 @@ y(x)=a \cdot x \, . \tag{3}
 $$
 
 Body sa udeľujú, narozdiel od iných klasických dátových analýz, iba za finálny výsledok a za správnosť postupu, nie za počet vynesených bodov.
+
+<div class="table-caption">
+
+**Tabuľka 1:** Merania radiálnej rýchlosti $v$ v závislosti od vzdialenosti $D$ objektov hlbokého vesmíru. Veličiny $\sigma_{\mathit{D}}$ a $\sigma_{\mathit{v}}$ sú chyby v určení vzdialenosti $D$ a rýchlosti $v$.
+</div>
 
 |  |  |  |  |  |  |  |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
@@ -218,7 +222,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="RK-SS-Rychlostna.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="RK-SS-Rychlostna.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -229,7 +233,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Prezent-cia1AO2025-rychlodatovka.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="Prezent-cia1AO2025-rychlodatovka.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -240,7 +244,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2025-rychloplot.png" alt="obrázok" loading="lazy" style="width:92%"></div>
+<div class="fig-images"><img class="invert" src="AO2025-rychloplot.png" alt="obrázok" loading="lazy" style="width:45.1rem"></div>
 
 <figcaption>
 
@@ -251,6 +255,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Táto dátovka má jeden jasný cieľ, naučiť študenta efektívne operovať s časom a vedieť v krátkom časovom okne priradiť vierohodnosť a užitočnosť konkrétnym meraniam a vynášať do grafu iba tie. Táto znalosť je prospešná nielen v prostredí astronomickej olympiády, ale aj do budúcej kariéry vedca.
+
+</details>

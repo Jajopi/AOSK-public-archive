@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -31,7 +31,7 @@ Vesmírna sonda s celkovou hmotnosťou 300 kg sa vracia z misie v hlbokom vesmí
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="sondapriISS.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="sondapriISS.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 

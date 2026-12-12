@@ -34,7 +34,7 @@ Spojnice Venuše a Marsu so Zemou a Slnkom vytvárajú v danej chvíli pravouhl�
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2016_ZS_DK_2.svg" alt="obrázok" loading="lazy" style="width:50%"></div>
+<div class="fig-images"><img class="invert" src="AO2016_ZS_DK_2.svg" alt="obrázok" loading="lazy" style="width:24.5rem"></div>
 
 </figure>
 

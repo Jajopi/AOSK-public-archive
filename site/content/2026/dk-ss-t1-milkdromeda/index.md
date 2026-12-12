@@ -23,7 +23,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -32,7 +33,7 @@ Je známe, že v dôsledku rozpínania vesmíru sa od nás vzďaľujú objekty v
 
 <figure>
 
-<div class="fig-images"><img src="andromeda-compressed.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="andromeda-compressed.jpg" alt="obrázok" loading="lazy" style="width:19.1rem"></div>
 
 <figcaption>
 
@@ -186,6 +187,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Prvý zo série príkladov zameraných na možnú zrážku našej galaxie s galaxiou v Androméde ($\messier{31}$). Podľa najnovších štúdii je približne 50 percentná šanca na to, že k tejto zrážke naozaj dôjde. Tak či onak, v najbližších miliardách rokov sa bude na čo pozerať.
+
+</details>

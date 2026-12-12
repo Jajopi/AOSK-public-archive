@@ -22,7 +22,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -55,7 +56,7 @@ V mape sú zakreslené 3 významné kružnice, ktoré sú označené písmenami 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_ZS_RK_mapa1.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_ZS_RK_mapa1.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -66,7 +67,7 @@ V mape sú zakreslené 3 významné kružnice, ktoré sú označené písmenami 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO_ZS_RK_mapa2.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="AO_ZS_RK_mapa2.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

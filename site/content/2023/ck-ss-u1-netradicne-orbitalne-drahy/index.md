@@ -175,7 +175,7 @@ Dráha by mala značne pripomínať štvorec.
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2023_SS_FI_1.png" alt="obrázok" loading="lazy" style="width:40%"></div>
+<div class="fig-images"><img class="invert" src="AO2023_SS_FI_1.png" alt="obrázok" loading="lazy" style="width:19.6rem"></div>
 
 </figure>
 

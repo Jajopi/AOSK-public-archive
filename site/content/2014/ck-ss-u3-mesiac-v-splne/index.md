@@ -29,7 +29,7 @@ Na obrázku je snímka Mesiaca pri splne a čiastočnom zatmení Mesiaca 25. 4. 
 
 <figure>
 
-<div class="fig-images"><img src="AO2014_SS_FI_3.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img src="AO2014_SS_FI_3.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 

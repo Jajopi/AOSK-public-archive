@@ -19,7 +19,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -69,7 +70,7 @@ V ktorom mesiaci kulminuje o pravej polnoci miestneho času stred mapy? Vychádz
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="I_10_4_4.png" alt="obrázok" loading="lazy" style="width:85%"></div>
+<div class="fig-images"><img class="invert" src="I_10_4_4.png" alt="obrázok" loading="lazy" style="width:41.6rem"></div>
 
 <figcaption>
 
@@ -135,7 +136,7 @@ Stred mapy sa nachádza zhruba pod hviezdou Antares, blízko hranice súhvezdí 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AOSS_2021_mapa.jpg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AOSS_2021_mapa.jpg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 

@@ -19,7 +19,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Geometria a čas
 collection: ZAO
 ---
 

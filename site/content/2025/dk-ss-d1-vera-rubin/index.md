@@ -22,7 +22,9 @@ categories:
 types:
 - Dátová analýza
 topics:
-- Nezaradené
+- Dátová analýza
+- Fotometria a spektroskopia
+- Kozmológia
 ---
 
 ## Zadanie
@@ -98,7 +100,7 @@ Ak je pre vás úloha na dátovú analýzu doteraz neznáma novinka, môže vám
 
 <figure>
 
-<div class="fig-images"><img src="02-UGC2885-uzke.jpg" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img src="02-UGC2885-uzke.jpg" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 <figcaption>
 
@@ -182,7 +184,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="Rubin-article-plot.png" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="Rubin-article-plot.png" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 <figcaption>
 
@@ -197,7 +199,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="DK-SS-Rubin.jpg" alt="obrázok" loading="lazy" style="width:97%"></div>
+<div class="fig-images"><img class="invert" src="DK-SS-Rubin.jpg" alt="obrázok" loading="lazy" style="width:47.5rem"></div>
 
 <figcaption>
 
@@ -208,6 +210,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Pokračujeme v multiročnej sérií jednoduchých dátových analýz inšpirovaných dôležitými objavmi významných astronómiek a astrofyzičiek.
+
+</details>

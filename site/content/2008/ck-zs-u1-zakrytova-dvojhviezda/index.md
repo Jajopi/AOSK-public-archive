@@ -6,8 +6,8 @@ roundName: Celoštátne kolo
 category: ZŠ
 type: teoria
 typeName: Teória
-label: Ú4
-weight: 2004
+label: Ú1
+weight: 2001
 hasSolution: true
 source: ZAO:I_Zadania/08_Rozsiahle/08_ZS_FI.tex
 years:

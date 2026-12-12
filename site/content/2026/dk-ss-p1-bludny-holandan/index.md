@@ -22,7 +22,9 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Domáce pozorovanie
+- Geometria a čas
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -31,7 +33,7 @@ V tejto úlohe využijete astronómiu a jednoduchú geometriu na záchranu ľuds
 
 <figure>
 
-<div class="fig-images"><img src="holandan_panorama_rotterdamu.jpg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img src="holandan_panorama_rotterdamu.jpg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 

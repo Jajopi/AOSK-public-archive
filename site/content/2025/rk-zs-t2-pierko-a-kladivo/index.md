@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Nebeská mechanika
 ---
 
 ## Zadanie
@@ -159,6 +159,9 @@ Keby bol na Mesiaci vzduch, pôsobilo by medzi pierkom a kladivom trenie, kvôli
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Experiment vykonal astronaut David Scott na Mesiaci počas misie Apollo 15.
+
+</details>

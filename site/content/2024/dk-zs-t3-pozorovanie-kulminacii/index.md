@@ -22,7 +22,7 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -36,7 +36,7 @@ Poloha hornej a dolnej kulminácie hviezdy je znázornená na obrázku 1. Vieme,
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="ZS_DK_kulminacie.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="ZS_DK_kulminacie.svg" alt="obrázok" loading="lazy" style="width:21.1rem"></div>
 
 <figcaption>
 

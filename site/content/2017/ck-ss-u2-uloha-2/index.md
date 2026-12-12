@@ -130,7 +130,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2017_SS_FI_2.svg" alt="obrázok" loading="lazy" style="width:60%"></div>
+<div class="fig-images"><img class="invert" src="AO2017_SS_FI_2.svg" alt="obrázok" loading="lazy" style="width:29.4rem"></div>
 
 </figure>
 

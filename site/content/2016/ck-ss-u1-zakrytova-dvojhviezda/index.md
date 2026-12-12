@@ -27,7 +27,7 @@ collection: ZAO
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2022_SS_DK_2.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2022_SS_DK_2.svg" alt="obrázok" loading="lazy" style="width:8.8rem"></div>
 
 </figure>
 
@@ -40,7 +40,7 @@ Na obrázku nižšie je nakreslený pohľad na systém zboku počas zákrytu. Vi
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2016_SS_FI_1_2.svg" alt="obrázok" loading="lazy" style="width:90%"></div>
+<div class="fig-images"><img class="invert" src="AO2016_SS_FI_1_2.svg" alt="obrázok" loading="lazy" style="width:44.1rem"></div>
 
 </figure>
 
@@ -52,7 +52,7 @@ $$
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="AO2016_SS_FI_1_3.svg" alt="obrázok" loading="lazy" style="width:95%"></div>
+<div class="fig-images"><img class="invert" src="AO2016_SS_FI_1_3.svg" alt="obrázok" loading="lazy" style="width:46.5rem"></div>
 
 </figure>
 

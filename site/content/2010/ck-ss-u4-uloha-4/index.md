@@ -19,7 +19,8 @@ categories:
 types:
 - Praktická úloha
 topics:
-- Nezaradené
+- Praktické úlohy
+- Sférická astronómia
 collection: ZAO
 ---
 
@@ -62,7 +63,7 @@ Poloha pozorovateľa: $50^{\circ}$N, $15^{\circ}$E, čas: 0 hod. 00 min. UTC.
 
 <figure>
 
-<div class="fig-images"><img src="AO2010_SS_FI_4_1.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img src="AO2010_SS_FI_4_1.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 
@@ -70,7 +71,7 @@ Poloha pozorovateľa: $50^{\circ}$N, $15^{\circ}$E, čas: 0 hod. 00 min. UTC.
 
 <figure>
 
-<div class="fig-images"><img src="AO2010_SS_FI_4_2.png" alt="obrázok" loading="lazy" style="width:80%"></div>
+<div class="fig-images"><img src="AO2010_SS_FI_4_2.png" alt="obrázok" loading="lazy" style="width:39.2rem"></div>
 
 </figure>
 

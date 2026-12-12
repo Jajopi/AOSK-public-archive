@@ -23,7 +23,8 @@ categories:
 types:
 - Teória
 topics:
-- Nezaradené
+- Geometria a čas
+- Sférická astronómia
 ---
 
 ## Zadanie
@@ -39,7 +40,7 @@ Podobne ako na Zemi, sa aj na Marse deklinačný uhol Slnka mení v dôsledku na
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-Vrch.png" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-Vrch.png" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -113,7 +114,7 @@ Na obrázku 2 je zemepisná šírka $\varphi$ záporná (lebo sa nachádzame na 
 
 <figure>
 
-<div class="fig-images"><img class="invert" src="CK-SS-VrchnaMarse-obr-v2.svg" alt="obrázok" loading="lazy" style="width:100%"></div>
+<div class="fig-images"><img class="invert" src="CK-SS-VrchnaMarse-obr-v2.svg" alt="obrázok" loading="lazy" style="width:49.0rem"></div>
 
 <figcaption>
 
@@ -184,6 +185,9 @@ $$
 
 </details>
 
-## Komentár autora
+<details class="solution comment">
+<summary>Komentár autora</summary>
 
 Na Marse sa nachádza cez 70 hôr, pričom takmer 30 z nich sú sopečného pôvodu a päť z nich majú výšku väčšiu ako Mount Everest.
+
+</details>
