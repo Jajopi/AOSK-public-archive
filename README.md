@@ -56,8 +56,9 @@ If a new year uses a **new Overleaf layout**, add an adapter class to `tools/aos
 
 Problems from 2007–2023 get their topic from the chapter of the ZAO collection. Other topics are set in
 `tools/tags.yaml` (key = `"<year> <round> <category> <label>"`, e.g. `"2026 CK SŠ D1"`), then `make content`.
-Practical problems get „Praktické úlohy“ (home-round ones „Domáce pozorovanie“ instead) and data-analysis problems
-„Dátová analýza“ automatically.
+Practical problems get „Praktické úlohy“ (home-round ones also „Domáce pozorovanie“) and data-analysis problems
+„Dátová analýza“ automatically. The two type tags are not offered in the search's „Téma“ filter (the „Typ“ filter
+covers them; `typeTopics` in `site/hugo.toml`).
 
 ### Math macros
 

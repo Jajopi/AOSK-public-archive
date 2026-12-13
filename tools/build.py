@@ -34,7 +34,7 @@ CAT_ORDER = {'ZŠ': 0, 'SŠ': 1}
 TYPE_ORDER = {'teoria': 0, 'datovka': 1, 'prakticka': 2}
 UNCATEGORIZED = 'Nezaradené'   # tag of problems without any topic (see tools/tags.yaml)
 # topics given by the problem type (shown with the other topics, searchable)
-TYPE_TAGS = {('prakticka', True): ['Domáce pozorovanie'], ('prakticka', False): ['Praktické úlohy'],
+TYPE_TAGS = {('prakticka', True): ['Praktické úlohy', 'Domáce pozorovanie'], ('prakticka', False): ['Praktické úlohy'],
              ('datovka', True): ['Dátová analýza'], ('datovka', False): ['Dátová analýza']}
 
 
