@@ -25,6 +25,7 @@ types:
 topics:
 - Domáce pozorovanie
 - Nebeská mechanika
+- Praktické úlohy
 - Sférická astronómia
 ---
 

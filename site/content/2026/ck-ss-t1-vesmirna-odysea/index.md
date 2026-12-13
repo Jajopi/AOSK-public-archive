@@ -55,7 +55,7 @@ $$
  kde $a_[it]r$ je zrýchlenie vo vzdialenosti $r$ od osi rotácie, $v_[it]r$ je rýchlosť otáčania valca v tejto vzdialenosti a $r$ je daná vzdialenosť od osi rotácie. Keďže valec, s ktorým počítame, rotuje ako tuhé teleso, bude praktickejšie použiť uhlovú rýchlosť $\omega = v_[it]r/r$. Vyjadríme si rýchlosť pomocou uhlovej rýchlosti ako $v_[it]r = \omega r$ a dosadíme do rovnice pre zrýchlenie 
 
 $$
-a_[it]r = \omega^2 r \,. \qquad\textit{[4\,b]} \tag{2}
+a_[it]r = \omega^2 r \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{2}
 $$
 
  Pasažieri na takejto kozmickej lodi žijú vo vnútornej časti valca, čo znamená, že na nohy pôsobí väčšie zrýchlenie než na hlavu (viď. obrázok 2). Zrýchlenie pôsobiace na nohy môžeme zapísať ako 
@@ -67,7 +67,7 @@ $$
  kde $R$ je polomer valca, teda vzdialenosť podlahy (nôh) od osi otáčania. <span class="subbody">[3 b]</span> Hlava je bližšie k osi otáčania o výšku človeka $h$, teda zrýchlenie pôsobiace na hlavu môžeme zapísať ako 
 
 $$
-a_H = \omega^2 (R - h) \,. \qquad\textit{[3\,b]} \tag{4}
+a_H = \omega^2 (R - h) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{4}
 $$
 
 <figure>
@@ -84,7 +84,7 @@ $$
 Percentuálny rozdiel podľa zadania môžeme zapísať nerovnicou 
 
 $$
-\frac{\omega^2 R - \omega^2 (R -h)}{\omega^2 (R - h)} \leq p \,, \qquad\textit{[4\,b]} \tag{5}
+\frac{\omega^2 R - \omega^2 (R -h)}{\omega^2 (R - h)} \leq p \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{5}
 $$
 
  pokrátime $\omega^2$ a v čitateli sa odčíta $R$ 
@@ -102,13 +102,13 @@ $$
  na pravej strane osamostatníme polomer $R$ a dostaneme 
 
 $$
-R \geq \frac{h}{p} + h \,. \qquad\textit{[3\,b]} \tag{8}
+R \geq \frac{h}{p} + h \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{8}
 $$
 
  Z odvodenej nerovnice vidíme, že pre väčšie $h$ (vyšších ľudí) je nutný väčší polomer lode. Preto dosadíme $h = 2\,\mathrm{m}$ a $p = 0,05$, čím dostaneme podmienku pre polomer 
 
 $$
-\boxed{R \geq 42\,\mathrm{m}}\,. \qquad\textit{[3\,b]} \tag{9}
+\boxed{R \geq 42\,\mathrm{m}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{9}
 $$
 
 </details>

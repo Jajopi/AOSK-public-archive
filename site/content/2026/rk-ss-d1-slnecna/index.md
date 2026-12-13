@@ -144,7 +144,7 @@ $$
  Do grafu sme takisto zakreslili náš odhad minimálnej a maximálnej priamky fitu, z čoho vieme určiť nepresnosti vypočítaných koeficientov. Pre $B$ dostávame minimálnu hodnotu 1864 a maximálnu hodnotu 1872. Nepresnosť je teda približne $\pm 4$. Pre $A$ je minimálna hodnota $(2017-1872)/14 = 10,36$ a maximálna hodnota $(2021-1868)/14 = 10,93$. Nepresnosť zaokrúhlená na jednu platnú cifru je $\pm 0{,}3$. Ako finálny výsledok predpisu priamky dostávame 
 
 $$
-\boxed{y = (10{,}7 \pm 0{,}3) \, x + (1868 \pm 4)} \qquad\textit{[50\,b]} \,. \tag{2}
+\boxed{y = (10{,}7 \pm 0{,}3) \, x + (1868 \pm 4)} \qquad\textcolor{#dc1e78}{\text{\footnotesize [50\,b]}} \,. \tag{2}
 $$
 
  Nesmieme zabudnúť, že v tomto predpise musíme koeficienty $A$ a $B$ zaokrúhliť na taký počet miest, ako zodpovedá chybe merania. Prílišná presnosť by bola nerealistická.
@@ -176,7 +176,7 @@ $$
 
 $$
 \beta = \arcsin \left( \frac{d'}{d} \right) .
-    \qquad\textit{[15\,b]} \tag{4}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{4}
 $$
 
  Pre ozrejmenie prikladáme obrázok 5.
@@ -197,7 +197,7 @@ $$
 Z motýlikového diagramu vieme odmerať $d = 26 \pm 0{,}5\,\mathrm{mm}$, $d'_{max} = 22 \pm 0{,}5\,\mathrm{mm}$, $d'_{min} = -22 \pm 0{,}5\,\mathrm{mm}$. Konkrétne vzdialenosti samozrejme závisia od tlače. Prepočtom na heliografickú šírku pomocou vzorca (4) dostaneme rozpätie 
 
 $$
-\boxed{\beta \in \langle-60^{\circ}\pm4^{\circ} \;;\; 60^{\circ} \pm 4^{\circ} \rangle} \qquad\textit{[15\,b]}. \tag{5}
+\boxed{\beta \in \langle-60^{\circ}\pm4^{\circ} \;;\; 60^{\circ} \pm 4^{\circ} \rangle} \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}}. \tag{5}
 $$
 
 </li>

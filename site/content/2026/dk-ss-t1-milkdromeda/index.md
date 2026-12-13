@@ -86,7 +86,7 @@ Napríklad spektrálnu čiaru H$\alpha$, s laboratórnou vlnovou dĺžkou $\lamb
 $$
 z = \frac{\lambda - \lambda_0}{\lambda_0} =
     \frac{655{,}62\,\mathrm{nm} - 656{,}28\,\mathrm{nm}}{656{,}28\,\mathrm{nm}} \doteq
-    \boxed{-0{,}00101} \,. \qquad\textit{[10\,b]} \tag{1}
+    \boxed{-0{,}00101} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{1}
 $$
 
  Červený posun je definovaný tak, že je kladný pre objekty, ktoré sa od nás vzďaľujú a záporný pre tie, ktoré sa k nám približujú. Vidíme teda, že sa k nám $\messier{31}$ približuje.
@@ -98,13 +98,13 @@ $$
 Pre zistenie radiálnej rýchlosti vzďaľovania, respektíve v našom prípade približovania, využijeme interpretáciu Dopplerovým vzťahom. Pre rýchlosť vzďaľovania $v_r$ dostaneme 
 
 $$
-v_r = cz = c \, \frac{\lambda - \lambda_0}{\lambda_0} \doteq -301\,\mathrm{km}\,{\mathrm{s}}^{-1} \,, \qquad\textit{[10\,b]} \tag{2}
+v_r = cz = c \, \frac{\lambda - \lambda_0}{\lambda_0} \doteq -301\,\mathrm{km}\,{\mathrm{s}}^{-1} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{2}
 $$
 
  kde $c$ je rýchlosť svetla vo vákuu. Rýchlosť vzďaľovania $v_r$ je taktiež záporná, čo znamená, že sa $\messier{31}$ k nám približuje. Hľadaná rýchlosť približovania je preto $v = -v_r$, čiže 
 
 $$
-\boxed{v = 301\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,. \qquad\textit{[5\,b]} \tag{3}
+\boxed{v = 301\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{3}
 $$
 
 </li>
@@ -114,7 +114,7 @@ $$
 Hubblov-Lemaîtrov zákon je daný rovnicou 
 
 $$
-v_H = H_0 \cdot d_0 \,,  \qquad\textit{[3\,b]} \tag{4}
+v_H = H_0 \cdot d_0 \,,  \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{4}
 $$
 
  kde $H_0$ je Hubblova konštanta, ktorej hodnotu vieme nájsť v konštantovníku, a $d_0$ je aktuálna vzdialenosť galaxie $\messier{31}$, ktorá je zadaná v zadaní. Nakoľko sa Hubblova konštanta udáva v megaparsekoch ($\mathrm{Mpc}$), tak potrebujeme premeniť jednotky vzdialenosti z $\mathrm{Mly}$ na $\mathrm{Mpc}$. Pomôžu nám hodnoty $\mathrm{ly}$ a $\mathrm{pc}$ v konštantovníku: 
@@ -131,7 +131,7 @@ Po dosadení do Hubblovho-Lemaîtrovho zákona (4) dostávame
 $$
 v_H = H_0 \cdot d_0 =
     70\,\mathrm{km}\,{\mathrm{s}}^{-1}\,{\mathrm{Mpc}}^{-1} \cdot 0{,}7778\,\mathrm{Mpc} \doteq
-    \boxed{54\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,. \qquad\textit{[7\,b]} \tag{6}
+    \boxed{54\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}} \tag{6}
 $$
 
 Vidíme, že rýchlosť $v_H$ je menšia ako pozorovaná rýchlosť galaxie $v$.
@@ -143,19 +143,19 @@ Vidíme, že rýchlosť $v_H$ je menšia ako pozorovaná rýchlosť galaxie $v$.
 Označme $v_G$ ako vlastnú rýchlosť galaxie $\messier{31}$. Pre pozorovanú rýchlosť $v$, ktorou sa $\messier{31}$ približuje, musí platiť $v = v_G - v_H$, nakoľko vlastná rýchlosť $v_G$ a rýchlosť $v_H$ spôsobená rozpínaním vesmíru smerujú presne opačným smerom. Rýchlosť $v$ je kladná, pretože $v_G>v_H$. Po vyjadrení $v_G$ a presnejšom určení výsledkov podzadaní (b) a (c) máme 
 
 $$
-v_G = 301{,}49\,\mathrm{km}\,{\mathrm{s}}^{-1} + 54{,}45\,\mathrm{km}\,{\mathrm{s}}^{-1} = 355{,}94\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textit{[5\,b]} \tag{7}
+v_G = 301{,}49\,\mathrm{km}\,{\mathrm{s}}^{-1} + 54{,}45\,\mathrm{km}\,{\mathrm{s}}^{-1} = 355{,}94\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 Zmena Hubblovej konštanty zmení výsledok $v_H$ v podzadaní (c). Dostávame 
 
 $$
-v_H' = 10 H_0 \cdot d_0 = 544{,}46\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textit{[5\,b]} \tag{8}
+v_H' = 10 H_0 \cdot d_0 = 544{,}46\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{8}
 $$
 
  Pozorovanú rýchlosť $v'$ určíme analogicky k $v= v_G - v_H$, teda 
 
 $$
-v' = v_G - v_H' = 355{,}94\,\mathrm{km}\,{\mathrm{s}}^{-1} - 544{,}46\,\mathrm{km}\,{\mathrm{s}}^{-1} = -188{,}52\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textit{[5\,b]} \tag{9}
+v' = v_G - v_H' = 355{,}94\,\mathrm{km}\,{\mathrm{s}}^{-1} - 544{,}46\,\mathrm{km}\,{\mathrm{s}}^{-1} = -188{,}52\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{9}
 $$
 
 Keďže nám rýchlosť približovania vychádza ako záporné číslo, tak to znamená, že sa $\messier{31}$ od nás naopak vzďaľuje. Rozpínanie vesmíru v tomto hypotetickom prípade prevládlo nad vlastnou rýchlosťou približovania galaxie $\messier{31}$, a teda nikdy nedôjde k jej zrážke s Mliečnou cestou a vytvoreniu Milkdromédy.
@@ -163,20 +163,20 @@ Keďže nám rýchlosť približovania vychádza ako záporné číslo, tak to z
 Novú pozorovanú vlnovú dĺžku $\lambda'$ spektrálnej čiary H$\alpha$ určíme analogicky ako v (2). Platí 
 
 $$
-v_r' = c \, \frac{\lambda' - \lambda_0}{\lambda_0} = c \left(\frac{\lambda'}{\lambda_0} - 1\right) , \qquad\textit{[6\,b]} \tag{10}
+v_r' = c \, \frac{\lambda' - \lambda_0}{\lambda_0} = c \left(\frac{\lambda'}{\lambda_0} - 1\right) , \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{10}
 $$
 
  kde $v_r'$ je rýchlosť vzďaľovania 
 
 $$
-v_r' = -v' = 188{,}52\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textit{[2\,b]} \tag{11}
+v_r' = -v' = 188{,}52\,\mathrm{km}\,{\mathrm{s}}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{11}
 $$
 
  Vyjadrením $\lambda'$ z (10) dostávame 
 
 $$
 \lambda' = \lambda_0 \left( \frac{v_r'}{c} + 1 \right) \doteq
-    \boxed{656{,}69\,\mathrm{nm}} \,, \qquad\textit{[2\,b]} \tag{12}
+    \boxed{656{,}69\,\mathrm{nm}} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{12}
 $$
 
  teda vlnovú dĺžku o čosi väčšiu ako $\lambda_0$.

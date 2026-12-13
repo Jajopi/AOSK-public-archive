@@ -57,21 +57,21 @@ $$
 
 $$
 t = \frac{1}{H} \,.
-    \qquad\textit{[20\,b]} \tag{5}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [20\,b]}} \tag{5}
 $$
 
 Hodnotu Hubblovej konštanty neberieme z konštantovníka, ale ako hovorí zadanie, vezmeme hodnotu, ktorú nameral Edwin Hubble: 
 
 $$
 H = 500\,\mathrm{km}\,{\mathrm{s}}^{-1}\,{\mathrm{Mpc}}^{-1} \,.
-    \qquad\textit{[5\,b]} \tag{6}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
  Čo vieme dosadiť do vyjadrenia pre čas (5) 
 
 $$
 t = \frac{1}{500\,\mathrm{km}\,{\mathrm{s}}^{-1}\,{\mathrm{Mpc}}^{-1}} \,.
-    \qquad\textit{[5\,b]} \tag{7}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 Ďalej sa potrebujeme pohrať s jednotkami. Využijeme nasledovné prepočty do základných jednotiek sústavy SI: 
@@ -85,7 +85,7 @@ $$
 
 $$
 {\mathrm{Mpc}}^{-1} = \frac{1}{10^{6}\,\mathrm{pc}} = \frac{1}{10^6 \cdot 3{,}262 \cdot 63\,241 \cdot 149\,597\,870\,700\,\mathrm{m}} = \frac{1}{3{,}086 \cdot 10^{22}\,\mathrm{m}} \,.
-    \qquad\textit{[10\,b]} \tag{9}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{9}
 $$
 
 Pri prevode megaparseku ($\mathrm{Mpc}$) na metre ($\mathrm{m}$) sme využili hodnoty z konštantovníka, konkrétne postupne: prevod z parsekov na svetelné roky ($1\,\mathrm{pc} = 3{,}262\,\mathrm{ly}$), prevod zo svetelných rokov na astronomické jednotky ($1\,\mathrm{ly} = 63\,241\,\mathrm{au}$) a prevod z astronomických jednotiek na metre ($1\,\mathrm{au} = 149\,597\,870\,700\,\mathrm{m}$).
@@ -96,7 +96,7 @@ $$
 t = \frac{1}{500\,\cdot 1000\,\mathrm{m} \cdot \cfrac{1}{\mathrm{s}} \cdot \cfrac{1}{3{,}086 \cdot 10^{22}\,\mathrm{m}}} =
     \frac{1}{\cfrac{500 \cdot 1000\,\cancel{{\mathrm{m}}}}{\mathrm{s} \cdot 3{,}086 \cdot 10^{22}\,\cancel{\mathrm{m}}}} =
     \frac{\mathrm{s} \cdot 3{,}086 \cdot 10^{22}}{500\,000} \doteq 6{,}172 \cdot 10^{16}\,\mathrm{s} \,.
-    \qquad\textit{[5\,b]} \tag{10}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{10}
 $$
 
 Nakoniec ostáva previesť sekundy na roky. Využijeme, že: 
@@ -120,7 +120,7 @@ $$
 $$
 t = \frac{6{,}172 \cdot 10^{16}}{31\,557\,600} \, \mathrm{rokov} \doteq
     \boxed{2 \cdot 10^{9}\,\mathrm{rokov}}\,.
-    \qquad\textit{[5\,b]} \tag{16}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{16}
 $$
 
 Dostali sme vek vesmíru približne 2 miliardy rokov. Súčasné kozmologické modely vesmíru odhadujú vek vesmíru na 14 miliárd rokov, teda 7-krát viac ako z meraní Edwina Hubbla.

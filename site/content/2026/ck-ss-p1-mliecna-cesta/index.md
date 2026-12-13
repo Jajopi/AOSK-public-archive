@@ -166,7 +166,7 @@ V deklinácii je galaktický rovník symetrický a jeho rozsah je približne od 
 Vzhľadom na symetriu nám stačí nájsť najsevernejší bod, z ktorého je ešte vidieť najjužnejší bod galaktického rovníka. <span class="subbody">[3 b]</span> Výška hviezdy s deklináciou $\delta$ na zemepisnej šírke $\varphi$ pri kulminácii je (pre odvodenie viď. obrázok 3) 
 
 $$
-h = 90^{\circ} - \varphi + \delta \,. \qquad\textit{[4\,b]} \tag{1}
+h = 90^{\circ} - \varphi + \delta \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{1}
 $$
 
 Keďže hľadáme limit, tak hľadáme miesto, kde je galaktický rovník presne na horizonte, teda ho limitne vidíme. Dosadíme do rovnice $h = 0^{\circ}$ <span class="subbody">[2 b]</span> 
@@ -178,7 +178,7 @@ $$
  odkiaľ vyjadríme zemepisnú šírku 
 
 $$
-\varphi = 90^{\circ} + \delta \,. \qquad\textit{[3\,b]} \tag{3}
+\varphi = 90^{\circ} + \delta \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{3}
 $$
 
  Pri hľadaní najsevernejšieho bodu, kde vidíme ešte najjužnejšiu časť galaktického rovníka, dosadíme $\delta = -62{,}5^{\circ}$, teda dostaneme $\varphi = 27{,}5^{\circ}$. Rozsah zemepisných šírok, odkiaľ je vidieť celý galaktický rovník, je od $-27{,}5^{\circ}$ do $27{,}5^{\circ}$. <span class="subbody">[3 b]</span>

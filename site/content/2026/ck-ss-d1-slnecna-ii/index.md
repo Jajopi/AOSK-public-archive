@@ -299,7 +299,7 @@ $$
 K vyjadreniu pravej anomálie $\nu$ potrebujeme poznať najskôr hodnotu excentrickej anomálie $E$. To spravíme tak, že si z Keplerovej rovnice vyjadríme $E$ ako 
 
 $$
-E = M + e \sin E \,. \qquad\textit{[5\,b]} \tag{5}
+E = M + e \sin E \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{5}
 $$
 
  Tento vzťah budeme riešiť metódou iterácie, pri ktorej volíme za počiatočnú hodnotu $E_0 = M = \frac{\pi}{2} \, \mathrm{rad}$. <span class="subbody">[15 b]</span> Po iterácii v kalkulačke nám vychádza $E = 1{,}5875\,\mathrm{rad}$, čo je o niečo viac ako hodnota $M$.
@@ -313,13 +313,13 @@ $$
  teda $\nu = 1{,}6042\,\mathrm{rad}$. <span class="subbody">[2 b]</span> Rozdiel $\nu - M$ je potom $0{,}0334\,\mathrm{rad}$, čo zodpovedá časovému rozdielu v minútach 
 
 $$
-\frac{0,0334}{2\pi}\cdot24\cdot60 = \boxed{7{,}65\,\mathrm{min}}. \qquad\textit{[8\,b]} \tag{7}
+\frac{0,0334}{2\pi}\cdot24\cdot60 = \boxed{7{,}65\,\mathrm{min}}. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{7}
 $$
 
 Tento výsledok teraz porovnáme s postupom, v ktorom budeme uvažovať rovnicu 2. Ako je napísané v zadaní, hodnota $(\nu - M)$ nám reprezentuje to isté ako „excentrický“ člen v tomto aproximatívnom vzťahu pre $C$, len s opačným znamienkom a pri nulovom sklone, t.j. $\varepsilon = 0$. Dostávame tak vzťah 
 
 $$
-C \approx \frac{720}{\pi} \left(2e \sin M\right) \,.\qquad\textit{[8\,b]} \tag{8}
+C \approx \frac{720}{\pi} \left(2e \sin M\right) \,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{8}
 $$
 
  Po vyčíslení nám vychádza hodnota priamo v minútach, a to konkrétne $C = \boxed{7{,}65\,\mathrm{min}}$. <span class="subbody">[2 b]</span> Porovnaním vidíme, že tieto dve hodnoty sa rovnajú.

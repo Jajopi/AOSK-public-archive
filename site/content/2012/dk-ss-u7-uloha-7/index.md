@@ -21,6 +21,7 @@ types:
 topics:
 - Domáce pozorovanie
 - Fotometria a spektroskopia
+- Praktické úlohy
 collection: ZAO
 ---
 

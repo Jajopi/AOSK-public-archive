@@ -86,7 +86,7 @@ Označme teraz uhlové rýchlosti obehu planét okolo svojej materskej hviezdy a
 $$
 \begin{align*}
 t &= \frac{2 \pi}{\omega_A} \,, \tag{1}\\
-\frac{t}{N} &= \frac{2 \pi}{\omega_B - \omega_A} \,. \qquad\textit{[4\,b]} \tag{2}\end{align*}
+\frac{t}{N} &= \frac{2 \pi}{\omega_B - \omega_A} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{2}\end{align*}
 $$
 
 Po vzájomnom vydelení týchto rovníc dostaneme 
@@ -104,7 +104,7 @@ $$
  Skutočná siderická perióda planéty $B$ je teda 
 
 $$
-T_B = \frac{2 \pi}{\omega_B} = \frac{2 \pi}{(N+1) \omega_A} = \frac{t}{N+1} = \frac{10\,\mathrm{rokov}}{9+1} = \boxed{1\,\mathrm{rok}}\,. \qquad\textit{[6\,b]} \tag{5}
+T_B = \frac{2 \pi}{\omega_B} = \frac{2 \pi}{(N+1) \omega_A} = \frac{t}{N+1} = \frac{10\,\mathrm{rokov}}{9+1} = \boxed{1\,\mathrm{rok}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{5}
 $$
 
 </li>
@@ -114,13 +114,13 @@ $$
 Označme $r_A, r_B$ polomery dráh oboch planét a $r_A', r_B'$ príslušné polomery kružníc, po ktorých sa v dôsledku gravitačného vplyvu planét stred hviezdy pohybuje. Vďaka predpokladom $m_A, m_B \ll M$ môžeme potom pre planétu $A$ napísať 3. Keplerov zákon v tvare 
 
 $$
-\frac{T_A^2}{r_A^3} = \frac{4\pi^2}{GM} \,, \qquad\textit{[3\,b]} \tag{6}
+\frac{T_A^2}{r_A^3} = \frac{4\pi^2}{GM} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{6}
 $$
 
  kde hodnotu $r_A$ poznáme zo zadania a hodnotu $T_A$ sme určili v podúlohe (a), takže hmotnosť hviezdy vieme jednoducho vyjadriť a vyčísliť ako 
 
 $$
-M = \frac{4\pi^2 r_A^3}{GT_A^2} \doteq \boxed{3{,}3 \cdot 10^{30}\,\mathrm{kg} \doteq 1{,}7\,\mathcal{M}_\Sun}\,. \qquad\textit{[2\,b]} \tag{7}
+M = \frac{4\pi^2 r_A^3}{GT_A^2} \doteq \boxed{3{,}3 \cdot 10^{30}\,\mathrm{kg} \doteq 1{,}7\,\mathcal{M}_\Sun}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{7}
 $$
 
  Poďme teraz z obrázka zistiť polomery $r_A', r_B'$<span class="subbody">[5 b]</span>. Podobne ako pri zdôvodnení toho, že každá slučka zodpovedá synodickej perióde planéty $B$, sa nám aj teraz oplatí pozrieť na nejaké význačné body trajektórie stredu hviezdy, a to konkrétne na body s najmenšou, respektíve najväčšou vzdialenosťou od počiatku súradnicovej sústavy. Tieto body totiž zodpovedajú tomu, že gravitačné vplyvy oboch planét sa navzájom akurát „odčítavajú“, respektíve „sčítavajú“. Tie najvzdialenejšie body trajektórie sú teda od počiatku súradnicovej sústavy vzdialené $r_A'+r_B'$, zatiaľ čo tie najbližšie body sú od stredu vzdialené $r_A'-r_B'$. <span class="subbody">[8 b]</span>
@@ -153,31 +153,31 @@ Keď už teraz poznáme polomery kružníc, po ktorých sa hviezda pohybuje vply
 $$
 \begin{align*}
     Mr_A' &= m_A r_A \,, \tag{10}\\ 
-    Mr_B' &= m_B r_B \,. \qquad\textit{[5\,b]} \tag{11}\end{align*}
+    Mr_B' &= m_B r_B \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{11}\end{align*}
 $$
 
  Keďže už poznáme hmotnosť hviezdy aj polomer dráhy planéty $A$, tak z rovnice (10) vieme vyjadriť hmotnosť planéty $A$ ako 
 
 $$
-m_A = \frac{M r_A'}{r_A} \doteq \boxed{1{,}2 \cdot 10^{27}\,\mathrm{kg}} \,. \qquad\textit{[2\,b]} \tag{12}
+m_A = \frac{M r_A'}{r_A} \doteq \boxed{1{,}2 \cdot 10^{27}\,\mathrm{kg}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{12}
 $$
 
 Na určenie hmotnosti planéty $B$ nám treba zistiť ešte polomer jej dráhy, ktorý určíme podobne opäť z 3. Keplerovho zákona v zjednodušenom tvare 
 
 $$
-\frac{T_B^2}{r_B^3} = \frac{4\pi^2}{GM} \,, \qquad\textit{[3\,b]} \tag{13}
+\frac{T_B^2}{r_B^3} = \frac{4\pi^2}{GM} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{13}
 $$
 
  odkiaľ 
 
 $$
-r_B = \sqrt[3]{\frac{GM T_B^2}{4 \pi^2}} \approx 1{,}8 \cdot 10^{11}\,\mathrm{m} \approx 1{,}2\,\mathrm{au} \,. \qquad\textit{[2\,b]} \tag{14}
+r_B = \sqrt[3]{\frac{GM T_B^2}{4 \pi^2}} \approx 1{,}8 \cdot 10^{11}\,\mathrm{m} \approx 1{,}2\,\mathrm{au} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{14}
 $$
 
 Teraz už máme všetko potrebné na vyjadrenie hmotnosti planéty $B$ z rovnice (11), čím dostaneme 
 
 $$
-m_B = \frac{M r_B'}{r_B} \doteq \boxed{1{,}9 \cdot 10^{27}\,\mathrm{kg}} \,. \qquad\textit{[2\,b]} \tag{15}
+m_B = \frac{M r_B'}{r_B} \doteq \boxed{1{,}9 \cdot 10^{27}\,\mathrm{kg}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{15}
 $$
 
 *Poznámka: Výsledná trajektória stredu hviezdy, ktorá je superpozíciou dvoch súhlasných pohybov po kružnici s rozdielnymi polomermi a uhlovými rýchlosťami, je v geometrii známa ako epitrochoida. Ak by ale jedna z planét obiehala v opačnom smere, tak by slučky nesmerovali dovnútra, ale von, a šlo by o tzv. hypotrochoidu. Obe tieto krivky patria do širšej matematickej rodiny tzv. ruliet (kriviek, ktoré vznikajú odvaľovaním jednej krivky po druhej). Ako zaujímavosť môžeme uviesť, že s rovnakým typom trajektórie sa vo vesmíre stretávame úplne bežne. Pri predpoklade kruhových dráh vykonávajú presne takýto zložený pohyb napríklad mesiace planét vo vzťažnej sústave spojenej s materskou hviezdou. Rovnaký princíp platí aj pre zdanlivý pohyb iných planét pri pohľade zo Zeme. Vizuálnym prejavom toho je napríklad retrográdny pohyb Marsu, ktorý zodpovedá práve slučke epitrochoidy, ktorú Mars na oblohe pri pohľade zo Zeme približne opisuje.*

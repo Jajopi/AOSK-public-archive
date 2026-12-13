@@ -182,7 +182,7 @@ $$
  Spolu je teda vzdialenosť približne $106\,\mathrm{mm}$. Pomocou mierky zistíme, že $75\,\mathrm{mm}$ zodpovedá v skutočnosti $30\,\mathrm{au}$, teda $106\,\mathrm{mm}$ bude 
 
 $$
-\frac{106\,\mathrm{mm}}{75\,\mathrm{mm}} \cdot 30\,\mathrm{au} = 42{,}4\,\mathrm{au} \,. \qquad\textit{[15\,b]} \tag{5}
+\frac{106\,\mathrm{mm}}{75\,\mathrm{mm}} \cdot 30\,\mathrm{au} = 42{,}4\,\mathrm{au} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{5}
 $$
 
 <figure>
@@ -199,13 +199,13 @@ $$
 Celkový čas medzi 20. 08. 1977 (štart zo Zeme) a 25. 08. 1989 (prelet pri Neptúne) bude niečo vyše 12 rokov. Každý nepriestupný rok má 365 dní a každý priestupný rok zas 366 dní. Priestupné roky boli v tomto časovom intervale tri, konkrétne 1980, 1984 a 1988. Rozdiel medzi dátumami 20. 08. a 25. 08. je päť dní. Dokopy uplynie 
 
 $$
-9 \cdot 365\,\mathrm{dní} + 3 \cdot 366\,\mathrm{dní} + 5\,\mathrm{dní} = 4388\,\mathrm{dní} \,. \qquad\textit{[15\,b]} \tag{6}
+9 \cdot 365\,\mathrm{dní} + 3 \cdot 366\,\mathrm{dní} + 5\,\mathrm{dní} = 4388\,\mathrm{dní} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{6}
 $$
 
  Priemerná rýchlosť je teda 
 
 $$
-v = \frac{42{,}4\,\mathrm{au}}{4388\,\mathrm{dní}} = \frac{42,4 \cdot 1{,}496 \cdot 10^{11}\,\mathrm{m}}{4388 \cdot 24 \cdot 3600\,\mathrm{s}} = 16\,731\,\mathrm{m}\,{\mathrm{s}}^{-1} \doteq \boxed{16{,}7\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,, \qquad\textit{[10\,b]} \tag{7}
+v = \frac{42{,}4\,\mathrm{au}}{4388\,\mathrm{dní}} = \frac{42,4 \cdot 1{,}496 \cdot 10^{11}\,\mathrm{m}}{4388 \cdot 24 \cdot 3600\,\mathrm{s}} = 16\,731\,\mathrm{m}\,{\mathrm{s}}^{-1} \doteq \boxed{16{,}7\,\mathrm{km}\,{\mathrm{s}}^{-1}} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{7}
 $$
 
  kde sme premenili astronomické jednotky na metre pomocou konštantovníka a dni na sekundy pomocou znalosti, že jeden deň má 24 hodín a jedna hodina má 3600 sekúnd.

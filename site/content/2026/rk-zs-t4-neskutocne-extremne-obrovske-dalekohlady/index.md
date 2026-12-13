@@ -94,27 +94,27 @@ Túto úlohu je možné riešiť dvomi spôsobmi. Začneme tým rýchlejším. S
 
 $$
 \frac{D_{ELT}}{D_{UT}}=\frac{39}{8,2} \doteq \boxed{4,8}\, .
-    \qquad\textit{[25\,b]} \tag{3}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [25\,b]}} \tag{3}
 $$
 
 Druhou, zdĺhavejšou možnosťou je vypočítať číselné hodnoty rozlíšení oboch ďalekohľadov pre určitú vlnovú dĺžku a porovnať ich. Použijeme napríklad $550\,\mathrm{nm}$, čo je typická vlnová dĺžka viditeľného svetla, a pre ELT nám vyjde rozlíšenie 
 
 $$
 \theta_{ELT} = 206\,265\cdot1,22\cdot\frac{\lambda}{D_{ELT}}\, = 
-    206\,265\cdot1,22\cdot\frac{550 \cdot 10^{-9}}{39} \doteq 0{,}00355''\, . \qquad\textit{[10\,b]} \tag{4}
+    206\,265\cdot1,22\cdot\frac{550 \cdot 10^{-9}}{39} \doteq 0{,}00355''\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{4}
 $$
 
  V prípade UT dostaneme 
 
 $$
 \theta_{UT} = 206\,265\cdot1,22\cdot\frac{\lambda}{D_{UT}} = 
-    206\,265\cdot1,22\cdot\frac{550 \cdot 10^{-9}}{8,2} \doteq 0{,}0169''\, . \qquad\textit{[10\,b]} \tag{5}
+    206\,265\cdot1,22\cdot\frac{550 \cdot 10^{-9}}{8,2} \doteq 0{,}0169''\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{5}
 $$
 
 Porovnaním týchto dvoch rozlíšení získame opäť rovnaký výsledok ako zrýchleným postupom 
 
 $$
-\frac{\theta_{UT}}{\theta_{ELT}} = \frac{0,0169}{0,00355} \doteq 4,8\, . \qquad\textit{[5\,b]} \tag{6}
+\frac{\theta_{UT}}{\theta_{ELT}} = \frac{0,0169}{0,00355} \doteq 4,8\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
 Rozlíšenie ELT je teda 4,8-krát lepšie ako rozlíšenie UT.
@@ -126,7 +126,7 @@ Rozlíšenie ELT je teda 4,8-krát lepšie ako rozlíšenie UT.
 Vieme, že za jeden deň sa dajú vymeniť 2 segmenty zrkadla, pričom celkovo ich je potrebné vymeniť 798. To sa dá stihnúť za čas 
 
 $$
-\frac{798}{2/\mathrm{deň}}=\boxed{399\,\mathrm{dní}} \, , \qquad\textit{[10\,b]} \tag{7}
+\frac{798}{2/\mathrm{deň}}=\boxed{399\,\mathrm{dní}} \, , \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{7}
 $$
 
  čiže zhruba za rok a jeden mesiac.
@@ -140,7 +140,7 @@ Zväčšenie vypočítame jednoducho ako podiel ohniskovej vzdialenosti ďalekoh
 $$
 \frac{f_{d}}{f_{ok}}=
     \frac{17{,}75\,\mathrm{m}}{30\,\mathrm{mm}} = 
-    \frac{17{,}75\,\mathrm{m}}{0{,}03\,\mathrm{m}} \doteq \boxed{592}\, . \qquad\textit{[15\,b]} \tag{8}
+    \frac{17{,}75\,\mathrm{m}}{0{,}03\,\mathrm{m}} \doteq \boxed{592}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{8}
 $$
 
 </li>
@@ -151,19 +151,19 @@ $$
 
 $$
 S_{ELT} = \pi \cdot \left(\frac{D_{ELT}}{2}\right)^2 - \pi \cdot \left(\frac{D_{diera}}{2} \right)^2
-    = \pi \cdot \frac{(39\,\mathrm{m})^2}{4} - \pi \cdot \frac{ (11{,}1\,\mathrm{m})^2}{4} \doteq 1098\,{\mathrm{m}}^{2} \, .\qquad\textit{[14\,b]} \tag{9}
+    = \pi \cdot \frac{(39\,\mathrm{m})^2}{4} - \pi \cdot \frac{ (11{,}1\,\mathrm{m})^2}{4} \doteq 1098\,{\mathrm{m}}^{2} \, .\qquad\textcolor{#dc1e78}{\text{\footnotesize [14\,b]}} \tag{9}
 $$
 
  Výpočet súčtu plôch UT je jednoduchý, keďže ide iba o 4 kruhové zrkadlá. 
 
 $$
-S_{4UT} = 4\cdot \pi \cdot \left(\frac{ D_{UT}}{2} \right)^2 = \pi D_{UT}^2 =  \pi \cdot (8{,}2\,\mathrm{m})^2 \doteq 211\,{\mathrm{m}}^{2} \, . \qquad\textit{[8\,b]} \tag{10}
+S_{4UT} = 4\cdot \pi \cdot \left(\frac{ D_{UT}}{2} \right)^2 = \pi D_{UT}^2 =  \pi \cdot (8{,}2\,\mathrm{m})^2 \doteq 211\,{\mathrm{m}}^{2} \, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{10}
 $$
 
  ELT teda zozbiera 5,2-krát viac svetla ako všetky 4 UT dohromady, keďže pomer plôch je 
 
 $$
-\frac{S_{ELT}}{S_{4UT}} = \frac{1098\,{\mathrm{m}}^{2}}{211\,{\mathrm{m}}^{2}} \doteq \boxed{5,2} \, . \qquad\textit{[3\,b]} \tag{11}
+\frac{S_{ELT}}{S_{4UT}} = \frac{1098\,{\mathrm{m}}^{2}}{211\,{\mathrm{m}}^{2}} \doteq \boxed{5,2} \, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{11}
 $$
 
 </li>
@@ -174,13 +174,13 @@ Rozlíšenie ELT na príslušnej vlnovej dĺžke sme už vypočítali v časti (
 
 $$
 \theta_{GRAVITY} = 206\,265\cdot\frac{\lambda_{\mathrm G}}{2d_{AT,max}}
-    = 206\,265\cdot\frac{2200 \cdot 10^{-9}\,\mathrm{m}}{2\cdot 200\,\mathrm{m}} \doteq 0{,}00113''\, . \qquad\textit{[20\,b]} \tag{12}
+    = 206\,265\cdot\frac{2200 \cdot 10^{-9}\,\mathrm{m}}{2\cdot 200\,\mathrm{m}} \doteq 0{,}00113''\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [20\,b]}} \tag{12}
 $$
 
  Uhol $\theta_{GRAVITY}$ je menší ako uhol $\theta_{ELT}$, teda s GRAVITY vidíme menšie detaily ako s ELT. Pomer rozlíšení je 
 
 $$
-\frac{\theta_{ELT}}{\theta_{GRAVITY}} = \frac{0{,}00355''}{0{,}00113''} \doteq \boxed{3,1}\, . \qquad\textit{[5\,b]} \tag{13}
+\frac{\theta_{ELT}}{\theta_{GRAVITY}} = \frac{0{,}00355''}{0{,}00113''} \doteq \boxed{3,1}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{13}
 $$
 
 </li>

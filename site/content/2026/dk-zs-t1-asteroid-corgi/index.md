@@ -61,7 +61,7 @@ $$
 \begin{align*}
     \text{najmenšia možná perihéliová vzdialenosť:}\quad & r_{p,min} = 6{,}957 \cdot 10^{5}\,\mathrm{km} \,, \tag{2}\\
     \text{najväčšia možná perihéliová vzdialenosť:}\quad & r_{p,max} = 2{,}222 \cdot 10^{8}\,\mathrm{km} \,. \tag{3}\\
-    \phantom{x}\qquad\textit{[10\,b]} & 
+    \phantom{x}\qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} & 
 \end{align*}
 $$
 
@@ -71,7 +71,7 @@ $$
 \begin{align*}
     \text{najmenšia možná veľká polos:}\quad & a_{min} = 1{,}114 \cdot 10^{8}\,\mathrm{km} = 0{,}745\,\mathrm{au} \,, \tag{4}\\
     \text{najväčšia možná veľká polos:}\quad & a_{max} = 2{,}222 \cdot 10^{8}\,\mathrm{km} = 1{,}485\,\mathrm{au} \,. \tag{5}\\
-    \phantom{x}\qquad\textit{[10\,b]} & 
+    \phantom{x}\qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} & 
 \end{align*}
 $$
 
@@ -84,7 +84,7 @@ $$
  kde veľká polos $a$ je v astronomických jednotkách a perióda $P$ je v rokoch, pričom vzťah platí len pre slnečnú sústavu. Periódu vyjadríme ako 
 
 $$
-P = \sqrt{a^3} \,. \qquad\textit{[5\,b]} \tag{7}
+P = \sqrt{a^3} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 Dosadením najmenšej a najväčšej možnej veľkej polosi v astronomických jednotkách dostaneme výsledok: 

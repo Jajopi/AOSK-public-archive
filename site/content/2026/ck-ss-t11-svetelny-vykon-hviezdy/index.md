@@ -100,7 +100,7 @@ Nakoľko uvažujeme sférickú nerotujúcu hviezdu, na škrupinu pôsobí iba vz
 
 $$
 \begin{align*}
-    F_{dovnutra} &= \frac{GM_p(r)\Delta m}{r^2} + p(r+ \Delta r) S \,, \tag{5}\\ \qquad\textit{[4\,b]}
+    F_{dovnutra} &= \frac{GM_p(r)\Delta m}{r^2} + p(r+ \Delta r) S \,, \tag{5}\\ \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}}
     F_{von} &= p(r)S\,. \tag{6}\end{align*}
 $$
 
@@ -240,7 +240,7 @@ Podľa Stefan-Boltzmannovho zákona je výkon vyžiarený z jednotkovej plochy �
 
 $$
 E = I\Delta t \cdot 4\pi R^2 = 4\pi R^2 \sigma T^4\Delta t\,.
-    \qquad\textit{[4\,b]} \tag{22}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{22}
 $$
 
  Uvažujme zatiaľ iba radiálne žiarenie. Za čas $\Delta t$ prejde svetlo dráhu $c \Delta t$, teda vyplní objem $V = 4\pi R^2 c\Delta t$. <span class="subbody">[3 b]</span>
@@ -255,7 +255,7 @@ $$
 
 $$
 \boxed{u = 4u_{rad} = \frac{4\sigma}{c} T^4}\,. 
-    \qquad\textit{[4\,b]} \tag{24}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{24}
 $$
 
 <figure>
@@ -276,7 +276,7 @@ $$
 Obdobne ako v podúlohe B.2 riešime zmenu $\Delta u = u(R)-u(0)$ na vzdialenosti $\Delta r = R - 0$, teda <span class="subbody">[2+2 b]</span> 
 
 $$
-\boxed{F = -D \frac{u(R)-u(0)}{R - 0} = -D \frac{\frac{4\sigma}{c} T(R)^4-\frac{4\sigma}{c} T(0)^4}{R} = D\frac{4\sigma T_2^4}{cR}}\,. \qquad\textit{[6\,b]} \tag{25}
+\boxed{F = -D \frac{u(R)-u(0)}{R - 0} = -D \frac{\frac{4\sigma}{c} T(R)^4-\frac{4\sigma}{c} T(0)^4}{R} = D\frac{4\sigma T_2^4}{cR}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{25}
 $$
 
 </li>
@@ -294,7 +294,7 @@ $$
  Z toho plynie 
 
 $$
-[D] = \frac{[F]}{[\Delta u/\Delta r]} = \mathrm{m}^2.\mathrm{s}^{-1}\,. \qquad\textit{[4\,b]} \tag{28}
+[D] = \frac{[F]}{[\Delta u/\Delta r]} = \mathrm{m}^2.\mathrm{s}^{-1}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{28}
 $$
 
 Jednotky premenných na pravej strane rovnice $D = \frac13 \lambda^\alpha p^\beta v^\gamma$ sú 
@@ -347,13 +347,13 @@ $$
  Za $F$ dosadíme z rovnice 25 
 
 $$
-F = \frac{c}{3n_e\sigma_e}\frac{4\sigma T_2^2}{cR} = \frac{4\sigma T^4}{3 n_e \sigma_e R}\,. \qquad\textit{[8\,b]} \tag{36}
+F = \frac{c}{3n_e\sigma_e}\frac{4\sigma T_2^2}{cR} = \frac{4\sigma T^4}{3 n_e \sigma_e R}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{36}
 $$
 
  Hustotu elektrónov vyjadríme cez hmotnosť hviezdy. Ako sme už odvodili, pre celkový počet častíc platí $N = 2M/m_p$ a takisto $N = 2N_e$. Hustotu elektrónov tak vypočítame jednoducho ako 
 
 $$
-n_e = \frac{N_e}{V} = \frac{\frac{M}{m_p}}{\frac{4}{3}\pi R^3} = \frac{3M}{4\pi R^3 m_p}\,. \qquad\textit{[8\,b]} \tag{37}
+n_e = \frac{N_e}{V} = \frac{\frac{M}{m_p}}{\frac{4}{3}\pi R^3} = \frac{3M}{4\pi R^3 m_p}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{37}
 $$
 
  Dosadením do rovnice 36 a následným dosadením do rovnice 
@@ -365,7 +365,7 @@ $$
 Napokon ostáva už len dosadenie teploty $T_2$ z rovnice 18: 
 
 $$
-\boxed{L = \frac{64\pi^2 \sigma m_p R^4}{9 \sigma_e M} \cdot \left( \frac{G^4 M^4 m_p^4}{10\,000 k_B^4 R^4} \right) = \left( \frac{64\pi^2 \sigma G^4 m_p^5}{90\,000 \sigma_e k_B^4} \right) M^3}\,. \qquad\textit{[8\,b]} \tag{39}
+\boxed{L = \frac{64\pi^2 \sigma m_p R^4}{9 \sigma_e M} \cdot \left( \frac{G^4 M^4 m_p^4}{10\,000 k_B^4 R^4} \right) = \left( \frac{64\pi^2 \sigma G^4 m_p^5}{90\,000 \sigma_e k_B^4} \right) M^3}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{39}
 $$
 
  Z výsledku vidíme, že sa nám krásne vykrátil polomer hviezdy $R$ a skutočne nám ostala závislosť od fyzikálnych konštánt a $M$. Keďže nám vyšlo $L \propto M^3$, a teda $a=3$, tak výsledok je najbližšie k 3. intervalu, v ktorom sú hviezdy v intervale hmotností $2M_\Sun<M<55M_\Sun$.

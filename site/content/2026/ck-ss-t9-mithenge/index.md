@@ -105,7 +105,7 @@ $$
 Po dosadení hodnôt ($a = 90^\circ - \delta$, $b = 90^\circ$, $c = \varepsilon$, $A = 90^\circ - \lambda$) dostaneme 
 
 $$
-\cos(90^\circ - \delta) = \cos(90^\circ)\cos(\varepsilon) + \sin(90^\circ)\sin(\varepsilon)\cos(90^\circ - \lambda) \,. \qquad\textit{[10\,b]} \tag{4}
+\cos(90^\circ - \delta) = \cos(90^\circ)\cos(\varepsilon) + \sin(90^\circ)\sin(\varepsilon)\cos(90^\circ - \lambda) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{4}
 $$
 
 Výraz postupne upravíme s využitím goniometrických identít $\cos(90^\circ - x) = \sin(x)$, $\cos(90^\circ)=0$ a $\sin(90^\circ)=1$ 
@@ -123,13 +123,13 @@ $$
 Nakoniec vyjadríme výsledný vzťah pre deklináciu 
 
 $$
-\delta = \arcsin(\sin(\varepsilon)\sin(\lambda)) \,. \qquad\textit{[5\,b]} \tag{7}
+\delta = \arcsin(\sin(\varepsilon)\sin(\lambda)) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 Keďže v zadaní je uvedené, aby sme zanedbali excentricitu zemskej orbity, uvažujeme, že Slnko sa z nášho pohľadu pohybuje po ekliptike konštantnou uhlovou rýchlosťou. Ekliptikálnu dĺžku $\lambda$ tak vieme vyjadriť ako lineárnu funkciu času 
 
 $$
-\lambda = \frac{360^\circ}{365,25} (N - N_V) \,, \qquad\textit{[5\,b]} \tag{8}
+\lambda = \frac{360^\circ}{365,25} (N - N_V) \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{8}
 $$
 
 kde $N$ je číslo dňa v roku a $N_V$ je deň jarnej rovnodennosti (kedy $\lambda = 0^\circ$).
@@ -137,7 +137,7 @@ kde $N$ je číslo dňa v roku a $N_V$ je deň jarnej rovnodennosti (kedy $\la
 Dosadením tohto vzťahu späť dostávame výslednú rovnicu 
 
 $$
-\delta = \boxed{\arcsin\left[ \sin(\varepsilon) \cdot \sin\left( \frac{360^\circ}{365,25} (N - N_V) \right) \right]} \,. \qquad\textit{[5\,b]} \tag{9}
+\delta = \boxed{\arcsin\left[ \sin(\varepsilon) \cdot \sin\left( \frac{360^\circ}{365,25} (N - N_V) \right) \right]} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{9}
 $$
 
 </li>
@@ -160,13 +160,13 @@ Nakreslíme si ďalší sférický trojuholník. Tu si musíme dať pozor na to,
 Pre tento sférický trojuholník môžeme použiť sférickú kosínusovú vetu pre stranu $90^\circ - \delta$ 
 
 $$
-\cos(90^\circ - \delta) = \cos(90^\circ - \phi)\cos(90^\circ) + \sin(90^\circ - \phi)\sin(90^\circ)\cos(360^{\circ}-A) \,. \qquad\textit{[15\,b]} \tag{10}
+\cos(90^\circ - \delta) = \cos(90^\circ - \phi)\cos(90^\circ) + \sin(90^\circ - \phi)\sin(90^\circ)\cos(360^{\circ}-A) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{10}
 $$
 
 Vieme, že $\cos(90^\circ) = 0$, $\sin(90^\circ) = 1$ a $\cos(90^\circ - x) = \sin(x)$. Rovnicu teda môžeme prepísať do zjednodušeného tvaru 
 
 $$
-\sin(\delta) = \cos(\phi) \cdot \cos(A) \,. \qquad\textit{[5\,b]} \tag{11}
+\sin(\delta) = \cos(\phi) \cdot \cos(A) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{11}
 $$
 
 Z toho si jednoducho vyjadríme sínus deklinácie $\delta$. Dosadíme hodnoty pre MIT ($\phi = 42,36^\circ$) a azimut stredovej osi chodby ($A = 245,81^\circ$) 
@@ -178,7 +178,7 @@ $$
  
 
 $$
-\delta = \arcsin(-0,3027) \approx \boxed{ -17,62^\circ } \,. \qquad\textit{[5\,b]} \tag{13}
+\delta = \arcsin(-0,3027) \approx \boxed{ -17,62^\circ } \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{13}
 $$
 
 </li>
@@ -188,7 +188,7 @@ $$
 Z predošlej časti vieme, že deklinácia by mala byť $\delta = -17,62^\circ$. Pre výpočet dátumov vyjadríme ekliptikálnu dĺžku $\lambda$ zo vzťahu, ktorý sme odvodili v časti (b) 
 
 $$
-\sin(\lambda) = \frac{\sin(\delta)}{\sin(\varepsilon)} \,. \qquad\textit{[5\,b]} \tag{14}
+\sin(\lambda) = \frac{\sin(\delta)}{\sin(\varepsilon)} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{14}
 $$
 
  Po dosadení dostávame 
@@ -228,7 +228,7 @@ $$
  Z toho priamo vyplýva známy vzťah pre hodinový uhol pri západe 
 
 $$
-\cos(H) = -\frac{\sin(\phi)\sin(\delta)}{\cos(\phi)\cos(\delta)} = -\tan(\phi)\tan(\delta) \,. \qquad\textit{[5\,b]} \tag{19}
+\cos(H) = -\frac{\sin(\phi)\sin(\delta)}{\cos(\phi)\cos(\delta)} = -\tan(\phi)\tan(\delta) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{19}
 $$
 
  odkiaľ po dosadení dostaneme 
@@ -246,13 +246,13 @@ $$
 Keďže Zem rotuje rýchlosťou $15,00^\circ = \frac{360^\circ}{24\text{ h}}$ za hodinu, čas uplynutý od pravého slnečného poludnia je 
 
 $$
-t_H = \frac{73,16^\circ}{15^\circ/\text{h}} \approx 4,877~\text{h} \approx 4~\text{h}~52~\text{min}~38~\text{s} \,. \qquad\textit{[5\,b]} \tag{22}
+t_H = \frac{73,16^\circ}{15^\circ/\text{h}} \approx 4,877~\text{h} \approx 4~\text{h}~52~\text{min}~38~\text{s} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{22}
 $$
 
 Pravé slnečné poludnie na MIT však nenastáva presne o 12:00, pretože univerzita neleží na centrálnom poludníku svojho časového pásma. Pásmo EST (UTC-5) má referenčný poludník $75^\circ~\text{W}$. Keďže MIT leží na $\lambda_{MIT} = 71,09^\circ~\text{W}$, nachádza sa o $3,91^\circ$ východnejšie. Slnko tam teda kulminuje skôr o $\Delta t$ 
 
 $$
-\Delta t = \frac{3,91^\circ}{15^\circ/\text{h}} \approx 0,2607~\text{h} \approx 15~\text{min}~38~\text{s} \,. \qquad\textit{[5\,b]} \tag{23}
+\Delta t = \frac{3,91^\circ}{15^\circ/\text{h}} \approx 0,2607~\text{h} \approx 15~\text{min}~38~\text{s} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{23}
 $$
 
 Takže pravé slnečné poludnie nastane o $12:00:00 - 00:15:38 = \text{11:44:22 EST}$.
@@ -260,7 +260,7 @@ Takže pravé slnečné poludnie nastane o $12:00:00 - 00:15:38 = \text{11:44:2
 Výsledný čas západu Slnka v tento deň je teda 
 
 $$
-t_{\text{zapad}} = 11:44:22 + 4:52:38 = \boxed{ \textbf{16:37:00 EST} } \,. \qquad\textit{[5\,b]} \tag{24}
+t_{\text{zapad}} = 11:44:22 + 4:52:38 = \boxed{ \textbf{16:37:00 EST} } \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{24}
 $$
 
 </li>

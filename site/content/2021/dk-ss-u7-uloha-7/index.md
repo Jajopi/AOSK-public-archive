@@ -20,6 +20,7 @@ types:
 - Praktická úloha
 topics:
 - Domáce pozorovanie
+- Praktické úlohy
 collection: ZAO
 ---
 

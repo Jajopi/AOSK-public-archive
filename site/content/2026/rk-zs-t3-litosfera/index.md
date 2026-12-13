@@ -39,7 +39,7 @@ Ako prvé si musíme hĺbku oceánov previesť do mierky modelu. Priemer modelu 
 Hĺbku oceánov na modelovej Zemi môžeme spočítať pomocou trojčlenky, kde na ľavej strane je priemer Zeme, na pravej hĺbka oceánov; a čitatele odpovedajú skutočnej Zemi a menovatele modelu: 
 
 $$
-\frac{1{,}2756 \cdot 10^{7}\,\mathrm{m}}{10\,\mathrm{m}} = \frac{3800\,\mathrm{m}}{h} \qquad\textit{[7\,b]}\,, \tag{1}
+\frac{1{,}2756 \cdot 10^{7}\,\mathrm{m}}{10\,\mathrm{m}} = \frac{3800\,\mathrm{m}}{h} \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}}\,, \tag{1}
 $$
 
  odkiaľ po prevrátení zlomkov dostaneme 
@@ -51,7 +51,7 @@ $$
  a po vynásobení menovateľom z pravej strany dostaneme hĺbku oceánov v modelovej Zemi 
 
 $$
-h = \frac{10\,\mathrm{m}}{1{,}2756 \cdot 10^{7}\,\mathrm{m}} \cdot {3800\,\mathrm{m}} = 2{,}9790 \cdot 10^{-3}\,\mathrm{m} =2{,}9790\,\mathrm{mm}\qquad\textit{[5\,b]}\,. \tag{3}
+h = \frac{10\,\mathrm{m}}{1{,}2756 \cdot 10^{7}\,\mathrm{m}} \cdot {3800\,\mathrm{m}} = 2{,}9790 \cdot 10^{-3}\,\mathrm{m} =2{,}9790\,\mathrm{mm}\qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}}\,. \tag{3}
 $$
 
 <figure>
@@ -72,25 +72,25 @@ Jeden zo spôsobov, ako zistiť objem sférického plášťa, je vypočítať ob
 Dosadením hodnôt dostaneme tieto objemy ako $V_E = 523{,}5988\,{\mathrm{m}}^{3}$ a $V_I = 522{,}6635\,{\mathrm{m}}^{3}$<span class="subbody">[2 b]</span>. Potom tieto objemy odrátame a vynásobíme koeficientom $k$ (podiel oceánov), čím dostaneme objem vody 
 
 $$
-V = k \cdot (V_E - V_I) = 0,7 \cdot 0{,}935\,{\mathrm{m}}^{3} = 0{,}6547\,{\mathrm{m}}^{3} \qquad\textit{[5\,b]}\,. \tag{4}
+V = k \cdot (V_E - V_I) = 0,7 \cdot 0{,}935\,{\mathrm{m}}^{3} = 0{,}6547\,{\mathrm{m}}^{3} \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}}\,. \tag{4}
 $$
 
 Z tohto objemu napokon vypočítame polomer menšej gule znázorňujúcej objem vody. Zo vzťahu pre objem 
 
 $$
-V = \frac{4}{3} \pi r^3 \qquad\textit{[5\,b]} \tag{5}
+V = \frac{4}{3} \pi r^3 \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{5}
 $$
 
  vyjadríme polomer 
 
 $$
-r = \sqrt[3]{\frac{3 V}{4 \pi}} = 0{,}5387\,\mathrm{m} \qquad\textit{[6\,b]}\,. \tag{6}
+r = \sqrt[3]{\frac{3 V}{4 \pi}} = 0{,}5387\,\mathrm{m} \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}}\,. \tag{6}
 $$
 
 Priemer gule zobrazujúcej vodu pre model Zeme (s priemerom $10\,\mathrm{m}$) je 
 
 $$
-d = 2 r = 2 \cdot 0{,}5387\,\mathrm{m} = 1{,}0756\,\mathrm{m} \doteq \boxed{1{,}1\,\mathrm{m}} \qquad\textit{[4\,b]}\,, \tag{7}
+d = 2 r = 2 \cdot 0{,}5387\,\mathrm{m} = 1{,}0756\,\mathrm{m} \doteq \boxed{1{,}1\,\mathrm{m}} \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}}\,, \tag{7}
 $$
 
  čo nám dáva veľmi dobrý obraz o množstve vody na Zemi. Objem gule s priemerom približne 1 meter je relatívne malý vzhľadom na objem gule s priemerom 10 metrov. Znamená to, že aj napriek tomu, že veľkú časť povrchu Zeme tvorí voda, tak voči objemu Zeme je objem vody relatívne zanedbateľný.
@@ -98,7 +98,7 @@ $$
 Iný spôsob, ako vypočítať objem vody v tenkom sférickom plášti, je predstaviť si, že ho rozvinieme do tenkého útvaru s výškou $h$ a plochou podstavy rovnou ploche oceánov.<span class="subbody">[8 b]</span> Toto zjednodušenie si môžeme dovoliť na základe malej hrúbky plášťa v porovnaní s rozmerom gule. Plocha oceánov je rovná povrchu gule $S = 4 \pi R^2$<span class="subbody">[6 b]</span> vynásobenému podielom oceánov $k$. Objem oceánov je daný ako ich plocha vynásobená ich výškou, čiže 
 
 $$
-V = 4 \pi R^2 k h = 0{,}6551\,{\mathrm{m}}^{3}\qquad\textit{[6\,b]}\,, \tag{8}
+V = 4 \pi R^2 k h = 0{,}6551\,{\mathrm{m}}^{3}\qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}}\,, \tag{8}
 $$
 
  čo je výsledok, ktorý vedie na rovnaký priemer $d\doteq 1{,}1\,\mathrm{m}$, ako sme určili predtým.

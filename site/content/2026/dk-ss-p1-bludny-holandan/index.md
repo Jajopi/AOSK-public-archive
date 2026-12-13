@@ -24,6 +24,7 @@ types:
 topics:
 - Domáce pozorovanie
 - Geometria a čas
+- Praktické úlohy
 - Sférická astronómia
 ---
 
@@ -106,7 +107,7 @@ Presné geografické súradnice budov A, B, C, D a E vieme zistiť z internetu[^
 - Vzdialenosť pozorovateľa $L$ už vieme z uhla v radiánoch a vzdialenosti určiť jednoducho: 
 
 $$
-L = \frac{113\,\mathrm{m}}{0{,}0021\,\mathrm{rad}} = 53\,800\,\mathrm{m} \,. \qquad\textit{[4\,b]} \tag{1}
+L = \frac{113\,\mathrm{m}}{0{,}0021\,\mathrm{rad}} = 53\,800\,\mathrm{m} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{1}
 $$
 
 . Pamätajúc na relatívnu chybu okolo 10% môžme uzavrieť $L = 54 \pm 5\,\mathrm{km}$.
@@ -130,7 +131,7 @@ $$
 - Vzdialenosť je preto 
 
 $$
-L = \frac{2300\,\mathrm{m} \cdot \cos 75^{\circ}}{0{,}0447\,\mathrm{rad}} = 47\,400\,\mathrm{m} \,. \qquad\textit{[4\,b]} \tag{2}
+L = \frac{2300\,\mathrm{m} \cdot \cos 75^{\circ}}{0{,}0447\,\mathrm{rad}} = 47\,400\,\mathrm{m} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{2}
 $$
 
 </li>
@@ -145,14 +146,14 @@ Vypočítajme ešte súradnice. Za základňu určíme budovu C (De Zalmhaven) s
 
 $$
 \Phi_{BH} = \Phi_C + \frac{L\cdot\sin(90^{\circ} - A)}{R} \cdot \frac{360^{\circ}}{2\pi} = 51{,}9103^{\circ}\,\text{N} + 0{,}1800^{\circ}\,\text{N} = 52{,}0903^{\circ}\,\text{N}\,,
-    \qquad\textit{[5\,b]} \tag{3}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{3}
 $$
 
  a 
 
 $$
 \lambda_{BH} = \lambda_C + \frac{L\cdot\cos(90^{\circ} - A)}{R \cos\Phi_C}\cdot\frac{360^\circ}{2\pi} = 4{,}4808^{\circ}\, \text{E} + 0{,}6264^{\circ}\, \text{E}= 5{,}1072^{\circ}\, \text{E} \,.
-        \qquad\textit{[7\,b]} \tag{4}
+        \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}} \tag{4}
 $$
 
 Všimnite si, že sme Zem aproximovali dotyčnou plochou v bode C, keďže vzdialenosť je len cca $50\,\mathrm{km}$, takže sférické efekty sú zanedbateľné. Jediný sférický efekt, ktorý uvažujeme, je nahustenie poludníkov o faktor $\cos\Phi_C$. Táto poloha je približne pol kilometra od skutočnej polohy autora úlohy 
@@ -187,13 +188,13 @@ Uhol $\alpha$ vieme odčítať z obrázku 1 v zadaní, znovu ako nejaký násobo
 Na základe obrázku 2 napíšeme rovnicu 
 
 $$
-\tan \alpha = \frac{H - h}{L_X} \,, \qquad\textit{[8\,b]} \tag{6}
+\tan \alpha = \frac{H - h}{L_X} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{6}
 $$
 
  odkiaľ 
 
 $$
-H = L_X \,\tan\alpha + h \doteq \boxed{85\,\mathrm{m}} \,. \qquad\textit{[7\,b]} \tag{7}
+H = L_X \,\tan\alpha + h \doteq \boxed{85\,\mathrm{m}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}} \tag{7}
 $$
 
 </li>

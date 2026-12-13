@@ -106,13 +106,13 @@ $$
 \begin{align*}
     m_\Sun - m_\Mo &= 2,5 \log \left(\frac{F_\Mo}{F_\Sun}\right) , \tag{2}\\
     \frac{F_\Mo}{F_\Sun} &= 10^{0,4(m_\Sun-m_\Mo)} \, , \tag{3}\\
-    F_\Mo &= F_\Sun \cdot 10^{0,4(m_\Sun-m_\Mo)} \, ,\qquad\textit{[13\,b]} \tag{4}\end{align*}
+    F_\Mo &= F_\Sun \cdot 10^{0,4(m_\Sun-m_\Mo)} \, ,\qquad\textcolor{#dc1e78}{\text{\footnotesize [13\,b]}} \tag{4}\end{align*}
 $$
 
  po dosadení 
 
 $$
-F_\Mo = 1240\,\mathrm{W}\,{\mathrm{m}}^{-2} \cdot 10^{0,4\cdot(-26,74+12,74)} \doteq \boxed{3{,}11\,\mathrm{mW}\,{\mathrm{m}}^{-2}}\, . \qquad\textit{[2\,b]} \tag{5}
+F_\Mo = 1240\,\mathrm{W}\,{\mathrm{m}}^{-2} \cdot 10^{0,4\cdot(-26,74+12,74)} \doteq \boxed{3{,}11\,\mathrm{mW}\,{\mathrm{m}}^{-2}}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{5}
 $$
 
 </li>
@@ -122,13 +122,13 @@ $$
 Najskôr určíme, do akej maximálnej výšky nad južným horizontom sa Mesiac môže dostať. Ak by sa pohyboval po rovníku, bolo by to maximálne $90^{\circ} - \varphi$. V prípade, že by bol vždy na ekliptike (ako Slnko), mohol by sa dostať ešte o $\varepsilon = 23^{\circ}\,26'$ vyššie (kvôli vzájomnému sklonu rovín ekliptiky a rovníka). Rovina dráhy Mesiaca je ale voči ekliptike naklonená ešte o ďalších $i_\Mo = 5{,}14^{\circ}$, čiže Mesiac sa dokáže dostať ešte o niečo vyššie. Sčítaním týchto uhlov dostaneme maximálnu možnú výšku Mesiaca nad horizontom 
 
 $$
-h_{max} = 90^{\circ} -\varphi +\varepsilon + i_\Mo \, , \qquad\textit{[15\,b]} \tag{6}
+h_{max} = 90^{\circ} -\varphi +\varepsilon + i_\Mo \, , \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{6}
 $$
 
  
 
 $$
-h_{max} = 90^{\circ} - 28^{\circ}\,45' +23^{\circ}\,26' + 5^{\circ}\,8' = 89^{\circ}\,49'\, . \qquad\textit{[2\,b]} \tag{7}
+h_{max} = 90^{\circ} - 28^{\circ}\,45' +23^{\circ}\,26' + 5^{\circ}\,8' = 89^{\circ}\,49'\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{7}
 $$
 
 Minimálna zenitová vzdialenosť Mesiaca je doplnkom do $90^{\circ}$, teda $\boxed{z_{min} = 0^{\circ}\,11'}$. <span class="subbody">[3 b]</span>
@@ -140,13 +140,13 @@ Minimálna zenitová vzdialenosť Mesiaca je doplnkom do $90^{\circ}$, teda $\bo
 Pretože uhol $z_{min}$ je veľmi blízky nule, môžeme použiť aproximáciu $\cos z_{min} \approx 1$. Tok mesačného svetla, ktorý dopadne na zemský povrch, je v tom prípade 
 
 $$
-F_\Mo' = F_\Mo \cdot 10^{-0,4\Delta m} = F_\Mo \cdot 10^{-0,4k} \, ,\qquad\textit{[13\,b]} \tag{8}
+F_\Mo' = F_\Mo \cdot 10^{-0,4\Delta m} = F_\Mo \cdot 10^{-0,4k} \, ,\qquad\textcolor{#dc1e78}{\text{\footnotesize [13\,b]}} \tag{8}
 $$
 
  
 
 $$
-F_\Mo' = 3{,}11\,\mathrm{mW}\,{\mathrm{m}}^{-2} \cdot 10^{-0,4 \,\cdot \,0,2} \doteq \boxed{2{,}59\,\mathrm{mW}\,{\mathrm{m}}^{-2}} \, .\qquad\textit{[2\,b]} \tag{9}
+F_\Mo' = 3{,}11\,\mathrm{mW}\,{\mathrm{m}}^{-2} \cdot 10^{-0,4 \,\cdot \,0,2} \doteq \boxed{2{,}59\,\mathrm{mW}\,{\mathrm{m}}^{-2}} \, .\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{9}
 $$
 
 </li>
@@ -156,13 +156,13 @@ $$
 Ďalekohľad zachytáva svetlo celou plochou svojho primárneho zrkadla, pričom efektivita prenosu energie až do ohniska je $\eta = 1-0,12 = 0,88$. Do ohniska sa tak dostane výkon 
 
 $$
-P = \eta \frac{\pi D^2}{4}F_\Mo'\, , \qquad\textit{[13\,b]} \tag{10}
+P = \eta \frac{\pi D^2}{4}F_\Mo'\, , \qquad\textcolor{#dc1e78}{\text{\footnotesize [13\,b]}} \tag{10}
 $$
 
  
 
 $$
-P = 0,88 \cdot\frac{\pi \cdot (2{,}56\,\mathrm{m})^2}{4}\cdot 2{,}59\,\mathrm{mW}\,{\mathrm{m}}^{-2} \doteq \boxed{11{,}7\,\mathrm{mW}}\, . \qquad\textit{[2\,b]} \tag{11}
+P = 0,88 \cdot\frac{\pi \cdot (2{,}56\,\mathrm{m})^2}{4}\cdot 2{,}59\,\mathrm{mW}\,{\mathrm{m}}^{-2} \doteq \boxed{11{,}7\,\mathrm{mW}}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{11}
 $$
 
 </li>
@@ -172,13 +172,13 @@ $$
 Energiu vypočítame zo vzorca 
 
 $$
-E = c_{H_2O} \,m \,\Delta T\, , \qquad\textit{[8\,b]} \tag{12}
+E = c_{H_2O} \,m \,\Delta T\, , \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{12}
 $$
 
  pričom využijeme fakt, že 1 liter vody váži zhruba $1\,\mathrm{kg}$. Číselný výsledok je 
 
 $$
-E = 4180\,\mathrm{J}\,{\mathrm{kg}}^{-1}\,{\mathrm{K}}^{-1} \cdot 1\,\mathrm{kg} \cdot (92-20) \mathrm{K} \doteq \boxed{3{,}01 \cdot 10^{5}\,\mathrm{J}}\, . \qquad\textit{[2\,b]} \tag{13}
+E = 4180\,\mathrm{J}\,{\mathrm{kg}}^{-1}\,{\mathrm{K}}^{-1} \cdot 1\,\mathrm{kg} \cdot (92-20) \mathrm{K} \doteq \boxed{3{,}01 \cdot 10^{5}\,\mathrm{J}}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{13}
 $$
 
 </li>
@@ -188,7 +188,7 @@ $$
 Čas potrebný na zohriatie vody vypočítame jednoducho ako 
 
 $$
-t = \frac{E}{P} = \frac{3{,}01 \cdot 10^{5}\,\mathrm{J}}{11{,}7 \cdot 10^{-3}\,\mathrm{W}} \doteq \boxed{2{,}57 \cdot 10^{7}\,\mathrm{s}}\, . \qquad\textit{[4\,b]} \tag{14}
+t = \frac{E}{P} = \frac{3{,}01 \cdot 10^{5}\,\mathrm{J}}{11{,}7 \cdot 10^{-3}\,\mathrm{W}} \doteq \boxed{2{,}57 \cdot 10^{7}\,\mathrm{s}}\, . \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{14}
 $$
 
 Po prepočte na dni nám vyjde až $t=298\,\mathrm{dní}$, je teda jasné, že za jednu noc je nemožné vodu zohriať na bod varu. Astronómovia preto musia používať bežnejšie metódy varenia večere. <span class="subbody">[1 b]</span>

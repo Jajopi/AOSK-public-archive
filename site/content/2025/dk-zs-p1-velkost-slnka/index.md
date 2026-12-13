@@ -25,6 +25,7 @@ topics:
 - Domáce pozorovanie
 - Geometria a čas
 - Optika a detektory
+- Praktické úlohy
 ---
 
 ## Zadanie

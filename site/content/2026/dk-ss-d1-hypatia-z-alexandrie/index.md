@@ -130,7 +130,7 @@ $$
 Rovnica priamky nám tým pádom prejde na tvar 
 
 $$
-\lambda = At + B \,. \qquad\textit{[2\,b]} \tag{2}
+\lambda = At + B \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{2}
 $$
 
 Písmená A a B značia konštanty, ktoré v tejto úlohe máme zistiť: A je sklon danej priamky (smernica) a B posunutie na zvislej osi. Najideálnejšie je ich zistiť pomocou kalkulačky. Tá má totiž v sebe už priamo zabudovaný štatistický mód, v ktorom si vieme vybrať rovnicu priamky ako náš fit a následne do tabuľky, ktorá sa zobrazí, nahádzať hodnoty $\lambda$ a $t$. Kalkulačka sama zvládne vyčísliť hodnoty A a B, a teda určiť výslednú rovnicu priamky.

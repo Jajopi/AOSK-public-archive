@@ -61,7 +61,7 @@ Na základe dĺžky synodického mesiaca odvodil Metón dĺžky kalendárnych me
 Z konštantovníka zistíme, že dĺžka synodického mesiaca je $S_\Mo = 29{,}53\,\mathrm{dňa}$. <span class="subbody">[5 b]</span> Toľko dní ubehne medzi dvoma po sebe idúcimi splnmi, alebo inými rovnakými fázami Mesiaca. Na zistenie, koľko synodických mesiacov ubehne počas Metónovho cyklu ($6940\,\mathrm{dní}$), nám stačí jednoduché vydelenie. Rozdeľujeme $6940\,\mathrm{dní}$ medzi úseky o dĺžke $29{,}53\,\mathrm{dňa}$, čiže vydelíme nasledovne 
 
 $$
-6940\,\mathrm{dní} : 29{,}53\,\mathrm{dňa} = 235,015 \doteq 235 \,. \qquad\textit{[15\,b]} \tag{1}
+6940\,\mathrm{dní} : 29{,}53\,\mathrm{dňa} = 235,015 \doteq 235 \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{1}
 $$
 
 Počas jedného Metónovho cyklu Metón napočítal 235 synodických mesiacov. Ako skúšku správnosti vypočítame koľko dní napočítame počas 235 synodických mesiacov 
@@ -89,7 +89,7 @@ $$
 $$
 \underbrace{110 \cdot 29\,\mathrm{dní}}_{krat\check{s}ie~mesiace} + 
     \underbrace{125 \cdot 30\,\mathrm{dní}}_{dlh\check{s}ie~mesiace} =
-    6940\,\mathrm{dní} \,, \qquad\textit{[30\,b]} \tag{4}
+    6940\,\mathrm{dní} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [30\,b]}} \tag{4}
 $$
 
  čo odpovedá požadovanej dĺžke Metónovho cyklu.
@@ -99,7 +99,7 @@ K výsledku sa vieme dopracovať aj riešením rovnice. Označme $x$ ako počet 
 $$
 x \cdot 29\,\mathrm{dní} +
     (235-x) \cdot 30\,\mathrm{dní} =
-    6940\,\mathrm{dní} \,. \qquad\textit{[15\,b]} \tag{5}
+    6940\,\mathrm{dní} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{5}
 $$
 
 Z tejto rovnice potrebujeme vyjadriť a vypočítať $x$. Začneme roznásobením zátvorky: 
@@ -143,7 +143,7 @@ $$
  Na záver rovnicu vydelíme jednotkou $1\,\mathrm{deň}$, čím dostaneme 
 
 $$
-x  = 110 \,. \qquad\textit{[10\,b]} \tag{11}
+x  = 110 \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{11}
 $$
 
 Teda kratších (29-dňových) kalendárnych mesiacov je 110 a dlhších (30-dňových) kalendárnych mesiacov je $235-110 = 125$. <span class="subbody">[5 b]</span>

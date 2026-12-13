@@ -22,6 +22,7 @@ topics:
 - Domáce pozorovanie
 - Fotometria a spektroskopia
 - Optika a detektory
+- Praktické úlohy
 collection: ZAO
 ---
 

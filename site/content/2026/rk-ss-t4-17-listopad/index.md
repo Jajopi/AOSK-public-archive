@@ -92,7 +92,7 @@ Geometria problému je zobrazená na obrázku 2.<span class="subbody">[10 b]</sp
 
 $$
 \tan \alpha = \frac{\Delta H}{d} \,,
-    \qquad\textit{[10\,b]} \tag{1}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{1}
 $$
 
  pričom $\Delta H$ určíme z informácií zo zadania.
@@ -108,7 +108,7 @@ Po dosadení do (1) dopočítame uhol
 $$
 \alpha = \arctan\left( \frac{3747}{1100} \,\mathrm{m} \cdot \frac{1}{900\,\mathrm{m}} \right) \doteq
     \boxed{13{,}0'} \,.
-    \qquad\textit{[3\,b]} \tag{3}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{3}
 $$
 
 Mesiac na obzore má uhlový priemer $27'$, čiže Terka uvidí približne polovicu Mesiaca. Zákres polohy jej obzoru nájdete na obrázku 3. <span class="subbody">[7 b]</span>
@@ -168,7 +168,7 @@ Hodinový uhol $H$ meriame pozdĺž nebeského rovníka od juhu smerom na západ
 
 $$
 H = \frac{3}{4} \cdot 24^{\mathrm{h}} = \boxed{18^{\mathrm{h}}} \,.
-    \qquad\textit{[5\,b]} \tag{5}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{5}
 $$
 
  Požadovaná presnosť $0{,}1^{\mathrm{h}}$ odpovedá presnosti $1{,}5^{\circ}$, čo je ešte väčší uhol ako presnosť pre deklináciu. Bude nám teda postačovať takáto jednoduchá úvaha.
@@ -188,7 +188,7 @@ Pre toto podzadanie je kľúčovou informáciou to, že je Mesiac v splne, keď�
 
 $$
 \boxed{t_\Sun = 18^{\mathrm{h}}} \,.
-    \qquad\textit{[5\,b]} \tag{7}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 </li>
@@ -227,7 +227,7 @@ Počas 1. kontaktu je horný okraj Mesiaca zdanlivo v nulovej výške nad horizo
 
 $$
 \Delta h = -3' - (-35') = 32' \,,
-    \qquad\textit{[7\,b]} \tag{9}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}} \tag{9}
 $$
 
  čiže reálny uhlový priemer Mesiaca.
@@ -238,7 +238,7 @@ Takisto budeme uvažovať rovinnú geometriu, čiže uhlová vzdialenosť $x$, k
 
 $$
 x = \frac{\Delta h}{\sin(90^{\circ} - \varphi)} = \frac{32'}{\sin(90^{\circ} - 50^{\circ})} = 49{,}783' \,.
-    \qquad\textit{[5\,b]} \tag{10}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{10}
 $$
 
  Uhlová rýchlosť $\omega$ pohybu Mesiaca po oblohe je daná dvoma efektmi:
@@ -247,7 +247,7 @@ $$
 
 $$
 \omega_R = \frac{360^{\circ}}{23\,\mathrm{h}\;56\,\mathrm{min}\;4{,}1\,\mathrm{s}} = 
-        15{,}041\,^\circ/\mathrm{h} = 15{,}041\,'/\mathrm{min} \,, \qquad\textit{[8\,b]} \tag{11}
+        15{,}041\,^\circ/\mathrm{h} = 15{,}041\,'/\mathrm{min} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{11}
 $$
 
 - obeh Mesiaca okolo Zeme ($360^{\circ}$ v priemere za $P_\Mo = 27{,}32\,\mathrm{dňa}$) s uhlovou rýchlosťou 
@@ -257,7 +257,7 @@ $$
         \frac{360^{\circ}}{27,32 \cdot 24\,\mathrm{h}} =
         0{,}549\,^\circ/\mathrm{h} =
         0{,}549\,'/\mathrm{min} \,.
-        \qquad\textit{[4\,b]} \tag{12}
+        \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{12}
 $$
 
 Rotácia Zeme otáča oblohu pravotočivo, keďže hviezdy od juhu putujú na západ. Naproti tomu sa Mesiac hýbe medzi hviezdami ľavotočivo, podobne ako Slnko sa mu postupne zväčšuje ekliptikálna dĺžka. To znamená, že $\omega_R$ a $\omega_O$ pôsobia proti sebe, a teda sa odčítavajú. Celková uhlová rýchlosť Mesiaca je preto 
@@ -266,7 +266,7 @@ $$
 \omega = \omega_R - \omega_O =
      15{,}041\,'/\mathrm{min} - 0{,}549\,'/\mathrm{min} =
      14{,}492\,'/\mathrm{min} \,.
-     \qquad\textit{[4\,b]} \tag{13}
+     \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{13}
 $$
 
  Čas východu Mesiaca je 
@@ -275,7 +275,7 @@ $$
 t = \frac{x}{\omega} =
      \frac{49{,}783'}{14{,}492\,'/\mathrm{min}} \doteq
      3{,}44\,\mathrm{min} = \boxed{3\,\mathrm{min}\;26\,\mathrm{s}} \,.
-     \qquad\textit{[2\,b]} \tag{14}
+     \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{14}
 $$
 
  Odhadnime ešte, akej nepresnosti sme sa dopustili zanedbaním excentricity dráhy Mesiaca $e_\Mo = 0{,}0549$. Rýchlosť pohybu Mesiaca po oblohe totiž nie je konštantná, ako sme uvažovali, ale je naopak premenlivá. Pomer rýchlosti v perigeu a apogeu je 

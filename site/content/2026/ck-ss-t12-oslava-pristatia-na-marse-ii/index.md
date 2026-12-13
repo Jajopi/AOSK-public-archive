@@ -133,27 +133,27 @@ $$
  
 
 $$
-\cos{\nu_\Ma} = \frac{2r_p}{a_\Ma} -1 \ztv \nu_\Ma \doteq 71{,}8^{\circ}\,,\qquad\textit{[5\,b]} \tag{4}
+\cos{\nu_\Ma} = \frac{2r_p}{a_\Ma} -1 \ztv \nu_\Ma \doteq 71{,}8^{\circ}\,,\qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{4}
 $$
 
  a doba letu k Marsu je potom podľa rovnice (2) rovná 
 
 $$
-t= \frac{P_\Ea\sqrt{2}}{2\pi} \left(\tan\frac{\nu_\Ma}{2} +\frac13\tan^3\frac{\nu_\Ma}{2}\right) \doteq 69{,}9\,\mathrm{dní}\,.\qquad\textit{[3\,b]} \tag{5}
+t= \frac{P_\Ea\sqrt{2}}{2\pi} \left(\tan\frac{\nu_\Ma}{2} +\frac13\tan^3\frac{\nu_\Ma}{2}\right) \doteq 69{,}9\,\mathrm{dní}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{5}
 $$
 
 Teraz určme ešte obežnú dobu Marsu pomocou 3. Keplerovho zákona 
 
 $$
-\frac{a_\Ma^3}{P_\Ma^2} = \frac{a_\Ea^3}{P_\Ea^2} \ztv P_\Ma = P_\Ea \left(\frac{a_\Ma}{a_\Ea}\right)^{\frac32} \doteq 687{,}2\,\mathrm{dní} \,. \qquad\textit{[5\,b]} \tag{6}
+\frac{a_\Ma^3}{P_\Ma^2} = \frac{a_\Ea^3}{P_\Ea^2} \ztv P_\Ma = P_\Ea \left(\frac{a_\Ma}{a_\Ea}\right)^{\frac32} \doteq 687{,}2\,\mathrm{dní} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
 Počas letu rakety opíšu Zem a Mars na svojich obežných dráhach uhly 
 
 $$
 \begin{align*}
-        \Delta \alpha_\Ea &= \frac{t}{P_\Ea} \cdot 360^{\circ} \doteq 68{,}9^{\circ} \,,\qquad\textit{[2\,b]} \tag{7}\\
-        \Delta \alpha_\Ma &= \frac{t}{P_\Ma} \cdot 360^{\circ} \doteq 36{,}6^{\circ} \,.\qquad\textit{[2\,b]} \tag{8}\end{align*}
+        \Delta \alpha_\Ea &= \frac{t}{P_\Ea} \cdot 360^{\circ} \doteq 68{,}9^{\circ} \,,\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{7}\\
+        \Delta \alpha_\Ma &= \frac{t}{P_\Ma} \cdot 360^{\circ} \doteq 36{,}6^{\circ} \,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{8}\end{align*}
 $$
 
 Vieme teda, že po čase $t$ bude z pohľadu zo Slnka uhol medzi pôvodnou polohou Zeme a konečnou polohou Marsu $\alpha_1 + \Delta \alpha_\Ma$. Keďže musí presne tento uhol z pohľadu zo Slnka prejsť aj raketa, musí teda platiť 
@@ -165,13 +165,13 @@ $$
  odkiaľ po úprave dostávame 
 
 $$
-\alpha_1 = \nu_\Ma - \Delta \alpha_\Ma \doteq \boxed{35{,}2^{\circ}} \,.\qquad\textit{[4\,b]} \tag{10}
+\alpha_1 = \nu_\Ma - \Delta \alpha_\Ma \doteq \boxed{35{,}2^{\circ}} \,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{10}
 $$
 
 Uhol Zem-Slnko-Mars v čase preletu rakety okolo Marsu už teraz určíme jednoducho, keďže od štartu rakety sa vplyvom obehu Marsu okolo Slnka tento uhol zvýšil o $\Delta \alpha_\Ma$ a vplyvom obehu Zeme okolo Slnka sa zase naopak znížil o $\Delta \alpha_\Ea$. V čase preletu rakety okolo Marsu tak platí 
 
 $$
-\alpha_2 = \alpha_1 + \Delta \alpha_\Ma - \Delta \alpha_\Ea = \nu_\Ma - \Delta \alpha_\Ea \doteq \boxed{2{,}9^{\circ}} \,.\qquad\textit{[4\,b]} \tag{11}
+\alpha_2 = \alpha_1 + \Delta \alpha_\Ma - \Delta \alpha_\Ea = \nu_\Ma - \Delta \alpha_\Ea \doteq \boxed{2{,}9^{\circ}} \,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{11}
 $$
 
 </li>
@@ -181,13 +181,13 @@ $$
 Synodickú obežnú dobu Marsu určíme podobne ako na regionálnom kole ako 
 
 $$
-P_{syn} = \frac{2\pi}{\Omega_\Ma'} = \frac{2\pi}{\frac{2\pi}{P_\Ma} - \frac{2\pi}{P_\Ea}} = \frac{1}{\frac{1}{P_\Ma} - \frac{1}{P_\Ea}}\doteq-779{,}7\,\mathrm{dní}\,.\qquad\textit{[2\,b]} \tag{12}
+P_{syn} = \frac{2\pi}{\Omega_\Ma'} = \frac{2\pi}{\frac{2\pi}{P_\Ma} - \frac{2\pi}{P_\Ea}} = \frac{1}{\frac{1}{P_\Ma} - \frac{1}{P_\Ea}}\doteq-779{,}7\,\mathrm{dní}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{12}
 $$
 
 Za $\Delta t = 2330-2025=305\,\mathrm{rokov}$ prebehne synodických periód približne 
 
 $$
-\frac{\Delta t}{|P_{syn}|} \doteq 143\,.\qquad\textit{[2\,b]} \tag{13}
+\frac{\Delta t}{|P_{syn}|} \doteq 143\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{13}
 $$
 
 Od poslednej opozície Marsu 16. januára 2025 si tak vieme odpočítať 143 synodických periód, ktoré trvajú $143 \cdot |P_{syn}| = 111\,493\,\mathrm{dní}$. Je pritom dôležité <span class="subbody">[3 b]</span> medzivýsledky priebežne nezaokrúhľovať, keďže na časovej škále 305 rokov vie aj malá zmena v siderickej perióde výrazne ovplyvniť výsledný dátum.
@@ -197,7 +197,7 @@ Od roku 2025 do roku 2329 je 73 priestupných rokov (násobkov <span class="subb
 V čase preletu rakety okolo Marsu však nebol Mars v opozícii, ale uhol Zem-Slnko-Mars mal podľa výsledku podúlohy (a) veľkosť $\alpha_2 \doteq 2{,}9^{\circ}$. Keďže má Zem vyššiu obehovú uhlovú rýchlosť, tak sa veľkosť tohto uhla v čase zmenšuje, pričom na pôvodnú hodnotu sa vráti za jednu synodickú periódu $P_{syn}$. Z veľkosti $\alpha_2$ sa tak tento uhol zmenší na nulovú veľkosť (teda na veľkosť prislúchajúcu opozícii Marsu) za čas 
 
 $$
-\frac{\alpha_2}{360^{\circ}} \cdot |P_{syn}| \doteq 6\,\mathrm{dní}\,.\qquad\textit{[4\,b]} \tag{14}
+\frac{\alpha_2}{360^{\circ}} \cdot |P_{syn}| \doteq 6\,\mathrm{dní}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{14}
 $$
 
 Práve o takýto časový úsek skôr, než nastane opozícia Marsu, tak môže raketa priletieť na Mars, čo teda nastane približne . Keďže je synodická perióda Marsu väčšia než 1 rok, tak žiaden iný vhodný okamih v roku 2330 už určite nenastane.<span class="subbody">[2 b]</span>
@@ -217,31 +217,31 @@ V blízkosti Marsu vieme argumentovať veľmi podobne, že po úniku z gravitač
 Rozdeľme si túto podúlohu na dve časti, a to na únik z gravitačného poľa Slnka a na únik z gravitačného poľa Zeme. <span class="subbody">[6 b]</span>Určme teda najprv, akou rýchlosťou $v_{\infty, \Ea}$ sa bude musieť raketa pohybovať voči Zemi v nekonečne, aby mala stále dostatočnú rýchlosť na únik z gravitačného poľa Slnka. V tom jej bude pomáhať rýchlosť Zeme voči Slnku 
 
 $$
-v_\Ea = \frac{2\pi a_\Ea}{P_\Ea} \doteq 29{,}8\,\mathrm{km}\,{\mathrm{s}}^{-1} \,,\qquad\textit{[3\,b]} \tag{15}
+v_\Ea = \frac{2\pi a_\Ea}{P_\Ea} \doteq 29{,}8\,\mathrm{km}\,{\mathrm{s}}^{-1} \,,\qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{15}
 $$
 
  a tak pre jej vlastnú rýchlosť po úniku z gravitačného poľa Zeme musí platiť 
 
 $$
-\frac12 m \left(v_{\infty, \Ea} + v_\Ea \right)^2 - \frac{G\mathcal{M}_\Sun m}{a_\Ea} = 0 \ztv v_{\infty, \Ea} = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ea}} - v_\Ea \doteq 12{,}3\,\mathrm{km}.\mathrm{s}^{-1} \,. \qquad\textit{[5\,b]} \tag{16}
+\frac12 m \left(v_{\infty, \Ea} + v_\Ea \right)^2 - \frac{G\mathcal{M}_\Sun m}{a_\Ea} = 0 \ztv v_{\infty, \Ea} = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ea}} - v_\Ea \doteq 12{,}3\,\mathrm{km}.\mathrm{s}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{16}
 $$
 
 V gravitačnom poli Zeme sa zase raketa pohybuje po nízkej obežnej dráhe Zeme s počiatočnou rýchlosťou voči Zemi 
 
 $$
-v_{LEO} = \sqrt{\frac{G\mathcal{M}_\Ea}{R_\Ea + h_\Ea}} \doteq  7{,}67\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textit{[3\,b]} \tag{17}
+v_{LEO} = \sqrt{\frac{G\mathcal{M}_\Ea}{R_\Ea + h_\Ea}} \doteq  7{,}67\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{17}
 $$
 
 Počiatočná energia rakety pritom musí byť rovnaká ako jej zostatková kinetická energia po opustení gravitačného poľa Zeme, takže pre potrebný rozdiel rýchlosti bude platiť 
 
 $$
-\frac12 m (v_{LEO} + \Delta v_1)^2 - \frac{G\mathcal{M}_\Ea m}{R_\Ea + h_\Ea} = \frac12 m v_{\infty, \Ea}^2 \,, \qquad\textit{[5\,b]} \tag{18}
+\frac12 m (v_{LEO} + \Delta v_1)^2 - \frac{G\mathcal{M}_\Ea m}{R_\Ea + h_\Ea} = \frac12 m v_{\infty, \Ea}^2 \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{18}
 $$
 
  
 
 $$
-\Delta v_1 = \sqrt{v_{\infty, \Ea}^2 + \frac{2G\mathcal{M}_\Ea}{R_\Ea + h_\Ea}} - v_{LEO} \doteq \boxed{8{,}76\,\mathrm{km}.\mathrm{s}^{-1}} \,. \qquad\textit{[3\,b]} \tag{19}
+\Delta v_1 = \sqrt{v_{\infty, \Ea}^2 + \frac{2G\mathcal{M}_\Ea}{R_\Ea + h_\Ea}} - v_{LEO} \doteq \boxed{8{,}76\,\mathrm{km}.\mathrm{s}^{-1}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{19}
 $$
 
 *Poznámka: Ak by sme sa pokúšali spraviť celý výpočet potrebnej únikovej rýchlosti priamočiaro cez zákon zachovania energie, teda úvahou, že počiatočná kinetická energia sa spotrebuje na nárast potenciálnej energie voči Slnku aj voči Zemi, dostali by sme nesprávny výsledok. Museli by sme to totiž celé počítať v jednej vzťažnej sústave (napr. vo vzťažnej sústave Slnka), v ktorej sa však Zem, voči ktorej by sme tiež počítali potenciálnu energiu, pohybuje. V skutočnosti sa tak raketa nachádza v pohybujúcom sa gravitačnom poli, ktoré na ňu koná prácu, čím sa mení jej celková energia voči Slnku, čo takýto jednoduchý prístup nezohľadňuje. Môžeme si tiež uvedomiť, že takýto postup, pri ktorom by sme chceli „naraz“ vyriešiť únik rakety z gravitačného poľa Zeme aj Slnka, nedokáže rozlíšiť medzi obežnou rýchlosťou Zeme (ktorá rakete pomáha pri úniku z gravitačného poľa Slnka, no nie pri úniku z gravitačného poľa Zeme) a pôvodnou obežnou rýchlosťou rakety $v_{LEO}$ vo vzťažnej sústave Zeme (ktorá pomáha rakete už aj pri úniku z gravitačného poľa Zeme).*
@@ -253,15 +253,15 @@ $$
 Pri vstupe do sféry gravitačného vplyvu Marsu sa raketa pohybuje vzhľadom na Slnko po parabolickej trajektórii, takže pre jej rýchlosť $v_{vstup}$ voči Slnku v danom okamihu bude platiť 
 
 $$
-\frac12 m v_{vstup}^2 - \frac{G \mathcal{M}_\Sun m}{a_\Ma} = 0 \ztv v_{vstup} = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ma}} \doteq 34{,}1\,\mathrm{km}.\mathrm{s}^{-1} \,. \qquad\textit{[3\,b]} \tag{20}
+\frac12 m v_{vstup}^2 - \frac{G \mathcal{M}_\Sun m}{a_\Ma} = 0 \ztv v_{vstup} = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ma}} \doteq 34{,}1\,\mathrm{km}.\mathrm{s}^{-1} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{20}
 $$
 
 Vo vzťažnej sústave Marsu však bude rýchlosť rakety v nekonečne o niečo iná, keďže aj Mars sa voči Slnku pohybuje nejakou rýchlosťou. Konkrétne, keďže Mars sa pohybuje rýchlosťou $v_\Mars=\sqrt{G\mathcal{M}_\Sun/a_\Mars}\doteq 24{,}1\,\mathrm{km}.\mathrm{s}^{-1}$ čisto v tangenciálnom smere voči Slnku, tak ak si rýchlosť rakety $v_{vstup}$ vo vzťažnej sústave Slnka rozložíme na radiálnu zložku $v_{vstup, r}$ a na tangenciálnu zložku $v_{vstup, t}$, vo vzťažnej sústave Marsu sa radiálna zložka rýchlosti nezmení a tangenciálna zložka sa zmenší o obežnú rýchlosť Marsu, takže jednotlivé zložky rýchlosti rakety v nekonečne voči Marsu budú 
 
 $$
 \begin{align*}
-        v_{\infty, \Ma, r} &= v_{vstup, r}\,,  \qquad\textit{[7\,b]} \tag{21}\\
-        v_{\infty, \Ma, t} &= v_{vstup, t} - v_\Ma  \qquad\textit{[7\,b]}\,. \tag{22}\end{align*}
+        v_{\infty, \Ma, r} &= v_{vstup, r}\,,  \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}} \tag{21}\\
+        v_{\infty, \Ma, t} &= v_{vstup, t} - v_\Ma  \qquad\textcolor{#dc1e78}{\text{\footnotesize [7\,b]}}\,. \tag{22}\end{align*}
 $$
 
 Teraz určme príslušné zložky rýchlosti $v_{vstup}$. Keďže poznáme jej celkovú veľkosť, vieme, že 
@@ -273,31 +273,31 @@ $$
  a tak nám stačí určiť už iba jednu z týchto zložiek a druhú dopočítať pomocou tohto vzťahu. Ľahko pritom vieme určiť tangenciálnu zložku pomocou zákona zachovania momentu hybnosti porovnaním s miestom úniku zo sféry gravitačného vplyvu Zeme, v ktorom je celá úniková rýchlosť $v_p$ voči Slnku tangenciálna a má veľkosť 
 
 $$
-v_p = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ea}} \doteq 42{,}1\,\mathrm{km}.\mathrm{s}^{-1} \,.\qquad\textit{[3\,b]} \tag{24}
+v_p = \sqrt{\frac{2G\mathcal{M}_\Sun}{a_\Ea}} \doteq 42{,}1\,\mathrm{km}.\mathrm{s}^{-1} \,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{24}
 $$
 
 Zo zákona zachovania momentu hybnosti teda pre $v_{vstup, t}$ dostávame 
 
 $$
-mv_{vstup, t} a_\Mars = m v_p a_\Ea \ztv v_{vstup, t} = v_p \frac{a_\Ea}{a_\Mars} \doteq 27{,}6\,\mathrm{km}.\mathrm{s}^{-1}\,, \qquad\textit{[9\,b]} \tag{25}
+mv_{vstup, t} a_\Mars = m v_p a_\Ea \ztv v_{vstup, t} = v_p \frac{a_\Ea}{a_\Mars} \doteq 27{,}6\,\mathrm{km}.\mathrm{s}^{-1}\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [9\,b]}} \tag{25}
 $$
 
  a radiálna zložka rýchlosti $v_{vstup}$ je potom 
 
 $$
-v_{vstup, r} = \sqrt{v_{vstup}^2 - v_{vstup, t}^2} \doteq 20{,}0\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textit{[5\,b]} \tag{26}
+v_{vstup, r} = \sqrt{v_{vstup}^2 - v_{vstup, t}^2} \doteq 20{,}0\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{26}
 $$
 
 Vo vzťažnej sústave Marsu má teda raketa v nekonečne rýchlosť pozostávajúcu z oboch zložiek podľa vzťahov (21) a (22), takže táto celková rýchlosť v nekonečne voči Marsu bude mať veľkosť 
 
 $$
-v_{\infty, \Ma} = \sqrt{v_{\infty, \Ma, r}^2 + v_{\infty, \Ma, t}^2} = \sqrt{v_{vstup, r}^2 + (v_{vstup, t} - v_\Ma)^2} \doteq 20{,}3\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textit{[5\,b]} \tag{27}
+v_{\infty, \Ma} = \sqrt{v_{\infty, \Ma, r}^2 + v_{\infty, \Ma, t}^2} = \sqrt{v_{vstup, r}^2 + (v_{vstup, t} - v_\Ma)^2} \doteq 20{,}3\,\mathrm{km}.\mathrm{s}^{-1}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{27}
 $$
 
 Teraz už stačí pracovať len vo vzťažnej sústave Marsu a v nej zo zákona zachovania energie vyjadriť rýchlosť rakety v bode najväčšieho priblíženia vo vzdialenosti $R_\Ma + h_\Ma$ od jeho stredu, čím dostaneme 
 
 $$
-\frac12 mv_{\infty, \Ma}^2 = \frac12 mv'^2 - \frac{G\mathcal{M}_\Ma m}{R_\Ma + h_\Ma} \ztv v' = \sqrt{v_{\infty, \Ma}^2 + \frac{2G\mathcal{M}_\Ma}{R_\Ma + h_\Ma}} \doteq \boxed{20{,}8\,\mathrm{km}.\mathrm{s}^{-1}}\,. \qquad\textit{[6\,b]} \tag{28}
+\frac12 mv_{\infty, \Ma}^2 = \frac12 mv'^2 - \frac{G\mathcal{M}_\Ma m}{R_\Ma + h_\Ma} \ztv v' = \sqrt{v_{\infty, \Ma}^2 + \frac{2G\mathcal{M}_\Ma}{R_\Ma + h_\Ma}} \doteq \boxed{20{,}8\,\mathrm{km}.\mathrm{s}^{-1}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{28}
 $$
 
 </li>
@@ -309,19 +309,19 @@ $$
 Celkovú rýchlosť balíka vieme rozložiť na zložku $v_r$ v radiálnom smere a na zložku $v_t$ v tangenciálnom smere. Keďže je rýchlosť rakety $v'$ v bode najväčšieho priblíženia čisto tangenciálna, tak pre celkovú zmenu rýchlosti balíka dostávame 
 
 $$
-\Delta v_2^2 = v_r^2 + (v_t-v')^2 \,,  \qquad\textit{[5\,b]} \tag{29}
+\Delta v_2^2 = v_r^2 + (v_t-v')^2 \,,  \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{29}
 $$
 
 Zo zákona zachovania momentu hybnosti pre balík platí 
 
 $$
-m v_t r_0 = m v_p R_\Mars \ztv v_p = \frac{r_0}{R_\Mars} v_t  \,, \qquad\textit{[8\,b]} \tag{30}
+m v_t r_0 = m v_p R_\Mars \ztv v_p = \frac{r_0}{R_\Mars} v_t  \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{30}
 $$
 
  kde $v_p$ je rýchlosť balíka v pericentre jeho novej trajektórie (teda na povrchu Marsu). Teraz porovnáme bod vystrelenia a pericentrum aj pomocou zákona zachovania energie 
 
 $$
-\frac{1}{2}\left(v_r^2 + v_t^2\right) - \frac{G \mathcal{M}_\Mars}{r_0} = \frac{1}{2}v_p^2 - \frac{G \mathcal{M}_\Mars}{R_\Mars}\,. \qquad\textit{[5\,b]} \tag{31}
+\frac{1}{2}\left(v_r^2 + v_t^2\right) - \frac{G \mathcal{M}_\Mars}{r_0} = \frac{1}{2}v_p^2 - \frac{G \mathcal{M}_\Mars}{R_\Mars}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{31}
 $$
 
  Dosadením $v_p$ z rovnice (30) vyjadríme $v_r^2$ 
@@ -339,25 +339,25 @@ $$
  
 
 $$
-\Delta v_2^2 = \left(\frac{r_0}{R_\Mars}\right)^2 v_t^2 - 2v' v_t + v'^2 - \frac{2G \mathcal{M}_\Mars h_\Mars}{R_\Mars r_0}\,. \qquad\textit{[20\,b]} \tag{34}
+\Delta v_2^2 = \left(\frac{r_0}{R_\Mars}\right)^2 v_t^2 - 2v' v_t + v'^2 - \frac{2G \mathcal{M}_\Mars h_\Mars}{R_\Mars r_0}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [20\,b]}} \tag{34}
 $$
 
 Všimnime si, že sa nám teraz úspešne podarilo vyjadriť si druhú mocninu potrebnej zmeny rýchlosti ako kvadratickú závislosť od $v_t$. Pre nájdenie optimálnej rýchlosti $v_t$ môžeme buď pravú stranu tejto rovnice zderivovať, alebo spomenúť si na to, že vrchol grafu kvadratickej funkcie $ax^2+bx+c$ nastáva pre $x=-\frac{b}{2a}$. Pre optimálne $v_t$ tak dostávame napokon krásny vzťah 
 
 $$
-v_{t} = \frac{2v'}{2\left(\frac{r_0}{R_\Ma}\right)^2} = v'\left(\frac{R_\Mars}{r_0}\right)^2\,. \qquad\textit{[9\,b]} \tag{35}
+v_{t} = \frac{2v'}{2\left(\frac{r_0}{R_\Ma}\right)^2} = v'\left(\frac{R_\Mars}{r_0}\right)^2\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [9\,b]}} \tag{35}
 $$
 
 Dosadením späť do rovnice (34) napokon získame 
 
 $$
-\Delta v_2^2 = v'^2 \left[ 1 - \left(\frac{R_\Mars}{r_0}\right)^2 \right] - \frac{2G \mathcal{M}_\Mars h_\Mars}{R_\Mars r_0}\,. \qquad\textit{[3\,b]} \tag{36}
+\Delta v_2^2 = v'^2 \left[ 1 - \left(\frac{R_\Mars}{r_0}\right)^2 \right] - \frac{2G \mathcal{M}_\Mars h_\Mars}{R_\Mars r_0}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{36}
 $$
 
  Po dosadení $v'=20{,}0\,\mathrm{km}.\mathrm{s}^{-1}$ a vyčíslení dostávame 
 
 $$
-\boxed{\Delta v_2 \doteq 11{,}5\,\mathrm{km}.\mathrm{s}^{-1}}\,. \qquad\textit{[5\,b]} \tag{37}
+\boxed{\Delta v_2 \doteq 11{,}5\,\mathrm{km}.\mathrm{s}^{-1}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{37}
 $$
 
 </li>
@@ -380,37 +380,37 @@ V blízkosti Marsu sme zanedbávali gravitačné pôsobenie Slnka. Ak by ale Mar
 Z polárnej rovnice hyperboly a z podmienky kladnej vzdialenosti $r$ vyplýva, že existujú hodnoty pravej anomálie $\vartheta$, ktoré raketa nemôže nadobudnúť. Hraničná hodnota je daná nulovou hodnotou menovateľa 
 
 $$
-1+e\cos\vartheta_\infty  = 0 \ztv \cos\vartheta_\infty = -\frac{1}{e}\,. \qquad\textit{[8\,b]} \tag{38}
+1+e\cos\vartheta_\infty  = 0 \ztv \cos\vartheta_\infty = -\frac{1}{e}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{38}
 $$
 
  Jednoduchou geometriou vieme z obrázka 1 určiť, že 
 
 $$
-\vartheta_{\infty} = 90^{\circ} + \frac{\psi}{2} \,. \qquad\textit{[6\,b]} \tag{39}
+\vartheta_{\infty} = 90^{\circ} + \frac{\psi}{2} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{39}
 $$
 
  Dosadením tohto vzťahu do rovnice (38) a využitím $\cos (90^{\circ} + x) = -\sin x$ dostávame 
 
 $$
-\sin{\frac{\psi}{2}} = \frac{1}{e}\,. \qquad\textit{[3\,b]} \tag{40}
+\sin{\frac{\psi}{2}} = \frac{1}{e}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{40}
 $$
 
 Ostáva už len určiť excentricitu $e$. Využijeme na to vzťah z konštantovníka pre *semi-latus rectum*. Na to potrebujeme ešte poznať dĺžku hlavnej polosi, ktorú získame z rovnice vis-viva 
 
 $$
-v'^2 = G\mathcal{M_\Mars}\left( \frac{2}{r_0}-\frac{1}{a} \right) \quad \implies \quad \frac{1}{a} = \frac{2}{r_0} - \frac{v'^2}{G\mathcal{M_\Mars}}\,. \qquad\textit{[5\,b]} \tag{41}
+v'^2 = G\mathcal{M_\Mars}\left( \frac{2}{r_0}-\frac{1}{a} \right) \quad \implies \quad \frac{1}{a} = \frac{2}{r_0} - \frac{v'^2}{G\mathcal{M_\Mars}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{41}
 $$
 
  Dosadením do vzťahu pre *semi-latus rectum* získame 
 
 $$
-e^2 = 1-\frac{L^2}{G\mathcal{M}_\Mars m^2 a} = 1 - \frac{(mv' r_0)^2}{G\mathcal{M}_\Mars m^2 a} = 1 - \frac{v'^2 r_0^2}{G\mathcal{M}_\Mars}\left(\frac{2}{r_0} - \frac{v'^2}{G\mathcal{M}_\Mars}\right)\,, \qquad\textit{[8\,b]} \tag{42}
+e^2 = 1-\frac{L^2}{G\mathcal{M}_\Mars m^2 a} = 1 - \frac{(mv' r_0)^2}{G\mathcal{M}_\Mars m^2 a} = 1 - \frac{v'^2 r_0^2}{G\mathcal{M}_\Mars}\left(\frac{2}{r_0} - \frac{v'^2}{G\mathcal{M}_\Mars}\right)\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{42}
 $$
 
  odkiaľ po dosadení $v'=20{,}0\,\mathrm{km}.\mathrm{s}^{-1}$ a vyčíslení máme $e\doteq 38,2$. Z toho pre uhol odklonenia dostávame 
 
 $$
-\boxed{\psi = 2\arcsin\frac{1}{e}\doteq 3{,}00^{\circ}}\,. \qquad\textit{[5\,b]} \tag{43}
+\boxed{\psi = 2\arcsin\frac{1}{e}\doteq 3{,}00^{\circ}}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{43}
 $$
 
 </li>
@@ -422,25 +422,25 @@ Na určenie vzdialenosti cez polárne vyjadrenie paraboly potrebujeme určiť uh
 Opakujúci sa výraz $\tan \frac\nu2$ navádza zaviesť substitúciu $x=\tan\frac{\nu_2}{2}$, kedy dostávame 
 
 $$
-t_2 = \frac{P_\Ea\sqrt{2}}{2\pi} \left(x +\frac13x^3\right)\,.\qquad\textit{[3\,b]} \tag{44}
+t_2 = \frac{P_\Ea\sqrt{2}}{2\pi} \left(x +\frac13x^3\right)\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{44}
 $$
 
  Vhodným spôsobom, ako sa pri takto jednoduchej rovnici rýchlo dopracovať k výsledku, je iteratívna metóda. V našom prípade máme na výber 2 možnosti, z ktorých si vyjadríme $x$, buď z kubického, alebo z lineárneho člena. Pri vyjadrení podľa lineárneho člena by sme ale veľmi rýchlo zistili, že rovnica diverguje, a teda pomocou nej nebudeme vedieť nájsť naše riešenie. Po vyjadrení $x$ z kubického člena dostaneme 
 
 $$
-x=\sqrt[3]{3\left(\frac{t_2}{P_\Ea}\pi \sqrt{2} -x \right)}\,.\qquad\textit{[6\,b]} \tag{45}
+x=\sqrt[3]{3\left(\frac{t_2}{P_\Ea}\pi \sqrt{2} -x \right)}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [6\,b]}} \tag{45}
 $$
 
  Ako počiatočnú hodnotu si môžeme zvoliť napríklad $x_1=1$. Po niekoľkých iteráciách výsledok skonverguje k číslu $x\doteq9,174$, z čoho vieme vypočítať uhol<span class="subbody">[3 b]</span> 
 
 $$
-\nu_2=2\arctan x \doteq 167{,}6^{\circ}\,.\qquad\textit{[2\,b]} \tag{46}
+\nu_2=2\arctan x \doteq 167{,}6^{\circ}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{46}
 $$
 
  Pre vzdialenosť od Slnka potom dostávame 
 
 $$
-r_{2\Sun} = \frac{2r_p}{1+\cos{\nu_2}} \doteq 85{,}2\,\mathrm{au}\,.\qquad\textit{[2\,b]} \tag{47}
+r_{2\Sun} = \frac{2r_p}{1+\cos{\nu_2}} \doteq 85{,}2\,\mathrm{au}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{47}
 $$
 
  Táto vzdialenosť je rádovo väčšia ako vzdialenosť Slnka a Zeme, teda pre vzdialenosť rakety od Zeme dostávame $\boxed{d_2 \approx r_{2\Sun} \doteq 85\,\mathrm{au}}$. Alternatívne by sme vedeli použiť kosínusovú vetu v trojuholníku Zem-Slnko-raketa a dopočítať tak presnejšiu hodnotu tejto vzdialenosti.<span class="subbody">[2 b]</span>

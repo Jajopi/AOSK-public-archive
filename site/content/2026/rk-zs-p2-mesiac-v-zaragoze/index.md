@@ -130,7 +130,7 @@ Okolo 12. augusta je každoročne maximum asi najznámejšieho meteorického roj
 Synodická obežná perióda Mesiaca je podľa konštantovníka $S_\Mo = 29{,}53\,\mathrm{dňa}$. <span class="subbody">[5 b]</span> Ide o dobu od splnu po nasledujúci spln, respektíve od novu po nasledujúci nov. Od novu po prvú štvrť ubehne štvrtina synodickej doby, konkrétne 
 
 $$
-\frac{S_\Mo}{4} = \frac{29{,}53\,\mathrm{dňa}}{4} \doteq 7{,}5\,\mathrm{dňa} \,. \qquad\textit{[10\,b]} \tag{1}
+\frac{S_\Mo}{4} = \frac{29{,}53\,\mathrm{dňa}}{4} \doteq 7{,}5\,\mathrm{dňa} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{1}
 $$
 
  Zatmenie nastalo 12. 8. večer. O 7 dní neskôr bude 19. 8. <span class="subbody">[5 b]</span> večer a pridanie posledného poldňa nám dá ráno nasledujúceho dňa. Prvú štvrť budeme teda pozorovať 20. 8. ráno, presnejšie okolo 5:40. <span class="subbody">[5 b]</span>

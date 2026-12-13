@@ -21,6 +21,7 @@ types:
 topics:
 - Domáce pozorovanie
 - Geometria a čas
+- Praktické úlohy
 collection: ZAO
 ---
 

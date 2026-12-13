@@ -23,6 +23,7 @@ types:
 - Praktická úloha
 topics:
 - Domáce pozorovanie
+- Praktické úlohy
 - Sférická astronómia
 ---
 

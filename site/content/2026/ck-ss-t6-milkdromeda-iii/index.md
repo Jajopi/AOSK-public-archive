@@ -115,7 +115,7 @@ Pogsonovu rovnicu môžeme písať v tvare
 
 $$
 \mu - \mu_0 = 
-    -2,5 \log \left( \frac{\text{jasnosť}}{\text{jasnosť v strede}} \right) , \qquad\textit{[5\,b]} \tag{2}
+    -2,5 \log \left( \frac{\text{jasnosť}}{\text{jasnosť v strede}} \right) , \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{2}
 $$
 
  kde $\mu_0$ je plošná magnitúda v strede disku ($r=0$) a $\mu$ je plošná magnitúda časti disku vo vzdialenosti $r$ od stredu disku. Dosadením exponenciálneho predpisu pre jasnosť zo zadania dostaneme 
@@ -130,7 +130,7 @@ $$
 
 $$
 \boxed{\mu = \mu_0 + 2,5 \, \frac{r}{r_s} \log e} \,.
-     \qquad\textit{[10\,b]} \tag{4}
+     \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{4}
 $$
 
 </li>
@@ -140,14 +140,14 @@ $$
 Vzdialenosť $r_{lim}$ pozorujeme zo vzdialenosti $d_{M31} = 765\,\mathrm{kpc}$ pod uhlom $20'$. Keďže je tento uhol malý, môžeme $r_{lim}$ aproximovať kružnicovým oblúkom a písať trojčlenku v tvare 
 
 $$
-\frac{20'}{360^{\circ}} = \frac{r_{lim}}{2\pi d_{M31}} \qquad\textit{[5\,b]} \,, \tag{5}
+\frac{20'}{360^{\circ}} = \frac{r_{lim}}{2\pi d_{M31}} \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \,, \tag{5}
 $$
 
  z ktorej 
 
 $$
 r_{lim} = 2\pi d_{M31} \, \frac{20'}{360^{\circ}} \doteq
-    \boxed{4{,}5\,\mathrm{kpc}} \,. \qquad\textit{[5\,b]} \tag{6}
+    \boxed{4{,}5\,\mathrm{kpc}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
  Alternatívne by sme vedeli $r_{lim}$ vypočítať pomocou trigonometrie cez tangens alebo sínus.
@@ -156,7 +156,7 @@ Dosadením $r=r_{lim}$ do rovnice (4) vypočítame $\mu = \mu_{lim}$ ako
 
 $$
 \mu_{lim} = \mu_0 + 2,5 \, \frac{r_{lim}}{r_s} \log e \doteq
-    \boxed{17{,}5\,\mathrm{mag}/{\mathrm{arcsec}}^{2}} \,. \qquad\textit{[5\,b]} \tag{7}
+    \boxed{17{,}5\,\mathrm{mag}/{\mathrm{arcsec}}^{2}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 </li>
@@ -167,7 +167,7 @@ Keďže plošná magnitúda disku nie je závislá od vzdialenosti a uhla, tak t
 
 $$
 \tan b_{\hspace{1pt}lim} = \frac{r_{lim}}{30\,\mathrm{kpc} - 8\,\mathrm{kpc}} \ztv
-    b_{\hspace{1pt}lim} = 11{,}4^{\circ} \qquad\textit{[5\,b]} \,. \tag{8}
+    b_{\hspace{1pt}lim} = 11{,}4^{\circ} \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \,. \tag{8}
 $$
 
  Rozsah galaktických šírok, na ktorých uvidíme galaxiu $\messier{31}$, bude $\boxed{b \in (-11{,}4^{\circ} \; ; \; 11{,}4^{\circ})}$. <span class="subbody">[2 b]</span> Galaxia bude mať na oblohe 46-krát väčší priemer ako Mesiac, čo je toľko ako uhlová vzdialenosť medzi hviezdami Aldebaran a Pollux.

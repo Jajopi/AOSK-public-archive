@@ -121,13 +121,13 @@ Hľadaná oblasť oblohy musí byť symetrická okolo svetového pólu, čo znam
 Polomer kružnice, ktorú hviezda opisuje pri pohybe okolo svetového pólu, je všeobecne daný ako $r = 90^{\circ} - \delta$. Maximálny polomer kružnice, ktorú hľadáme, je rovný zenitovej vzdialenosti pólu $z_P = 90^{\circ} - \varphi$. Pre všetky hľadané hviezdy teda platí 
 
 $$
-90^{\circ} - \delta \leq 90^{\circ} - \varphi\,, \qquad\textit{[4\,b]} \tag{1}
+90^{\circ} - \delta \leq 90^{\circ} - \varphi\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}} \tag{1}
 $$
 
  odkiaľ po úprave dostaneme 
 
 $$
-\boxed{\delta \geq \varphi = 48^{\circ}\,18'}\,. \qquad\textit{[3\,b]} \tag{2}
+\boxed{\delta \geq \varphi = 48^{\circ}\,18'}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{2}
 $$
 
 </li>
@@ -151,13 +151,13 @@ $$
 Využijeme obdobný postup ako v (b), ale v tomto prípade je maximálny polomer kružnice rovný vzdialenosti pólu a horizontu, teda výške svetového pólu $h_p = \varphi$.<span class="subbody">[8 b]</span> Môžeme teda písať nerovnosť 
 
 $$
-90^{\circ} - \delta \leq \varphi \qquad\textit{[4\,b]}\,, \tag{4}
+90^{\circ} - \delta \leq \varphi \qquad\textcolor{#dc1e78}{\text{\footnotesize [4\,b]}}\,, \tag{4}
 $$
 
  odkiaľ dostaneme rozsah deklinácií ako 
 
 $$
-\boxed{\delta \geq 90^{\circ} - \varphi = 41^{\circ}\,42'}\,.\qquad\textit{[3\,b]} \tag{5}
+\boxed{\delta \geq 90^{\circ} - \varphi = 41^{\circ}\,42'}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{5}
 $$
 
 </li>

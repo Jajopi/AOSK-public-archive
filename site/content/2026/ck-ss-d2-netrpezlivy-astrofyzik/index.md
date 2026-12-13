@@ -275,28 +275,28 @@ $$
 
 $$
 r_{LR} = \frac{\alpha (1-e^2)}{1+e\cos 90^{\circ}} = \alpha (1-e^2) = \alpha (1-e)(1+e)\, .
-    \qquad\textit{[5\,b]} \tag{2}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{2}
 $$
 
  Vydelením $r_{LR}$ a $r_{per}$ dostaneme 
 
 $$
 \frac{r_{LR} }{r_{per}}= \frac{\alpha (1-e)(1+e)}{\alpha (1-e)} = (1+e)\, .
-    \qquad\textit{[5\,b]} \tag{3}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{3}
 $$
 
  Dĺžky úsečiek odmeriame v grafe, dostaneme hodnoty $r_{per} = 1{,}97\,\mathrm{mas}$ a $r_{LR} = 2{,}73\,\mathrm{mas}$.<span class="subbody">[5 b]</span> Orientácia a tým pádom aj dĺžka $r_{LR}$ závisí najmä na presnosti určenia pericentra dráhy. Teraz už vieme vypočítať excentricitu 
 
 $$
 e = \frac{r_{LR} }{r_{per}} - 1 = \boxed{0,386}\, ,
-    \qquad\textit{[5\,b]} \tag{4}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{4}
 $$
 
  a následne aj veľkú polos dráhy planéty 
 
 $$
 \alpha = \frac{r_{per}}{(1-e)} = \boxed{3{,}21\,\mathrm{mas}}\, .
-    \qquad\textit{[5\,b]} \tag{5}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{5}
 $$
 
 <ol type="a" start="4">
@@ -311,21 +311,21 @@ Keďže vieme iba uhlový rozmer veľkej polosi a vôbec nepoznáme hmotnosť hv
 
 $$
 \tan \frac{E}{2} = \sqrt{\frac{1-e}{1+e}}\tan \frac{\nu}{2} \, .
-    \qquad\textit{[5\,b]} \tag{6}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
 Excentrická anomália vyjde $E = 67{,}3^{\circ} = 1{,}175\,\mathrm{rad}$. Strednú anomáliu vypočítame z Keplerovej rovnice, pričom je potrebné si dávať pozor na to, že uhly treba dosadiť v radiánoch;
 
 $$
 M = E - e \sin E = 0{,}819\,\mathrm{rad}\, .
-    \qquad\textit{[5\,b]} \tag{7}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
 Obežnú dobu teraz vieme vypočítať vďaka definícii strednej anomálie (opäť dosadíme anomáliu $M$ v radiánoch)
 
 $$
 P = 2\pi \frac{t-t_0}{M}= \boxed{26\,\mathrm{rokov}}\, .
-    \qquad\textit{[5\,b]} \tag{8}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{8}
 $$
 
 Druhá možnosť ako vypočítať periódu, je cez 2. Keplerov zákon. Zo znalosti $\alpha$ a $e$ vieme zistiť polohu stredu elipsy. Do grafu z časti a) nakreslíme čiaru kolmú na hlavnú polos, ktorá prechádza stredom elipsy. Táto čiara pretne dráhu planéty vo vedľajšom vrchole elipsy. Vzdialenosť vedľajšieho vrcholu od stredu elipsy sa nazýva malá polos elipsy, jej uhlový rozmer označíme $\beta$. 2. Keplerov zákon nám hovorí, že sprievodič planéty opíše za rovnaký čas vždy rovnakú plochu. Z toho tiež vyplýva, že pomer časových intervalov sa rovná pomeru plôch opísaných sprievodičom. Za periódu $P$ opíše sprievodič plochu celej elipsy, ktorá sa rovná $S_e = \pi \alpha \beta$. <span class="subbody">[Alt. 5 b]</span> Plocha, ktorú opíše sprievodič planéty pri prechode z pericentra do vedľajšieho vrcholu elipsy sa dá vypočítať podľa obr. 3.
@@ -345,7 +345,7 @@ Plocha modrej oblasti $S$ sa rovná rozdielu štvrtiny plochy elipsy a plochy ž
 
 $$
 S = \frac{\pi \alpha \beta}{4}- \frac{e\alpha\beta}{2}\, .
-    \qquad\textit{[5\,b]} \tag{9}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{9}
 $$
 
  Pre pomer plôch platí 
@@ -358,12 +358,12 @@ $$
 
 $$
 \frac{t_b-t_0}{P}=\frac{\pi -2e}{4\pi}\, ,
-    \qquad\textit{[10\,b]} \tag{11}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{11}
 $$
 
 $$
 P = \frac{4\pi}{\pi -2e}(t_b-t_o) = \boxed{23{,}3\,\mathrm{rokov}}\, .
-    \qquad\textit{[5\,b]} \tag{12}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{12}
 $$
 
 Rozdielny výsledok oproti predchádzajúcej metóde je spôsobený najmä tým, že hodnota excentricity, ktorú sme použili na výpočet nie je správna, ako uvidíme v neskorších častiach tejto úlohy.
@@ -380,12 +380,12 @@ Najskôr vypočítame polomer hviezdy zo Stefanovho-Boltzmannovho zákona. Hmotn
 
 $$
 R = \sqrt{\frac{L}{4\pi \sigma T_{eff}^4}} = 1{,}32 \cdot 10^{9}\,\mathrm{m} = \boxed{1{,}9\,\mathit{R}_\Sun}\, .
-    \qquad\textit{[5\,b]} \tag{13}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{13}
 $$
 
 $$
 M = \frac{gR^2}{G} = 3{,}97 \cdot 10^{30}\,\mathrm{kg} = \boxed{2\,\mathcal{M}_\Sun}\, .
-    \qquad\textit{[5\,b]} \tag{14}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{14}
 $$
 
 <ol type="a" start="6">
@@ -400,14 +400,14 @@ Vzdialenosť v parsekoch vypočítame jednoducho ako prevrátenú hodnotu parala
 
 $$
 d_1 = \frac{1}{\Pi} = \frac{1000}{0,61}= 1639\,\mathrm{pc}\, .
-    \qquad\textit{[5\,b]} \tag{15}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{15}
 $$
 
  Relatívna chyba vzdialenosti sa rovná relatívnej chybe paralaxy, dostaneme teda
 
 $$
 \sigma_{d_1} = \frac{d_1}{\Pi}\sigma_{\Pi}= 54\,\mathrm{pc}\, .
-    \qquad\textit{[5\,b]} \tag{16}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{16}
 $$
 
  Vzdialenosť hviezdy určená z jej paralaxy je .
@@ -445,21 +445,21 @@ $$
 
 $$
 d_2 = 10^{\frac{\mu + 5}{5}} = 10^{\frac{11 + 5}{5}} = 1585\,\mathrm{pc}\, .
-    \qquad\textit{[5\,b]} \tag{18}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{18}
 $$
 
 Odvodenie vzorca na výpočet chyby vzdialenosti je pomerne ťažké, pretože si vyžaduje znalosť derivácií. Chybu je možné ale odhadnúť aj jednoduchšie, stačí do rovnice 18 dosadiť maximálnu a minimálnu možnú hodnotu modulu vzdialenosti, tým dostaneme hraničné hodnoty 
 
 $$
 d_{2,max} = 10^{\frac{11,1 + 5}{5}} = 1660\,\mathrm{pc}\, ,
-    \qquad\textit{[2,5\,b]} \tag{19}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [2,5\,b]}} \tag{19}
 $$
 
  
 
 $$
 d_{2,min} = 10^{\frac{10,9 + 5}{5}} = 1514\,\mathrm{pc}\, .
-    \qquad\textit{[2,5\,b]} \tag{20}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [2,5\,b]}} \tag{20}
 $$
 
 Odchýlku vzdialenosti $d_2$ môžeme odhadnúť z rozdielu $d_{2,max}$ a $d_{2,min}$ ako $\sigma_{d_2} = 73\,\mathrm{pc}$. Vzdialenosť hviezdy určená z HR diagramu je teda $\boxed{d_2 = 1585 \pm 73\,\mathrm{pc}}$. <span class="subbody">[5 b]</span>
@@ -482,14 +482,14 @@ Na rýchly výpočet veľkej polosi v au je možné využiť definíciu parseku 
 
 $$
 a = \alpha d_2 = \frac{3,21}{1000}\cdot 1600 = \boxed{5{,}14\,\mathrm{au}}\, .
-    \qquad\textit{[5\,b]} \tag{21}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{21}
 $$
 
 Hmotnosť vypočítame z 3. Keplerovho zákona, pričom ak veľkú polos dosadíme v au a obežnú periódu v rokoch, výsledok nám vyjde rovno v jednotkách hmotnosti Slnka
 
 $$
 M = \frac{a^3}{P^2} = \frac{5,14^3}{26^2}= \boxed{0{,}2\,\mathcal{M}_\Sun}\, .
-    \qquad\textit{[5\,b]} \tag{22}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{22}
 $$
 
 To je až 10-krát menšia hmotnosť, než sme pre daný spektrálny typ vypočítali v rovnici 14.
@@ -518,7 +518,7 @@ Podľa zákona zachovania momentu hybnosti platí pre hviezdu aj planétu
 
 $$
 L_{per} = L_{apo} \implies mv_{per}r_{per} = mv_{apo}r_{apo}\, .
-        \qquad\textit{[5\,b]} \tag{23}
+        \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{23}
 $$
 
  Ďalej využijeme, že pre pericentrum a apocentrum dráhy platí $r_{per} = a(1-e)$ a $r_{apo} = a(1+e)$.<span class="subbody">[2,5 b]</span> Zo zadania vieme, že namerané maximálne a minimálne radiálne rýchlosti sú priamo úmerné skutočným rýchlostiam v pericentre a apocentre, platí teda $v_{max} = K v_{per}$ a $v_{min} = K v_{apo}$,<span class="subbody">[2,5 b]</span> kde $K$ je nejaká konštanta úmernosti. Po dosadení do rovnice 23 sa $K$ aj $a$ vykrátia a môžeme si vyjadriť excentricitu. Z hodnôt radiálnej rýchlosti planéty dostaneme
@@ -529,7 +529,7 @@ $$
 
 $$
 \frac{v_{p,max}}{v_{p,min}} = \frac{1+e}{1-e}\, ,
-    \qquad\textit{[5\,b]} \tag{24}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{24}
 $$
 
  
@@ -548,7 +548,7 @@ $$
 
 $$
 e = \frac{v_{p,max}-v_{p,min}}{v_{p,max}+v_{p,min}} = \frac{28,5-7,5}{28,5+7,5} = \boxed{0,58}\, .
-    \qquad\textit{[5\,b]} \tag{27}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{27}
 $$
 
 Rovnaký výsledok dostaneme aj po dosadení hodnôt pre hviezdu.
@@ -565,21 +565,21 @@ Vďaka vhodnej orientácii dráhy je uhlová veľkosť pericentra dráhy odmeran
 
 $$
 \alpha = \frac{r_p}{1-e} = \boxed{4{,}7\,\mathrm{mas}}\, .
-    \qquad\textit{[5\,b]} \tag{28}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{28}
 $$
 
 Veľká polos dráhy v astronomických jednotkách je 
 
 $$
 a = \alpha d_2 = \frac{4,7}{1000}\cdot1600 = \boxed{7{,}5\,\mathrm{au}}\, .
-    \qquad\textit{[5\,b]} \tag{29}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{29}
 $$
 
 Zostáva nám vypočítať už len obežnú periódu, Použijeme na to rovnaký postup ako v časti (d), len tentoraz dosadíme správnu hodnotu excentricity. Pre bod s pravou anomáliou $\nu = 90^{\circ}$ dostaneme excentrickú anomáliu $E = 1{,}90\,\mathrm{rad}$ a strednú anomáliu $M = 1{,}43\,\mathrm{rad}$.<span class="subbody">[5+5 b]</span> Perióda je
 
 $$
 P = \frac{2\pi}{M}(t-t_0) = \frac{2\pi}{1,43}\cdot(6,3-2,9) = \boxed{14{,}9\,\mathrm{rokov}}\, .
-    \qquad\textit{[5\,b]} \tag{30}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{30}
 $$
 
 Tentoraz sa už nedá použiť 2. Keplerov zákon, pretože pri novej hodnote veľkej polosy vychádza umiestnenie vedľajšieho vrcholu elipsy až niekde na/za okraj grafu (závisí na použitej mierke), ktorý sme kreslili v časti a). V každom prípade už nie je možné získať rozumný odhad času, kedy planéty vedľajším vrcholom prešla.
@@ -596,7 +596,7 @@ Hmotnosť vypočítame z 3. Kepleroveho zákona
 
 $$
 M = \frac{a^3}{P^2} = \boxed{1{,}9\,\mathcal{M}_\Sun}\, .
-    \qquad\textit{[5\,b]} \tag{31}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{31}
 $$
 
 <ol type="a" start="15">
@@ -607,7 +607,7 @@ Pomer hmotností sa rovná prevrátenému pomeru radiálnych rýchlostí. Na tot
 
 $$
 \frac{r_*}{r_p} = \frac{M_p}{M_*}\, .
-    \qquad\textit{[5\,b]} \tag{32}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{32}
 $$
 
  Obidva objekty musia obehnúť okolo ťažiska za rovnakú periódu, dokonca musia mať v každom okamihu navzájom rovnakú uhlovú rýchlosť. Platí teda 
@@ -620,7 +620,7 @@ $$
 
 $$
 \frac{r_*}{r_p} = \frac{v_*}{v_*}\, .
-    \qquad\textit{[5\,b]} \tag{34}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{34}
 $$
 
 </li>
@@ -631,7 +631,7 @@ Skombinovaním rovníc 32 a 34 dostaneme
 
 $$
 q = \frac{M_p}{M_*} = \frac{v_{*,max}}{v_{p,max}} = \frac{0,03}{28,5} \doteq \boxed{0.001} \ll 1 \, .
-    \qquad\textit{[5\,b]} \tag{35}
+    \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{35}
 $$
 
 Pre väčšiu presnosť výsledku sme dosadili maximálne hodnoty radiálnych rýchlostí. Vidíme, že planéta je zhruba 1000-krát ľahšia ako jej materská hviezda, pri našej presnosti výpočtov ju teda naozaj môžeme zanedbať.

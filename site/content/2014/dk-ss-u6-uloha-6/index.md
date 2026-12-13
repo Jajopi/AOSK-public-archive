@@ -21,6 +21,7 @@ types:
 topics:
 - Domáce pozorovanie
 - Nebeská mechanika
+- Praktické úlohy
 collection: ZAO
 ---
 

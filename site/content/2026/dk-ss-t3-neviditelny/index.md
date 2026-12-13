@@ -60,7 +60,7 @@ Terka dostala na domácom kole Astronomickej olympiády za úlohu pozorovať trp
 Zo zadania vieme, že Ceres má absolútnu magnitúdu $M = 3{,}34\,\mathrm{mag}$. Jeho zdanlivú magnitúdu $m$ si môžme vypočítať pomocou Pogsonovej rovnice 
 
 $$
-m - M = - 2,5 \log \left( \frac{f_1}{f_2} \right) \,, \qquad\textit{[5\,b]} \tag{1}
+m - M = - 2,5 \log \left( \frac{f_1}{f_2} \right) \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{1}
 $$
 
  kde $f_1, f_2$ sú toky.
@@ -82,7 +82,7 @@ $$
 Pogsonova rovnica nám nadobudne tvar 
 
 $$
-m - M = -2,5 \log\left(\frac{\cfrac{A S}{r^2  d^2}}{\cfrac{A S}{(1\,\mathrm{au})^2(1\,\mathrm{au})^2}}\right)\,, \qquad\textit{[10\,b]} \tag{4}
+m - M = -2,5 \log\left(\frac{\cfrac{A S}{r^2  d^2}}{\cfrac{A S}{(1\,\mathrm{au})^2(1\,\mathrm{au})^2}}\right)\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{4}
 $$
 
  po úprave platí pre $r$ a $d$ v astronomických jednotkách 
@@ -92,7 +92,7 @@ $$
     m - M &= -2,5 \log\left(\frac{1}{r^2 d^2}\right)\,, \tag{5}\\
     m - M &= -2,5 \log \big( (rd)^{-2} \big)\,, \tag{6}\\
     m - M &= 5 \log (rd)\,, \tag{7}\\
-    m &= M + 5 \log (rd) \,. \qquad\textit{[3\,b]} \tag{8}\end{align*}
+    m &= M + 5 \log (rd) \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [3\,b]}} \tag{8}\end{align*}
 $$
 
  Dostali sme tak vzťah, do ktorého musíme už len dosadiť vzdialenosti $r$ a $d$. Zo zadanie vieme, že $M = 3,34$ je absolútna magnitúda Ceresu a $r = 2{,}77\,\mathrm{au}$ je vzdialenosť Ceresu od Slnka. No vzdialenosť $d$ Ceresu od Zeme v zadaní nemáme, preto si ju musíme určiť jednoduchou úvahou z obrázka 1.
@@ -106,10 +106,10 @@ $$
     \Rightarrow d_{1,2} &= \frac{2a \cos \theta \pm \sqrt{(-2a \cos \theta)^2 - 4(a^2 - r^2)}}{2}\,. \tag{11}\end{align*}
 $$
 
-Po dosadení hodnôt dostávame dva výsledky $d_1 = 1{,}90\,\mathrm{au}$ a $d_2 = -3{,}51\,\mathrm{au}$. Druhý výsledok nedáva zmysel, pretože vzdialenosť môže byť jedine kladná, takže náš výsledok je $d = 1{,}90\,\mathrm{au}\qquad\textit{[10\,b]}$. Máme tak hodnotu $d$, ktorú môžme dosadiť do vzťahu (8). Dostávame tak výsledok 
+Po dosadení hodnôt dostávame dva výsledky $d_1 = 1{,}90\,\mathrm{au}$ a $d_2 = -3{,}51\,\mathrm{au}$. Druhý výsledok nedáva zmysel, pretože vzdialenosť môže byť jedine kladná, takže náš výsledok je $d = 1{,}90\,\mathrm{au}\qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}}$. Máme tak hodnotu $d$, ktorú môžme dosadiť do vzťahu (8). Dostávame tak výsledok 
 
 $$
-\boxed{m = 6{,}95\,\mathrm{mag}} \,. \qquad\textit{[2\,b]} \tag{12}
+\boxed{m = 6{,}95\,\mathrm{mag}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{12}
 $$
 
 Vidíme, že táto hodnota je väčšia (teda Ceres je menej jasný) ako $6\,\mathrm{mag}$, čo je limitná magnitúda objektov, ktoré môžeme pozorovať priamo len očami. Samozrejme, táto hodnota závisí na podmienkach pri pozorovaní a líši sa človek od človeka, no v zrovnaní s magnitúdou Ceresu môžme predpokladať, že Ceres za väčšiny podmienok neuvidíme.
@@ -128,7 +128,7 @@ Vidíme, že táto hodnota je väčšia (teda Ceres je menej jasný) ako $6\,\ma
 Posledným krokom je teraz vypočítať, akú limitnú magnitúdu môžme pozorovať s naším ďalekohľadom a následne tieto dve magnitúdy porovnáme. Zadefinujme si $m'$ ako zdanlivú magnitúdu Ceresu v ďalekohľade a $m$ nech zostane zdanlivou magnitúdou Ceresu, ktorú sme už vypočítali. Dostávame novú Pogsonovu rovnicu 
 
 $$
-m' - m = -2,5 \log \left(\frac{P'}{P_o}\right)\,, \qquad\textit{[5\,b]} \tag{13}
+m' - m = -2,5 \log \left(\frac{P'}{P_o}\right)\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{13}
 $$
 
  kde $P_o$ je výkon, ktorý dopadá do oka a $P'$ je výkon, ktorý koncentruje ďalekohľad do oka. Oba tieto výkony sú priamoúmerné zbernej ploche oka, resp. objektívu, čiže $P \;\propto\; S$. Oko aj objektív sú kruhové, preto zberná plocha oka $S_0 = \pi r_o^2$, kde $r_o = 4\,\mathrm{mm}$ je polomer očnej pupily a $S' = \pi r'^2$, kde $r' = 30\,\mathrm{mm}$ je polomer objektívu Terkinho ďalekohľadu.
@@ -137,7 +137,7 @@ Výkony $P, P'$ dosaďme do Pogsonovej rovnice
 
 $$
 \begin{align*}
-    m' - m &= -2,5 \log \left( \frac{\pi r'^2}{\pi r_o^2} \qquad\textit{[10\,b]} \right), \tag{14}\\ 
+    m' - m &= -2,5 \log \left( \frac{\pi r'^2}{\pi r_o^2} \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \right), \tag{14}\\ 
     m' - m &= -2,5 \log \bigg( \left(\frac{r'}{r_o}\right)^2\bigg), \tag{15}\\ 
     m' &= m - 5 \log \left(\frac{r'}{r_o} \right). \tag{16}\end{align*}
 $$

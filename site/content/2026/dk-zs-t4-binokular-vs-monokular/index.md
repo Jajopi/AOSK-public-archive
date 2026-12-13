@@ -79,7 +79,7 @@ $$
  Pre plochu objektívu monokuláru platí $S_m = \pi \frac{D^2}{4}$ a pre vstupnú plochu binokuláru platí $S_b = 2 \pi \frac{d^2}{4}$. Obe plochy dáme do rovnosti 
 
 $$
-\pi \frac{D^2}{4} = 2 \pi \frac{d^2}{4} \qquad\textit{[10\,b]}\,, \tag{3}
+\pi \frac{D^2}{4} = 2 \pi \frac{d^2}{4} \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}}\,, \tag{3}
 $$
 
  po skrátení dostaneme 
@@ -91,7 +91,7 @@ $$
  odkiaľ po odmocnení dostaneme priemer monokuláru 
 
 $$
-D = \sqrt{2} \, d \doteq \boxed{47\,\mathrm{mm}} \qquad\textit{[5\,b]}\,. \tag{5}
+D = \sqrt{2} \, d \doteq \boxed{47\,\mathrm{mm}} \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}}\,. \tag{5}
 $$
 
 </li>
@@ -101,13 +101,13 @@ $$
 Rozlišovacia schopnosť teleskopu je závislá na priemere objektívu a daná vzťahom 
 
 $$
-\theta = 206\,265\, \cdot 1,22 \, \frac{\lambda}{D} \qquad\textit{[15\,b]}\,, \tag{6}
+\theta = 206\,265\, \cdot 1,22 \, \frac{\lambda}{D} \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}}\,, \tag{6}
 $$
 
  kde $\lambda$ je vlnová dĺžka na ktorej ďalekohľad pozoruje a pre viditeľné svetlo je rovná $550\,\mathrm{nm}$, $D$ je priemer objektívu a $\theta$ je rozlišovacia schopnosť ďalekohľadu v uhlových sekundách. Do vzťahu dosadíme vlnovú dĺžku a priemer v rovnakých jednotkách (v metroch) a dostaneme rozlišovaciu schopnosť ďalekohľadu 
 
 $$
-\theta = 206\,265\, \cdot 1,22 \, \frac{5,50\cdot10^{-7}}{47\cdot10^{-2}} \doteq 2{,}966'' \qquad\textit{[5\,b]}\,, \tag{7}
+\theta = 206\,265\, \cdot 1,22 \, \frac{5,50\cdot10^{-7}}{47\cdot10^{-2}} \doteq 2{,}966'' \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}}\,, \tag{7}
 $$
 
  čo predstavuje najmenšiu možnú uhlovú vzdialenosť hviezd, ktoré ešte ďalekohľadom rozlíšime. Podľa zadanie sú zložky dvojhviezdy Izar k sebe bližšie, takže by sme ich nerozlíšili<span class="subbody">[5 b]</span>.

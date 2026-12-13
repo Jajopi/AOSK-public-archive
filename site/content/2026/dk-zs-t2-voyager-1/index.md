@@ -67,13 +67,13 @@ $$
  Keď túto hodnotu predelíme číslom 365,25 (teda počtom dní v roku), dostaneme, že jeden svetelný deň má dĺžku $s=2{,}5902 \cdot 10^{13}\,\mathrm{m}$ <span class="subbody">[5 b]</span>. Ďalej poznáme vzorec pre rovnomerný pohyb 
 
 $$
-s = v \cdot t \,, \qquad\textit{[10\,b]} \tag{2}
+s = v \cdot t \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{2}
 $$
 
  v ktorom $v$ je rýchlosť pohybujúceho sa objektu a $t$ je čas, za ktorý túto vzdialenosť $s$ prejde sonda. Ale musíme uvažovať, že rýchlosť $v$ sa nemení, teda je konštantná. Rýchlosť $v$ z rovnice (2) vyjadríme tak, že ju predelíme časom $t$ na obidvoch stranách, z čoho dostávame 
 
 $$
-v = \frac{s}{t} \,. \qquad\textit{[2\,b]} \tag{3}
+v = \frac{s}{t} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [2\,b]}} \tag{3}
 $$
 
 A práve konštantnú rýchlosť $v$ máme v tomto zadaní vypočítať. Vidíme, že jediná veličina, ktorú z tohto vzťahu ešte nepoznáme, je čas $t$. Ak sa však pozrieme do zadania, vidíme, že jediné časové údaje, ktoré poznáme, sú štart 5. 9. 1977 a čas dosiahnutia jedného svetelného dňa 5. 11. 2026. To znamená, že teraz musíme vypočítať čas, ktorý ubehol medzi týmito dvoma udalosťami. Predpokladáme, že tieto udalosti nastali v rovnakú hodinu daných dní.
@@ -87,7 +87,7 @@ $$
 Ďalej potrebujeme nájsť, koľko dní ubehne medzi 5. 9. 2026 a 5. 11. 2026. Vieme, že september je dlhý 30 dní a október 31 dní. Čiže od 5. 9. 2026 musíme pridať ešte 26 dní, aby sme dostali 1. 10. 2026 a o ďalších 31 dní sa dostaneme k 1. 11. 2026. Odtiaľ nám chýbajú už len 4 dni do 5. 11. 2026 a sme tam, kde sme chceli byť. Dokopy nám to k $17\,897$ dňom pridá ešte ďalších $25+31+5 = 61$ dní. Dostávame tak, že čas 
 
 $$
-t = 17897 + 61 = 17\,958\,\mathrm{dní}\,. \qquad\textit{[8\,b]} \tag{5}
+t = 17897 + 61 = 17\,958\,\mathrm{dní}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [8\,b]}} \tag{5}
 $$
 
  Keďže rýchlosť $v$ sa najčastejšie vyjadruje v jej základnej jednotke meter za sekundu, je rozumné si tento počet dní vyjadriť ešte v sekundách ako $17 958 \cdot 24 \cdot 60 \cdot 60\,\mathrm{s} = 1{,}5516 \cdot 10^{9}\,\mathrm{s}$.
@@ -95,7 +95,7 @@ $$
 Keď už máme vypočítaný čas, nič nám nebráni dosadiť túto hodnotu $t$ a vyššie vypočítanú vzdialenosť $s$ do vzorca (3). Dostávame tak 
 
 $$
-v = \frac{s}{t} = \frac{2{,}5902 \cdot 10^{13}\,\mathrm{m}}{1{,}5516 \cdot 10^{9}\,\mathrm{s}} = \boxed{ 16\,694\,\mathrm{m}\,{\mathrm{s}}^{-1}} \,. \qquad\textit{[5\,b]} \tag{6}
+v = \frac{s}{t} = \frac{2{,}5902 \cdot 10^{13}\,\mathrm{m}}{1{,}5516 \cdot 10^{9}\,\mathrm{s}} = \boxed{ 16\,694\,\mathrm{m}\,{\mathrm{s}}^{-1}} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{6}
 $$
 
 *Poznámka: Môžeme si všimnúť, že táto hodnota je pomerne blízka k hodnote tretej kozmickej rýchlosti, teda rýchlosti potrebnej na prekonanie gravitačných síl Slnka a únik zo slnečnej sústavy. Ak by sa sonda Voyager 1 pohybovala menšou rýchlosťou, nebola by schopná opustiť slnečnú sústavu.*
@@ -107,7 +107,7 @@ $$
 Základnou znalosťou je, že najbližšia hviezda od Zeme (ak nepočítame Slnko), resp. od slnečnej sústavy je Proxima Centauri, ktorej vzdialenosť je niečo vyše 4 svetelné roky. Čas $t$ si vieme vyjadriť z pôvodnej rovnice (2) ako 
 
 $$
-t = \frac{s}{v} \,, \qquad\textit{[5\,b]} \tag{7}
+t = \frac{s}{v} \,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{7}
 $$
 
  kde za $s$ dosadíme vzdialenosť hviezdy Proxima Centauri a za $v$ rýchlosť sondy. Počítame s tým, že jej veľkosť sa nemení, čiže použijeme náš výsledok $v = 16\,694\,\mathrm{m}\,{\mathrm{s}}^{-1}$.
@@ -121,7 +121,7 @@ $$
 Po prepočte na roky dostávame, že 
 
 $$
-t = \frac{2{,}8336 \cdot 10^{12}}{60 \cdot 60 \cdot 24 \cdot 365,25} \,\mathrm{rokov} = 89\,791\,\mathrm{rokov} \doteq 90\,000\,\mathrm{rokov} \,. \qquad\textit{[10\,b]} \tag{9}
+t = \frac{2{,}8336 \cdot 10^{12}}{60 \cdot 60 \cdot 24 \cdot 365,25} \,\mathrm{rokov} = 89\,791\,\mathrm{rokov} \doteq 90\,000\,\mathrm{rokov} \,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{9}
 $$
 
 Je nutné podotknúť, že konečný výsledok sa môže líšiť od zvolenej vzdialenosti $s$, no rozumným uvážením by sme sa mali dostať k hodnotám $80\,000$ až $120\,000\,\mathrm{rokov}$.

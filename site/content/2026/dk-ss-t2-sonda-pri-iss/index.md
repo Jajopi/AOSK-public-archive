@@ -82,7 +82,7 @@ Na to aby sonda použila najmenšie množstvo energie sa musí zmena energie odo
 Pre rýchlosť na eliptickej dráhe platí rovnica Vis-viva 
 
 $$
-v=\sqrt{\mu\bigg(\frac{2}{r}-\frac{1}{a}\bigg)}\,, \qquad\textit{[5\,b]} \tag{1}
+v=\sqrt{\mu\bigg(\frac{2}{r}-\frac{1}{a}\bigg)}\,, \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{1}
 $$
 
  kde $\mu= G\mathcal{M}_\Ea$ je gravitačný parameter, $r$ je vzdialenosť primárneho ohniska elipsy a ľubovoľného miesta na dráhe a $a$ je veľká polos, ktorú vieme určiť na základe geometrie orbity. Veľkú os elipsy ($2a$) vieme určiť ako súčet $2R_\Ea$, $h_1$ a $h_2$. Preto 
@@ -95,14 +95,14 @@ Pre rýchlosti v bodoch **1** a **2** platí z rovnice Vis-Viva
 
 $$
 \begin{align*}
-    v_1 &= \sqrt{\mu\bigg(\frac{2}{R_\Ea+h_1}-\frac{2}{2R_\Ea + h_1+h_2}\bigg)} \doteq 4{,}48\,\mathrm{km}\,{\mathrm{s}}^{-1}\,,\qquad\textit{[5\,b]} \tag{3}\\
-    v_2 &= \sqrt{\mu\bigg(\frac{2}{R_\Ea+h_2}-\frac{2}{2R_\Ea + h_1+h_2}\bigg)} \doteq 8{,}84\,\mathrm{km}\,{\mathrm{s}}^{-1}\,.\qquad\textit{[5\,b]} \tag{4}\end{align*}
+    v_1 &= \sqrt{\mu\bigg(\frac{2}{R_\Ea+h_1}-\frac{2}{2R_\Ea + h_1+h_2}\bigg)} \doteq 4{,}48\,\mathrm{km}\,{\mathrm{s}}^{-1}\,,\qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{3}\\
+    v_2 &= \sqrt{\mu\bigg(\frac{2}{R_\Ea+h_2}-\frac{2}{2R_\Ea + h_1+h_2}\bigg)} \doteq 8{,}84\,\mathrm{km}\,{\mathrm{s}}^{-1}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{4}\end{align*}
 $$
 
 Pre kruhovú (prvú kozmickú) rýchlosť, ktorou obieha ISS vo výške $h_2=400$ km platí 
 
 $$
-v_I (h_2) = \sqrt{\frac{\mu}{R_\Ea+h_2}} \doteq 7{,}67\,\mathrm{km}\,{\mathrm{s}}^{-1}\,. \qquad\textit{[5\,b]} \tag{5}
+v_I (h_2) = \sqrt{\frac{\mu}{R_\Ea+h_2}} \doteq 7{,}67\,\mathrm{km}\,{\mathrm{s}}^{-1}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{5}
 $$
 
  Na spomalenie sondy potrebujeme <span class="subbody">[5 b]</span> 
@@ -122,13 +122,13 @@ $$
 Pomocou tretieho Keplerovho zákona môžeme určiť periódu obehu sondy na eliptickej dráhe, ale aj periódu ISS na kruhovej dráhe. Uvažujeme, že hmotnosť sondy, respektíve ISS, je zanedbateľná voči hmotnosti Zeme. Tretí Keplerov zákon má teda tvar 
 
 $$
-\frac{a^3}{P^2}\approx\frac{\mu}{4\pi^2}\,.\qquad\textit{[5\,b]} \tag{8}
+\frac{a^3}{P^2}\approx\frac{\mu}{4\pi^2}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [5\,b]}} \tag{8}
 $$
 
  Po dosadení veľkej polosi a vyjadrení 
 
 $$
-P_{\textrm{sonda, el.}}= \sqrt{\frac{\pi^2(2R_\Ea + h_1+h_2)^3}{2\mu}}\doteq168\ \textrm{min}\,. \qquad\textit{[10\,b]} \tag{9}
+P_{\textrm{sonda, el.}}= \sqrt{\frac{\pi^2(2R_\Ea + h_1+h_2)^3}{2\mu}}\doteq168\ \textrm{min}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [10\,b]}} \tag{9}
 $$
 
  Sonde potrvá polovicu periódy $P_{\textrm{sonda, el.}}$, čiže $\linfrac{168\,\mathrm{min}}{2}=\boxed{84\textrm{ minút}}$, než sa dostane z hyperbolickej dráhy na kruhovú (z bodu **1** do bodu **2**),<span class="subbody">[5 b]</span> pretože ide o polovicu celej elipsy.
@@ -140,7 +140,7 @@ $$
 Analogicky pomocou tretieho Keplerovho zákona určíme periódu obehu ISS na kruhovej dráhe vo výške $h_2=400$ km. 
 
 $$
-P_{\textrm{ISS, cir.}}= \sqrt{\frac{4\pi^2(R_\Ea + h_2)^3}{\mu}}\doteq 93\ \textrm{min}\,. \qquad\textit{[15\,b]} \tag{10}
+P_{\textrm{ISS, cir.}}= \sqrt{\frac{4\pi^2(R_\Ea + h_2)^3}{\mu}}\doteq 93\ \textrm{min}\,. \qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{10}
 $$
 
  Túto periódu bude mať aj sonda po vstupe na kruhovú dráhu v bode **2**.
@@ -150,7 +150,7 @@ Celý obeh ISS trvá 93 minút a musíme určiť kde sa ISS nachádzala 84 minú
 Uhol $\nu$ obehne $360^{\circ}$ za 93 minút a v bode **2** má ISS uhol $\nu$ rovný $0^{\circ}$. Preto 84 minút pred tým ako bude ISS v bode **2**, bol jej uhol 
 
 $$
-\nu_0=360^{\circ} -\ \frac{84 \textrm{ min}}{93\textrm{ min}}\cdot360^{\circ}\doteq \boxed{35^{\circ}}\,.\qquad\textit{[15\,b]} \tag{11}
+\nu_0=360^{\circ} -\ \frac{84 \textrm{ min}}{93\textrm{ min}}\cdot360^{\circ}\doteq \boxed{35^{\circ}}\,.\qquad\textcolor{#dc1e78}{\text{\footnotesize [15\,b]}} \tag{11}
 $$
 
  Alternatívne môžeme písať, že poloha ISS vzhľadom na stred Zeme bola pri vstupe sondy na eliptickú trajektóriu 
