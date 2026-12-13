@@ -357,12 +357,18 @@ def handle_graphics(s: str, ctx: Ctx) -> str:
 
 # ---------------------------------------------------------------- text macros & cleanup
 
+PINK = '#dc1e78'   # --pink in site/assets/css/main.css
+
+
 def text_macros(s: str) -> str:
     body = lambda o, n: '⟦B:%s⟧' % n.strip()
+    # points inside an equation: pink like span.body / span.subbody (KaTeX in Hugo allows no CSS classes)
+    in_math = lambda o, n: '\\qquad\\textcolor{%s}{\\text{\\footnotesize [%s\\,b]}}' % (PINK, n.strip())
+    for c in ('subbody', 'subody', 'podbody', 'subsubbody', 'subsubody', 'podpodbody'):
+        s = map_math(s, lambda m, c=c: replace_cmd(m, c, 1, in_math, opt=True))
     for c in ('subbody', 'subody', 'podbody'):
         s = replace_cmd(s, c, 1, body)
     for c in ('subsubbody', 'subsubody', 'podpodbody'):
-        s = map_math(s, lambda m, c=c: replace_cmd(m, c, 1, lambda o, n: '\\qquad\\textit{[%s\\,b]}' % n.strip(), opt=True))
         s = replace_cmd(s, c, 1, lambda o, n: '⟦b:%s⟧' % n.strip(), opt=True)
     s = map_text(s, lambda t: replace_cmd(t, 'fbox', 1, lambda o, a: fbox(a)))
     s = map_text(s, lambda t: replace_cmd(t, 'frame', 1, lambda o, a: a))   # \frame{\includegraphics…}: pandoc drops it
