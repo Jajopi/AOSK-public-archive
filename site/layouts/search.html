@@ -24,6 +24,8 @@
   const selected = Object.fromEntries(ORDER.map((k) => [k, new Set(params.getAll(k))]));
   $("q").value = params.get("q") || "";
   const all = await pf.filters();
+  // collapsed filter groups (remembered in the browser)
+  const collapsed = new Set(JSON.parse(localStorage.getItem("aosk-collapsed") || "[]"));
   let results = [], shown = 0, token = 0;
 
   function sortValues(key, vals) {
@@ -40,10 +42,20 @@
       // a div, not a <fieldset>: Chromium does not let fieldset content shrink in a flex column
       // (the long lists then overlap the next groups instead of scrolling)
       const fs = document.createElement("div");
-      fs.className = "fgroup " + (Object.keys(all[key]).length > 6 ? "long" : "short");
+      fs.className = "fgroup " + (Object.keys(all[key]).length > 6 ? "long" : "short") + (collapsed.has(key) ? " closed" : "");
       fs.setAttribute("role", "group");
       fs.setAttribute("aria-label", key);
-      fs.innerHTML = `<div class="legend">${key}</div><div class="opts"></div>`;
+      fs.innerHTML = `<button type="button" class="legend"><span></span><small></small></button><div class="opts"></div>`;
+      const leg = fs.querySelector(".legend");
+      leg.querySelector("span").textContent = key;
+      if (selected[key].size) leg.querySelector("small").textContent = `vybrané: ${selected[key].size}`;
+      leg.setAttribute("aria-expanded", String(!collapsed.has(key)));
+      leg.addEventListener("click", () => {
+        collapsed.has(key) ? collapsed.delete(key) : collapsed.add(key);
+        fs.classList.toggle("closed", collapsed.has(key));
+        leg.setAttribute("aria-expanded", String(!collapsed.has(key)));
+        localStorage.setItem("aosk-collapsed", JSON.stringify([...collapsed]));
+      });
       const opts = fs.querySelector(".opts");
       for (const v of sortValues(key, Object.keys(all[key]))) {
         const n = counts?.[key]?.[v] ?? 0;

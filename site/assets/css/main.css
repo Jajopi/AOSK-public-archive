@@ -133,7 +133,15 @@ main:has(.search) { max-width: 70rem; }
   .search aside { max-height: none; }
   .search .fgroup.long .opts { max-height: 12rem; }
 }
-.search .fgroup .legend { color: var(--blue); margin-bottom: .3rem; }
+.search .fgroup .legend { color: var(--blue); margin-bottom: .3rem; display: flex; gap: .4rem; align-items: baseline; width: 100%;
+  padding: 0; border: 0; background: none; font: inherit; text-align: left; cursor: pointer; }
+.search .fgroup .legend::before { content: "▾"; display: inline-block; width: .8em; }
+.search .fgroup .legend small { margin-left: auto; color: var(--pink); }
+.search .fgroup .legend:hover span { color: var(--yellow); }
+.search .fgroup.closed { flex: none; min-height: 0; }        /* collapsed: heading only */
+.search .fgroup.closed .legend { margin-bottom: 0; }
+.search .fgroup.closed .legend::before { content: "▸"; }
+.search .fgroup.closed .opts { display: none; }
 .search .fgroup label { display: flex; gap: .4rem; align-items: baseline; padding: .1rem 0; cursor: pointer; }
 .search .fgroup label small { margin-left: auto; color: var(--muted); }
 .search .fgroup label.empty { opacity: .4; }
